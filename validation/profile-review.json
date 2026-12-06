@@ -1,0 +1,437 @@
+{
+  "version": "1.5.1",
+  "checked_at": "2026-12-06",
+  "scope": "Academic public profile, Person structured identity, and the author-confirmed DOI status of the eleven specified publications.",
+  "editorial_scope": "Academic identity and research, following the author’s requested public presentation.",
+  "claims": [
+    {
+      "field": "name",
+      "value": "Rui da Silva",
+      "status": "corroborated",
+      "sources": [
+        "ciie_profile",
+        "orcid_api"
+      ]
+    },
+    {
+      "field": "alternateName",
+      "value": "Rui Manuel Ferreira da Silva",
+      "status": "corroborated",
+      "sources": [
+        "ciencia",
+        "uminho"
+      ]
+    },
+    {
+      "field": "ORCID",
+      "value": "0000-0003-3369-1285",
+      "status": "verified",
+      "sources": [
+        "orcid_api",
+        "ciie_profile",
+        "ciencia"
+      ]
+    },
+    {
+      "field": "Ciência ID",
+      "value": "D812-4D7C-403A",
+      "status": "verified",
+      "sources": [
+        "orcid_api",
+        "ciie_profile",
+        "ciencia"
+      ]
+    },
+    {
+      "field": "CIIE affiliation",
+      "value": "Collaborating member",
+      "status": "verified",
+      "sources": [
+        "ciie_profile",
+        "ciie_english"
+      ],
+      "decision": "Represent as academic affiliation, without inferring an employment relationship."
+    },
+    {
+      "field": "CEAUP affiliation",
+      "value": "Collaborating researcher",
+      "status": "author_confirmed",
+      "sources": [
+        "author_ceaup",
+        "ceaup_organization"
+      ],
+      "decision": "Represent CEAUP separately from CIIE as an academic affiliation; no employment relationship or appointment dates are inferred."
+    },
+    {
+      "field": "Sussex affiliation",
+      "value": "Visiting Research Fellow",
+      "status": "verified",
+      "sources": [
+        "sussex",
+        "author_about"
+      ],
+      "decision": "Use the university-level affiliation; no precise appointment dates are asserted."
+    },
+    {
+      "field": "doctorate",
+      "value": "PhD in Educational Sciences, specialising in Curriculum Studies, University of Minho, 2017",
+      "status": "corroborated",
+      "sources": [
+        "uminho",
+        "ciencia",
+        "ciie_profile",
+        "author_specialism"
+      ],
+      "decision": "The author confirms Curriculum Studies as the English specialism. The institutional sources support the Portuguese designation Desenvolvimento Curricular, the degree and year. 2017-03-28 is the defence date, not an asserted diploma-issuance date.",
+      "formal_specialism_pt": "Desenvolvimento Curricular",
+      "english_specialism": "Curriculum Studies",
+      "english_specialism_source": "author_specialism"
+    },
+    {
+      "field": "GCES role",
+      "value": "President",
+      "status": "corroborated",
+      "sources": [
+        "gces_address",
+        "gces_pdf",
+        "author_about"
+      ],
+      "decision": "No exact start or end date is inserted. The society board page headed 2022–2023 is not used as current leadership evidence."
+    },
+    {
+      "field": "CIE advisory service",
+      "value": "Member of the Advisory Group, listed in the Annual Report 2024/25",
+      "status": "verified_for_report_period",
+      "sources": [
+        "cie_report"
+      ],
+      "decision": "Use the institution’s term Advisory Group and state the report period; do not assert an unverified current mandate or that the role has ended."
+    },
+    {
+      "field": "research topics",
+      "value": [
+        "Comparative education",
+        "Education privatisation",
+        "Education philanthropy",
+        "Global education governance",
+        "Education in emergencies",
+        "Right to education",
+        "Development cooperation"
+      ],
+      "status": "supported",
+      "sources": [
+        "author_about",
+        "ciie_profile"
+      ]
+    }
+  ],
+  "profile_links": [
+    {
+      "url": "https://orcid.org/0000-0003-3369-1285",
+      "status": "identity_verified",
+      "sources": [
+        "orcid_api",
+        "ciie_profile"
+      ]
+    },
+    {
+      "url": "https://www.cienciavitae.pt/en/D812-4D7C-403A",
+      "status": "identity_corroborated",
+      "sources": [
+        "orcid_api",
+        "ciencia",
+        "ciie_profile"
+      ]
+    },
+    {
+      "url": "https://ciie.fpce.up.pt/pt/cv/243",
+      "status": "individual_institutional_profile_verified",
+      "sources": [
+        "ciie_profile"
+      ]
+    },
+    {
+      "url": "https://scholar.google.com/citations?user=K7S_lmUAAAAJ",
+      "status": "author_linked",
+      "sources": [
+        "author_about"
+      ],
+      "limitation": "The destination was not directly inspectable; the author’s outgoing profile link was verified."
+    },
+    {
+      "url": "https://www.linkedin.com/in/rdasilvax/",
+      "status": "author_linked",
+      "sources": [
+        "author_about"
+      ],
+      "limitation": "The link is author-designated; the full signed-in profile was not inspected."
+    },
+    {
+      "url": "https://www.researchgate.net/profile/Rui-Silva-29",
+      "status": "identity_verified",
+      "sources": [
+        "author_about",
+        "researchgate"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "author_about",
+      "url": "https://rdasilvax.home.blog/about/",
+      "title": "Author biography",
+      "supports": [
+        "research interests",
+        "current self-described academic affiliations",
+        "author-linked profile destinations"
+      ],
+      "access_method": "Public webpage and its outgoing profile links",
+      "accessed": "2026-12-06"
+    },
+    {
+      "id": "ciie_profile",
+      "url": "https://ciie.fpce.up.pt/pt/cv/243",
+      "title": "CIIE individual profile",
+      "supports": [
+        "public name",
+        "collaborating-member category",
+        "ORCID",
+        "Ciência ID",
+        "2017 doctorate and specialism"
+      ],
+      "access_method": "Institutional profile, direct retrieval and indexed content",
+      "accessed": "2026-12-06"
+    },
+    {
+      "id": "ciie_english",
+      "url": "https://ciie.fpce.up.pt/en/cv/243",
+      "title": "CIIE individual profile in English",
+      "supports": [
+        "Collaborating Members category"
+      ],
+      "access_method": "Direct institutional HTTP 200 retrieval",
+      "accessed": "2026-12-06"
+    },
+    {
+      "id": "ciie_name",
+      "url": "https://ciie.fpce.up.pt/en/ciie",
+      "title": "About CIIE",
+      "supports": [
+        "official English organization name",
+        "University of Porto relationship"
+      ],
+      "access_method": "Indexed institutional page",
+      "accessed": "2026-12-06"
+    },
+    {
+      "id": "orcid_api",
+      "url": "https://pub.orcid.org/v3.0/0000-0003-3369-1285/person",
+      "title": "ORCID public person API",
+      "supports": [
+        "name Rui da Silva",
+        "ORCID identifier",
+        "Ciência ID linked as self by CIÊNCIAVITAE"
+      ],
+      "access_method": "Direct public JSON API, HTTP 200; identity and external-ID fields inspected",
+      "accessed": "2026-12-06"
+    },
+    {
+      "id": "ciencia",
+      "url": "https://www.cienciavitae.pt/en/D812-4D7C-403A",
+      "title": "CiênciaVitae researcher record",
+      "supports": [
+        "full name Rui Manuel Ferreira da Silva",
+        "Ciência ID",
+        "ORCID",
+        "completed doctorate in 2017",
+        "formal specialism in Portuguese: Desenvolvimento Curricular"
+      ],
+      "access_method": "Indexed researcher record; direct retrieval was temporarily unavailable",
+      "accessed": "2026-12-06"
+    },
+    {
+      "id": "sussex",
+      "url": "https://www.sussex.ac.uk/research/centres/centre-for-international-education/people-and-contacts/research-fellows",
+      "title": "University of Sussex CIE Research Fellows",
+      "supports": [
+        "Visiting Research Fellow affiliation",
+        "link back to the personal website"
+      ],
+      "access_method": "Institutional directory page",
+      "accessed": "2026-12-06"
+    },
+    {
+      "id": "cie_report",
+      "url": "https://www.sussex.ac.uk/research/centres/centre-for-international-education/documents/cie-annual-report-2024-25-final-04-09.pdf",
+      "title": "CIE Annual Report 2024/25",
+      "supports": [
+        "Advisory Group membership within the 2024/25 report period"
+      ],
+      "location": "Printed page 55, PDF page 57, CIE Members / Advisory Group",
+      "access_method": "Official PDF retrieved with HTTP 200; text and page block coordinates checked",
+      "accessed": "2026-12-06"
+    },
+    {
+      "id": "uminho",
+      "url": "https://www.ie.uminho.pt/pt/Eventos/ProvasAcademicas/Paginas/ProvasdeDoutoramento.aspx",
+      "title": "University of Minho doctoral-defence register",
+      "supports": [
+        "full name",
+        "Educational Sciences doctorate",
+        "formal specialism in Portuguese: Desenvolvimento Curricular",
+        "defence date 2017-03-28"
+      ],
+      "access_method": "Official university register and indexed extract",
+      "accessed": "2026-12-06"
+    },
+    {
+      "id": "gces_address",
+      "url": "https://kneopen.com/gespr/article/view/21283/",
+      "title": "GESPR presidential address, published 26 August 2026",
+      "supports": [
+        "GCES presidential-address authorship",
+        "2026–2027 agenda",
+        "author identity and ORCID"
+      ],
+      "access_method": "Official publisher page",
+      "accessed": "2026-12-06"
+    },
+    {
+      "id": "gces_pdf",
+      "url": "https://knepublishing.com/index.php/gespr/article/download/21283/32221",
+      "title": "Publisher PDF of the 2026 GCES presidential address",
+      "supports": [
+        "Author Biography identifies the GCES President"
+      ],
+      "access_method": "Official publisher PDF, direct HTTP 200 retrieval",
+      "accessed": "2026-12-06"
+    },
+    {
+      "id": "researchgate",
+      "url": "https://www.researchgate.net/profile/Rui-Silva-29",
+      "title": "ResearchGate profile",
+      "supports": [
+        "name",
+        "matching publications",
+        "backlink to the personal WordPress website"
+      ],
+      "access_method": "Public profile; the old author-linked /Rui_Silva54/ address redirects here",
+      "accessed": "2026-12-06"
+    },
+    {
+      "id": "author_specialism",
+      "title": "Author confirmation of the English doctoral specialism",
+      "source_type": "author confirmation",
+      "confirmed_by": "Rui da Silva",
+      "accessed": "2026-12-06",
+      "supports": [
+        "English designation Curriculum Studies"
+      ],
+      "access_method": "Explicit correction supplied by the author during review"
+    },
+    {
+      "id": "author_ceaup",
+      "title": "Author confirmation of CEAUP affiliation",
+      "source_type": "author confirmation",
+      "confirmed_by": "Rui da Silva",
+      "accessed": "2026-12-06",
+      "supports": [
+        "current collaborating researcher affiliation with CEAUP"
+      ],
+      "access_method": "Explicit affiliation supplied by the author during review"
+    },
+    {
+      "id": "ceaup_organization",
+      "title": "CEAUP official website",
+      "url": "https://africanos.eu/",
+      "accessed": "2026-12-06",
+      "supports": [
+        "organization identity: Centro de Estudos Africanos da Universidade do Porto"
+      ],
+      "access_method": "Official website; affiliation status is separately confirmed by the author"
+    }
+  ],
+  "doi_author_confirmation": {
+    "status": "no_doi_author_confirmed",
+    "confirmed_by": "Rui da Silva",
+    "date": "2026-12-06",
+    "record_ids": [
+      "rdasilva-024",
+      "rdasilva-028",
+      "rdasilva-029",
+      "rdasilva-030",
+      "rdasilva-043",
+      "rdasilva-044",
+      "rdasilva-045",
+      "rdasilva-046",
+      "rdasilva-047",
+      "rdasilva-049",
+      "rdasilva-050"
+    ],
+    "scope": "The eleven publications themselves; not containing books or reviewed works.",
+    "effect": "doi remains null, earlier searches remain historical evidence, and DOI-existence pending items are closed."
+  },
+  "technical_references": [
+    {
+      "url": "https://schema.org/Person",
+      "purpose": "Person properties and affiliation/alumniOf/identifier usage"
+    },
+    {
+      "url": "https://schema.org/identifier",
+      "purpose": "PropertyValue identifiers"
+    },
+    {
+      "url": "https://schema.org/OrganizationRole",
+      "purpose": "Qualified membership role for GCES"
+    }
+  ],
+  "limits": [
+    "The institutional CIE Advisory Group source documents 2024/25; no current term boundary has been established.",
+    "Google Scholar and LinkedIn are retained as links selected by the author; full destination content was not inspected.",
+    "The update is a prepared static-site package; no live publication or search-engine indexing is asserted."
+  ],
+  "package_checks": {
+    "publication_count": 50,
+    "preferred_doi_count": 38,
+    "author_confirmed_no_doi_count": 11,
+    "other_publication_objects_unchanged": 39,
+    "bibliographic_citation_fields_unchanged": 50,
+    "bibliography_markdown_and_bibtex_unchanged": true,
+    "standalone_and_embedded_person_equal": true,
+    "person_id_preserved": true,
+    "sameAs_person_profile_count": 6,
+    "explicit_author_identifiers": 2,
+    "academic_affiliations_not_asserted_as_employment": true,
+    "academic_scope_respected": true,
+    "profile_intro_consistent": true,
+    "html_outside_profile_and_jsonld_unchanged": true,
+    "other_academic_documents_unchanged": 5,
+    "llms_full_consistent": true,
+    "repository_builder_idempotent": true,
+    "local_html_references_checked": 19,
+    "academic_affiliation_count": 3,
+    "CEAUP_separate_from_CIIE": true
+  },
+  "terminology_correction": {
+    "date": "2026-12-06",
+    "field": "English doctoral specialism",
+    "value": "Curriculum Studies",
+    "confirmed_by": "Rui da Silva",
+    "source_type": "author confirmation",
+    "scope": "English designation only; the Portuguese formal specialism, institution and degree year remain unchanged."
+  },
+  "terminology_update_checks": {
+    "baseline_version": "1.5",
+    "English_specialism_consistent": true,
+    "Portuguese_formal_degree_wording_preserved": true,
+    "all_50_publication_records_unchanged": true,
+    "Person_JSON_LD_synchronized_after_CEAUP_addition": true
+  },
+  "author_affiliation_update": {
+    "date": "2026-12-06",
+    "organization": "CEAUP",
+    "role": "Collaborating researcher",
+    "confirmed_by": "Rui da Silva",
+    "source": "author_ceaup"
+  }
+}

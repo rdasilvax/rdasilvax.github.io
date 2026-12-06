@@ -1,0 +1,4579 @@
+[
+  {
+    "id": "rdasilva-001",
+    "year": 2026,
+    "contributors": [
+      "Coelho, D. P.",
+      "Silva, R. da"
+    ],
+    "title": "Higher education in times of conflict: a systematic mapping review",
+    "container": "Globalisation, Societies and Education 24(1), 205–225",
+    "type": "article",
+    "source": "https://www.tandfonline.com/doi/abs/10.1080/14767724.2025.2499608",
+    "doi": "10.1080/14767724.2025.2499608",
+    "verification": "DOI registration and work identity verified; bibliographic fields reconciled against publisher or journal sources and Crossref. Source-specific date or role differences are recorded explicitly.",
+    "authors": [
+      {
+        "given": "Dalila Pinto",
+        "family": "Coelho"
+      },
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      }
+    ],
+    "journal": "Globalisation, Societies and Education",
+    "volume": "24",
+    "issue": "1",
+    "pages": "205-225",
+    "year_online": 2025,
+    "year_print": 2026,
+    "date_online": "2025-05-20",
+    "date_print": "2026-01-02",
+    "verification_sources": [
+      {
+        "url": "https://www.tandfonline.com/doi/abs/10.1080/14767724.2025.2499608",
+        "title": "Higher education in times of conflict: a systematic mapping review",
+        "fields": [
+          "DOI",
+          "title",
+          "authors",
+          "issue year",
+          "volume",
+          "issue",
+          "pages",
+          "online date"
+        ],
+        "access_method": "indexed publisher page",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://api.crossref.org/works/10.1080/14767724.2025.2499608",
+        "title": "Crossref DOI record",
+        "fields": [
+          "DOI identity",
+          "title",
+          "authors (cross-checked)",
+          "bibliographic metadata"
+        ],
+        "access_method": "Direct public Crossref REST API response",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "verification_status": "verified_doi",
+    "last_verified": "2026-12-06",
+    "verification_pending": [],
+    "verification_notes": [
+      "Existing final issue citation is correct; preserve 2026 rather than replacing it with the 2025 first-online date."
+    ],
+    "registry_metadata": {
+      "registry": "Crossref",
+      "type": "journal-article",
+      "published_online": "2025-05-20",
+      "published_print": "2026-01-02",
+      "published": "2025-05-20"
+    },
+    "citation_year_basis": "Final journal issue year when assigned; otherwise the verified online publication year.",
+    "citation_note": "First published online in 2025; cited using the final 2026 journal issue."
+  },
+  {
+    "id": "rdasilva-002",
+    "year": 2026,
+    "contributors": [
+      "Silva, R. da"
+    ],
+    "title": "Comparing from Here: The Gulf, International Assessments, and the Technological Promise",
+    "container": "Gulf Education and Social Policy Review 7(2), 369–380",
+    "type": "article",
+    "source": "https://kneopen.com/gespr/article/view/21283/",
+    "doi": "10.18502/gespr.v7i2.21283",
+    "verification": "DOI registration and work identity verified; bibliographic fields reconciled against publisher or journal sources and Crossref. Source-specific date or role differences are recorded explicitly.",
+    "authors": [
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      }
+    ],
+    "journal": "Gulf Education and Social Policy Review",
+    "volume": "7",
+    "issue": "2",
+    "pages": "369-380",
+    "year_online": 2026,
+    "date_online": "2026-08-26",
+    "verification_sources": [
+      {
+        "url": "https://kneopen.com/gespr/article/view/21283/",
+        "title": "Comparing from Here: The Gulf, International Assessments, and the Technological Promise",
+        "fields": [
+          "DOI",
+          "title",
+          "author",
+          "year",
+          "volume",
+          "issue",
+          "pages",
+          "online date"
+        ],
+        "access_method": "publisher page",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://api.crossref.org/works/10.18502/gespr.v7i2.21283",
+        "title": "Crossref DOI record",
+        "fields": [
+          "DOI identity",
+          "title",
+          "authors (cross-checked)",
+          "bibliographic metadata"
+        ],
+        "access_method": "Direct public Crossref REST API response",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "verification_status": "verified_doi",
+    "last_verified": "2026-12-06",
+    "verification_pending": [],
+    "verification_notes": [
+      "The publisher has migrated the journal from knepublishing.com to kneopen.com. The DOI resolves to the same work; replace the generic journal-index source with this article-specific source."
+    ],
+    "registry_metadata": {
+      "registry": "Crossref",
+      "type": "journal-article",
+      "published_online": "2026-08-26",
+      "published": "2026-08-26"
+    },
+    "citation_year_basis": "Final journal issue year when assigned; otherwise the verified online publication year."
+  },
+  {
+    "id": "rdasilva-003",
+    "year": 2025,
+    "contributors": [
+      "Carvalho, C.",
+      "Barreto, M. A.",
+      "Santos, F.",
+      "Silva, R. da",
+      "Jabula, I."
+    ],
+    "title": "Mapping PALOP student mobility and institutional responses in Portuguese higher education",
+    "container": "Studies in Higher Education, 1–18",
+    "type": "article",
+    "source": "https://ciencia.iscte-iul.pt/publications/mapping-palop-student-mobility-and-institutional-responses-in-portuguese-higher-education/114679",
+    "doi": "10.1080/03075079.2025.2601881",
+    "verification": "DOI registration and work identity verified; bibliographic fields reconciled against publisher or journal sources and Crossref. Source-specific date or role differences are recorded explicitly.",
+    "authors": [
+      {
+        "given": "Clara",
+        "family": "Carvalho"
+      },
+      {
+        "given": "Maria Antónia",
+        "family": "Barreto"
+      },
+      {
+        "given": "Filipe",
+        "family": "Santos"
+      },
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      },
+      {
+        "given": "Isaiete",
+        "family": "Jabula"
+      }
+    ],
+    "journal": "Studies in Higher Education",
+    "pages": "1-18",
+    "year_online": 2025,
+    "date_online": "2025-12-15",
+    "publication_status": "advance online publication",
+    "verification_sources": [
+      {
+        "url": "https://ciencia.iscte-iul.pt/publications/mapping-palop-student-mobility-and-institutional-responses-in-portuguese-higher-education/114679",
+        "title": "Mapping PALOP student mobility and institutional responses in Portuguese higher education",
+        "fields": [
+          "DOI",
+          "title",
+          "authors",
+          "journal",
+          "online date",
+          "unassigned final issue"
+        ],
+        "access_method": "institutional publication record",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://api.crossref.org/works/10.1080/03075079.2025.2601881",
+        "title": "Crossref DOI record",
+        "fields": [
+          "DOI identity",
+          "title",
+          "authors (cross-checked)",
+          "bibliographic metadata"
+        ],
+        "access_method": "Direct public Crossref REST API response",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "verification_status": "verified_doi",
+    "last_verified": "2026-12-06",
+    "verification_pending": [
+      "Final volume and issue have not been confirmed."
+    ],
+    "verification_notes": [
+      "Crossref and the institutional publication record have no final volume/issue assigned. Retain online-publication year 2025 and do not fabricate final issue details. Crossref supplies pages 1-18."
+    ],
+    "registry_metadata": {
+      "registry": "Crossref",
+      "type": "journal-article",
+      "published_online": "2025-12-15",
+      "published": "2025-12-15"
+    },
+    "citation_year_basis": "Final journal issue year when assigned; otherwise the verified online publication year."
+  },
+  {
+    "id": "rdasilva-004",
+    "year": 2025,
+    "contributors": [
+      "Silva, R. da",
+      "Oliveira, J.",
+      "Morgado, N. S."
+    ],
+    "title": "Acesso à educação, atores externos e crises crónicas: Uma análise a partir da Guiné-Bissau",
+    "container": "Education Policy Analysis Archives 33(40)",
+    "type": "article",
+    "source": "https://epaa.asu.edu/index.php/epaa/article/download/8708/3546/42501",
+    "doi": "10.14507/epaa.33.8708",
+    "verification": "DOI registration and work identity verified; bibliographic fields reconciled against publisher or journal sources and Crossref. Source-specific date or role differences are recorded explicitly.",
+    "authors": [
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      },
+      {
+        "given": "Joana",
+        "family": "Oliveira"
+      },
+      {
+        "given": "N'Cak Silva",
+        "family": "Morgado"
+      }
+    ],
+    "journal": "Education Policy Analysis Archives",
+    "volume": "33",
+    "issue": "40",
+    "year_online": 2025,
+    "date_online": "2025-06-17",
+    "verification_sources": [
+      {
+        "url": "https://epaa.asu.edu/index.php/epaa/article/download/8708/3546/42501",
+        "title": "Acesso à educação, atores externos e crises crónicas: Uma análise a partir da Guiné-Bissau",
+        "fields": [
+          "DOI",
+          "title",
+          "authors",
+          "volume",
+          "number",
+          "publication date"
+        ],
+        "access_method": "indexed publisher PDF first page",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://api.crossref.org/works/10.14507/epaa.33.8708",
+        "title": "Crossref DOI record",
+        "fields": [
+          "DOI identity",
+          "title",
+          "authors (cross-checked)",
+          "bibliographic metadata"
+        ],
+        "access_method": "Direct public Crossref REST API response",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "verification_status": "verified_doi",
+    "last_verified": "2026-12-06",
+    "verification_pending": [],
+    "verification_notes": [
+      "Publisher PDF explicitly labels Volume 33 Número 40; its recommended citation is 33(40). Crossref omits number 40. Do not infer a page range from PDF length. The journal has parallel English/Portuguese names; current English journal title is retained."
+    ],
+    "registry_metadata": {
+      "registry": "Crossref",
+      "type": "journal-article",
+      "published_online": "2025-06-17",
+      "published": "2025-06-17"
+    },
+    "citation_year_basis": "Final journal issue year when assigned; otherwise the verified online publication year."
+  },
+  {
+    "id": "rdasilva-005",
+    "year": 2024,
+    "contributors": [
+      "Adrião, T.",
+      "Silva, R. da"
+    ],
+    "title": "New Philanthropy in Brazil Education: An Analysis of the 3M Approach of Lemann Foundation and the Discursive Practices in Social Media",
+    "container": "Comparative Education Review 68(4), 761–783",
+    "type": "article",
+    "source": "https://www.journals.uchicago.edu/doi/abs/10.1086/733517",
+    "doi": "10.1086/733517",
+    "verification": "DOI registration and work identity verified; bibliographic fields reconciled against publisher or journal sources and Crossref. Source-specific date or role differences are recorded explicitly.",
+    "authors": [
+      {
+        "given": "Theresa",
+        "family": "Adrião"
+      },
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      }
+    ],
+    "journal": "Comparative Education Review",
+    "volume": "68",
+    "issue": "4",
+    "pages": "761-783",
+    "year_print": 2024,
+    "year_online": 2025,
+    "date_print": "2024-11-01",
+    "date_online": "2025-01-13",
+    "verification_sources": [
+      {
+        "url": "https://www.journals.uchicago.edu/doi/abs/10.1086/733517",
+        "title": "New Philanthropy in Brazil Education: An Analysis of the 3M Approach of Lemann Foundation and the Discursive Practices in Social Media",
+        "fields": [
+          "DOI",
+          "title",
+          "authors",
+          "volume",
+          "issue",
+          "pages",
+          "issue date",
+          "online date"
+        ],
+        "access_method": "indexed publisher article page",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://api.crossref.org/works/10.1086/733517",
+        "title": "Crossref DOI record",
+        "fields": [
+          "DOI identity",
+          "title",
+          "authors (cross-checked)",
+          "bibliographic metadata"
+        ],
+        "access_method": "Direct public Crossref REST API response",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "verification_status": "verified_doi",
+    "last_verified": "2026-12-06",
+    "verification_pending": [],
+    "verification_notes": [
+      "Publisher explicitly assigns volume 68 issue 4 to 1 November 2024 but reports online publication 13 January 2025. Crossref print date agrees with 2024. Retain 2024 for the issue citation and record the later online date separately. This is a publisher date difference, not a wrong DOI."
+    ],
+    "registry_metadata": {
+      "registry": "Crossref",
+      "type": "journal-article",
+      "published_print": "2024-11-01",
+      "published": "2024-11-01"
+    },
+    "citation_year_basis": "Final journal issue year when assigned; otherwise the verified online publication year.",
+    "citation_note": "The journal issue is dated 2024; the publisher reports online publication in January 2025."
+  },
+  {
+    "id": "rdasilva-006",
+    "year": 2025,
+    "contributors": [
+      "Mula-Falcón, J.",
+      "Viseu, S.",
+      "Silva, R. da"
+    ],
+    "title": "Early Career Academic’s Associations: A Study of Resistance and Empowerment on Social Media",
+    "container": "Higher Education Policy 38(2), 386–407",
+    "type": "article",
+    "source": "https://link.springer.com/article/10.1057/s41307-024-00353-4",
+    "doi": "10.1057/s41307-024-00353-4",
+    "verification": "DOI registration and work identity verified; bibliographic fields reconciled against publisher or journal sources and Crossref. Source-specific date or role differences are recorded explicitly.",
+    "authors": [
+      {
+        "given": "Javier",
+        "family": "Mula-Falcón"
+      },
+      {
+        "given": "Sofia",
+        "family": "Viseu"
+      },
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      }
+    ],
+    "journal": "Higher Education Policy",
+    "volume": "38",
+    "issue": "2",
+    "pages": "386-407",
+    "year_print": 2025,
+    "year_online": 2024,
+    "date_print": "2025-06",
+    "date_online": "2024-04-04",
+    "verification_sources": [
+      {
+        "url": "https://link.springer.com/article/10.1057/s41307-024-00353-4",
+        "title": "Early Career Academic’s Associations: A Study of Resistance and Empowerment on Social Media",
+        "fields": [
+          "DOI",
+          "title",
+          "authors",
+          "volume",
+          "pages",
+          "citation year",
+          "issue date",
+          "online date"
+        ],
+        "access_method": "publisher page",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://api.crossref.org/works/10.1057/s41307-024-00353-4",
+        "title": "Crossref DOI record",
+        "fields": [
+          "DOI identity",
+          "title",
+          "authors (cross-checked)",
+          "bibliographic metadata"
+        ],
+        "access_method": "Direct public Crossref REST API response",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "verification_status": "verified_doi",
+    "last_verified": "2026-12-06",
+    "verification_pending": [],
+    "verification_notes": [
+      "Springer recommended citation is Higher Education Policy 38, 386–407 (2025), issue date June 2025; Crossref confirms issue 2. Preserve first-online date 4 April 2024."
+    ],
+    "registry_metadata": {
+      "registry": "Crossref",
+      "type": "journal-article",
+      "published_online": "2024-04-04",
+      "published_print": "2025-06",
+      "published": "2024-04-04"
+    },
+    "citation_year_basis": "Final journal issue year when assigned; otherwise the verified online publication year.",
+    "citation_note": "First published online in 2024; cited using the final 2025 journal issue."
+  },
+  {
+    "id": "rdasilva-007",
+    "year": 2024,
+    "contributors": [
+      "Araujo, F. de S.",
+      "Silva, R. da"
+    ],
+    "title": "Organizações não governamentais na educação: Mapeamento de atuação nos Países Africanos de Língua Oficial Portuguesa – PALOP",
+    "container": "Caminhos da Educação: diálogos, culturas e diversidades 6(3), 1–19",
+    "type": "article",
+    "source": "https://periodicos.ufpi.br/index.php/cedsd/article/view/5886",
+    "doi": "10.26694/caedu.v6i3.5886",
+    "verification": "DOI registration and work identity verified; bibliographic fields reconciled against publisher or journal sources and Crossref. Source-specific date or role differences are recorded explicitly.",
+    "authors": [
+      {
+        "given": "Felipe de Souza",
+        "family": "Araujo"
+      },
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      }
+    ],
+    "journal": "Caminhos da Educação: diálogos, culturas e diversidades",
+    "volume": "6",
+    "issue": "3",
+    "pages": "1-19",
+    "year_online": 2024,
+    "date_online": "2024-12-06",
+    "verification_sources": [
+      {
+        "url": "https://periodicos.ufpi.br/index.php/cedsd/article/view/5886",
+        "title": "Organizações não governamentais na educação: Mapeamento de atuação nos Países Africanos de Língua Oficial Portuguesa – PALOP",
+        "fields": [
+          "DOI",
+          "title",
+          "authors",
+          "volume",
+          "issue",
+          "pages",
+          "date"
+        ],
+        "access_method": "publisher page",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://periodicos.ufpi.br/index.php/cedsd/article/download/5886/4906/26173",
+        "title": "Publisher PDF for NGO/PALOP article",
+        "fields": [
+          "title without country tag",
+          "authors",
+          "journal",
+          "volume",
+          "issue",
+          "pages",
+          "year"
+        ],
+        "access_method": "indexed publisher PDF",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://api.crossref.org/works/10.26694/caedu.v6i3.5886",
+        "title": "Crossref DOI record",
+        "fields": [
+          "DOI identity",
+          "title",
+          "authors (cross-checked)",
+          "bibliographic metadata"
+        ],
+        "access_method": "Direct public Crossref REST API response",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "verification_status": "verified_doi",
+    "last_verified": "2026-12-06",
+    "verification_pending": [],
+    "verification_notes": [
+      "The OJS landing page includes a parenthetical country tag (Portugal), but the title printed in the article PDF does not; preserve the PDF title without appending that tag. Author name in PDF is Araujo, without acute accent."
+    ],
+    "registry_metadata": {
+      "registry": "Crossref",
+      "type": "journal-article",
+      "published_online": "2024-12-06",
+      "published": "2024-12-06"
+    },
+    "citation_year_basis": "Final journal issue year when assigned; otherwise the verified online publication year."
+  },
+  {
+    "id": "rdasilva-008",
+    "year": 2025,
+    "contributors": [
+      "Silva, R. da",
+      "Adrião, T."
+    ],
+    "title": "To tweet, or not to tweet, that is the question: the Ayrton Senna Institute and education policy movement in Brazil",
+    "container": "Globalisation, Societies and Education 23(3), 725–737",
+    "type": "article",
+    "source": "https://www.tandfonline.com/doi/abs/10.1080/14767724.2023.2225445",
+    "doi": "10.1080/14767724.2023.2225445",
+    "verification": "DOI registration and work identity verified; bibliographic fields reconciled against publisher or journal sources and Crossref. Source-specific date or role differences are recorded explicitly.",
+    "authors": [
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      },
+      {
+        "given": "Theresa",
+        "family": "Adrião"
+      }
+    ],
+    "journal": "Globalisation, Societies and Education",
+    "volume": "23",
+    "issue": "3",
+    "pages": "725-737",
+    "year_print": 2025,
+    "year_online": 2023,
+    "date_online": "2023-06-19",
+    "verification_sources": [
+      {
+        "url": "https://www.tandfonline.com/doi/abs/10.1080/14767724.2023.2225445",
+        "title": "To tweet, or not to tweet, that is the question: the Ayrton Senna Institute and education policy movement in Brazil",
+        "fields": [
+          "DOI",
+          "title",
+          "authors",
+          "volume",
+          "issue",
+          "pages",
+          "issue year",
+          "online date"
+        ],
+        "access_method": "indexed publisher article page",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://api.crossref.org/works/10.1080/14767724.2023.2225445",
+        "title": "Crossref DOI record",
+        "fields": [
+          "DOI identity",
+          "title",
+          "authors (cross-checked)",
+          "bibliographic metadata"
+        ],
+        "access_method": "Direct public Crossref REST API response",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "verification_status": "verified_doi",
+    "last_verified": "2026-12-06",
+    "verification_pending": [],
+    "verification_notes": [
+      "Final issue is volume 23 issue 3 (2025); 2023 is the first-online year. The original repository omitted the word \"that\" in the title."
+    ],
+    "registry_metadata": {
+      "registry": "Crossref",
+      "type": "journal-article",
+      "published_online": "2023-06-19",
+      "published_print": "2025-05-27",
+      "published": "2023-06-19"
+    },
+    "citation_year_basis": "Final journal issue year when assigned; otherwise the verified online publication year.",
+    "date_print": "2025-05-27",
+    "citation_note": "First published online in 2023; cited using the final 2025 journal issue."
+  },
+  {
+    "id": "rdasilva-009",
+    "year": 2022,
+    "contributors": [
+      "Silva, R. da",
+      "Oliveira, J."
+    ],
+    "title": "Global education policy in African fragile and conflict-affected states: examining the Global Partnership for Education",
+    "container": "Globalisation, Societies and Education 20(4), 508–522",
+    "type": "article",
+    "source": "https://www.tandfonline.com/doi/abs/10.1080/14767724.2021.1947201",
+    "doi": "10.1080/14767724.2021.1947201",
+    "verification": "DOI registration and work identity verified; bibliographic fields reconciled against publisher or journal sources and Crossref. Source-specific date or role differences are recorded explicitly.",
+    "authors": [
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      },
+      {
+        "given": "Joana",
+        "family": "Oliveira"
+      }
+    ],
+    "journal": "Globalisation, Societies and Education",
+    "volume": "20",
+    "issue": "4",
+    "pages": "508-522",
+    "year_print": 2022,
+    "year_online": 2021,
+    "date_online": "2021-06-30",
+    "date_print": "2022-08-08",
+    "verification_sources": [
+      {
+        "url": "https://www.tandfonline.com/doi/abs/10.1080/14767724.2021.1947201",
+        "title": "Global education policy in African fragile and conflict-affected states: examining the Global Partnership for Education",
+        "fields": [
+          "DOI",
+          "title",
+          "authors",
+          "volume",
+          "issue",
+          "pages",
+          "issue year",
+          "online date"
+        ],
+        "access_method": "indexed publisher article page",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://api.crossref.org/works/10.1080/14767724.2021.1947201",
+        "title": "Crossref DOI record",
+        "fields": [
+          "DOI identity",
+          "title",
+          "authors (cross-checked)",
+          "bibliographic metadata"
+        ],
+        "access_method": "Direct public Crossref REST API response",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "verification_status": "verified_doi",
+    "last_verified": "2026-12-06",
+    "verification_pending": [],
+    "verification_notes": [
+      "Existing final issue year 2022 is correct; first online date is 30 June 2021."
+    ],
+    "registry_metadata": {
+      "registry": "Crossref",
+      "type": "journal-article",
+      "published_online": "2021-06-30",
+      "published_print": "2022-08-08",
+      "published": "2021-06-30"
+    },
+    "citation_year_basis": "Final journal issue year when assigned; otherwise the verified online publication year."
+  },
+  {
+    "id": "rdasilva-010",
+    "year": 2022,
+    "contributors": [
+      "Silva, R. da",
+      "Delgado, C."
+    ],
+    "title": "Objetivo Desenvolvimento Sustentável 4, nas redes sociais. O que se pode concluir? Análise do Twitter de 2020 a 2022",
+    "container": "Africana Studia 38, 117–125",
+    "type": "article",
+    "source": "https://ojs.letras.up.pt/index.php/AfricanaStudia/article/download/13360/12065",
+    "doi": "10.21747/0874-2375/afr38a8",
+    "verification": "Core bibliographic identity and supported citation fields checked against the listed publisher or institutional sources. The preferred DOI registration and resolver redirect were also verified; the publisher evidence establishes work identity.",
+    "authors": [
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      },
+      {
+        "given": "Carla",
+        "family": "Delgado"
+      }
+    ],
+    "year_print": 2022,
+    "year_online": 2023,
+    "date_online": "2023",
+    "journal": "Africana Studia",
+    "issue": "38",
+    "pages": "117-125",
+    "url": "https://ojs.letras.up.pt/index.php/AfricanaStudia/article/view/13360",
+    "publication_status": "published",
+    "citation_note": "The journal issue is dated 2022; Crossref records online publication in 2023.",
+    "verification_sources": [
+      {
+        "url": "https://ojs.letras.up.pt/index.php/AfricanaStudia/article/download/13360/12065",
+        "title": "Africana Studia 38: article PDF",
+        "fields": [
+          "title",
+          "authors",
+          "issue",
+          "pages",
+          "year_print"
+        ],
+        "access_method": "Direct publisher HTTP 200 PDF; pdftotext extraction of cover and first/last article pages",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://ojs.letras.up.pt/index.php/AfricanaStudia/article/download/13362/12066#page=1",
+        "title": "Africana Studia no. 38 cover",
+        "fields": [
+          "issue",
+          "year_print",
+          "title",
+          "authors"
+        ],
+        "access_method": "Search-indexed publisher PDF cover",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://africanos.eu/index.php/en/news/item/594-africana-studia-no-38-%C3%A1frica-e-os-ods-objetivos-com-futuro",
+        "title": "CEAUP issue 38 announcement and contents",
+        "fields": [
+          "title",
+          "authors",
+          "issue",
+          "first_page"
+        ],
+        "access_method": "Search-indexed publisher announcement",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://api.crossref.org/works/10.21747/0874-2375/afr38a8",
+        "title": "Crossref metadata for 10.21747/0874-2375/afr38a8",
+        "fields": [
+          "doi",
+          "title",
+          "authors",
+          "issue",
+          "pages",
+          "year_online"
+        ],
+        "access_method": "Crossref public API title-search response; exact DOI item matched against publisher",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "last_verified": "2026-12-06",
+    "verification_notes": [
+      "Retain the issue/imprint year 2022 for the citation. Do not replace it with Crossref online year 2023.",
+      "The issue DOI 10.21747/0874-2375/afr38 is not the article DOI.",
+      "The direct article PDF is ten PDF pages including the cover; actual article pagination is 117–125."
+    ],
+    "verification_pending": [],
+    "verification_status": "verified_doi",
+    "identifier_search": {
+      "checked_at": "2026-12-06",
+      "doi": "verified",
+      "scope": "Publisher/institutional sources listed below, plus a Crossref title-candidate search. Search results alone were not treated as identity confirmation."
+    },
+    "registered_title": "Objetivo Desenvolvimento Sustentável 4, nas redes sociais. O que se pode concluir? Análise do Twitter de 2020 a 2022",
+    "registry_metadata": {
+      "registry": "Crossref",
+      "type": "journal-article",
+      "published_online": "2023",
+      "published": "2023"
+    },
+    "doi_resolver_check": {
+      "checked_at": "2026-12-06T04:49:12+00:00",
+      "method": "HEAD; redirects not followed",
+      "http_status": 302,
+      "location": "https://ojs.letras.up.pt/index.php/AfricanaStudia/article/view/13360/12065",
+      "scope": "DOI resolver only; this check does not establish publisher access or open-access status."
+    },
+    "citation_year_basis": "Printed or assigned issue year when supported; online/platform dates are retained separately."
+  },
+  {
+    "id": "rdasilva-011",
+    "year": 2021,
+    "contributors": [
+      "Silva, R. da",
+      "Oliveira, J."
+    ],
+    "title": "A Parceria Global para a Educação no Twitter: análise das tendências e das agendas veiculadas",
+    "container": "Revista Lusófona de Educação 54, 73–86",
+    "type": "article",
+    "source": "https://recil.ulusofona.pt/server/api/core/bitstreams/aa288c47-a8d8-41f1-9d44-f5eb7de15b41/content",
+    "doi": "10.24140/issn.1645-7250.rle54.05",
+    "verification": "DOI registration and work identity verified; bibliographic fields reconciled against publisher or journal sources and Crossref. Source-specific date or role differences are recorded explicitly.",
+    "authors": [
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      },
+      {
+        "given": "Joana",
+        "family": "Oliveira"
+      }
+    ],
+    "journal": "Revista Lusófona de Educação",
+    "issue": "54",
+    "pages": "73-86",
+    "year_issue": 2021,
+    "year_online": 2022,
+    "date_online": "2022-03-22",
+    "citation_year_basis": "Issue year printed in publisher PDF and OJS issue label",
+    "verification_sources": [
+      {
+        "url": "https://recil.ulusofona.pt/server/api/core/bitstreams/aa288c47-a8d8-41f1-9d44-f5eb7de15b41/content",
+        "title": "A Parceria Global para a Educação no Twitter: publisher PDF in institutional repository",
+        "fields": [
+          "DOI",
+          "title",
+          "authors",
+          "issue number",
+          "pages",
+          "printed issue year"
+        ],
+        "access_method": "publisher PDF from publishing institution repository",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://revistas.ulusofona.pt/index.php/rleducacao/article/view/8174",
+        "title": "A Parceria Global para a Educação no Twitter: OJS article page",
+        "fields": [
+          "title",
+          "authors",
+          "online date",
+          "issue label"
+        ],
+        "access_method": "indexed publisher article page",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://revistas.ulusofona.pt/index.php/rleducacao/issue/view/813",
+        "title": "Revista Lusófona de Educação issue 54 (2021)",
+        "fields": [
+          "issue label",
+          "online date"
+        ],
+        "access_method": "indexed publisher issue page",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://api.crossref.org/works/10.24140/issn.1645-7250.rle54.05",
+        "title": "Crossref DOI record",
+        "fields": [
+          "DOI identity",
+          "title",
+          "authors (cross-checked)",
+          "bibliographic metadata"
+        ],
+        "access_method": "Direct public Crossref REST API response",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "verification_status": "verified_doi",
+    "last_verified": "2026-12-06",
+    "verification_pending": [],
+    "verification_notes": [
+      "Date discrepancy preserved explicitly: printed PDF and issue label state 2021; OJS publication and generated citation and Crossref dates state 2022-03-22. Retain 2021 as issue-year citation and separately retain actual online publication date. Crossref author metadata incorrectly includes Universidade do Porto and Instituto Politécnico de Viana do Castelo as authors; these are affiliations. Only the two individual authors in the publisher PDF and OJS byline are used. Crossref records 54 as issue, not volume; preserve the simple 54, 73–86 citation rather than duplicating 54(54)."
+    ],
+    "registry_metadata": {
+      "registry": "Crossref",
+      "type": "journal-article",
+      "published_online": "2022-03-22",
+      "published_print": "2022-03-22",
+      "published": "2022-03-22"
+    },
+    "citation_note": "Cited using the 2021 issue year printed in the article. The journal website and Crossref report online publication in March 2022."
+  },
+  {
+    "id": "rdasilva-012",
+    "year": 2021,
+    "contributors": [
+      "Silva, R. da",
+      "Adrião, T."
+    ],
+    "title": "Redes Sociais e Política Educacional: Análise do Instituto Ayrton Senna no Twitter de 2013 a 2020",
+    "container": "Revista Brasileira de Política e Administração da Educação 37(3), 1413–1440",
+    "type": "article",
+    "source": "https://educa.fcc.org.br/scielo.php?lng=pt&nrm=iso&pid=S2447-41932021000301413&script=sci_arttext&tlng=pt",
+    "doi": "10.21573/vol37n32021.111567",
+    "verification": "DOI registration and work identity verified; bibliographic fields reconciled against publisher or journal sources and Crossref. Source-specific date or role differences are recorded explicitly.",
+    "authors": [
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      },
+      {
+        "given": "Theresa",
+        "family": "Adrião"
+      }
+    ],
+    "journal": "Revista Brasileira de Política e Administração da Educação",
+    "volume": "37",
+    "issue": "3",
+    "pages": "1413-1440",
+    "year_online": 2021,
+    "date_online": "2021-12-10",
+    "verification_sources": [
+      {
+        "url": "https://api.crossref.org/works/10.21573/vol37n32021.111567",
+        "title": "Crossref DOI metadata",
+        "fields": [
+          "DOI",
+          "title",
+          "authors",
+          "publication metadata"
+        ],
+        "access_method": "Direct public Crossref REST API response",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://educa.fcc.org.br/scielo.php?lng=pt&nrm=iso&pid=S2447-41932021000301413&script=sci_arttext&tlng=pt",
+        "title": "Redes sociais e política educacional",
+        "fields": [
+          "DOI",
+          "title",
+          "authors",
+          "journal",
+          "volume",
+          "issue",
+          "year"
+        ],
+        "access_method": "publisher/journal webpage",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://educa.fcc.org.br/pdf/rbpae/v37n3/1678-166X-rbpae-37-3-1413.pdf",
+        "title": "Publisher article PDF, first page",
+        "fields": [
+          "pages",
+          "title",
+          "authors",
+          "DOI",
+          "volume",
+          "issue",
+          "year"
+        ],
+        "access_method": "PDF downloaded directly from journal hosting platform; pdftotext first page",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "verification_status": "verified_doi",
+    "last_verified": "2026-12-06",
+    "verification_pending": [],
+    "verification_notes": [
+      "Crossref registers online publication 2021-12-10. Educ@ reports Epub 15-Mar-2022, apparently the platform appearance; journal issue and printed PDF are 2021, so retain 2021."
+    ],
+    "registry_metadata": {
+      "registry": "Crossref",
+      "type": "journal-article",
+      "published_online": "2021-12-10",
+      "published": "2021-12-10"
+    },
+    "citation_year_basis": "Final journal issue year when assigned; otherwise the verified online publication year."
+  },
+  {
+    "id": "rdasilva-013",
+    "year": 2021,
+    "contributors": [
+      "Silva, R. da",
+      "Oliveira, J."
+    ],
+    "title": "A Parceria Global pela Educação e o Financiamento da Educação: países, atores e contribuições",
+    "container": "FINEDUCA – Revista de Financiamento da Educação 11, Article 36, 1–18",
+    "type": "article",
+    "source": "https://seer.ufrgs.br/fineduca/article/download/113005/64909",
+    "doi": "10.22491/2236-5907113005",
+    "verification": "Core bibliographic identity and supported citation fields checked against the listed publisher or institutional sources. The preferred DOI registration and resolver redirect were also verified; the publisher evidence establishes work identity.",
+    "authors": [
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      },
+      {
+        "given": "Joana",
+        "family": "Oliveira"
+      }
+    ],
+    "year_online": 2021,
+    "date_online": "2021-10-14",
+    "publication_date": "2021-10-14",
+    "journal": "FINEDUCA – Revista de Financiamento da Educação",
+    "volume": "11",
+    "article_number": "36",
+    "pages": "1-18",
+    "url": "https://seer.ufrgs.br/fineduca/article/view/113005",
+    "publication_status": "published",
+    "publication_date_precision": "day",
+    "verification_sources": [
+      {
+        "url": "https://seer.ufrgs.br/fineduca/article/download/113005/64909",
+        "title": "FINEDUCA article PDF",
+        "fields": [
+          "title",
+          "authors",
+          "volume",
+          "article_number",
+          "pages",
+          "year",
+          "doi"
+        ],
+        "access_method": "Direct publisher HTTP 200 PDF, first and last printed pages; also indexed publisher PDF",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://seer.ufrgs.br/fineduca/article/view/113005",
+        "title": "FINEDUCA article landing page",
+        "fields": [
+          "title",
+          "authors",
+          "volume",
+          "publication_date"
+        ],
+        "access_method": "Direct publisher HTTP 200 HTML, citation metadata and displayed publication date",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://api.crossref.org/works/10.22491/2236-5907113005",
+        "title": "Crossref metadata for 10.22491/2236-5907113005",
+        "fields": [
+          "doi",
+          "title",
+          "authors",
+          "date_online"
+        ],
+        "access_method": "Crossref public API title-search response; exact DOI item matched against publisher",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "last_verified": "2026-12-06",
+    "verification_notes": [
+      "PDF heading and running citation state Volume 11 – 2021 | n. 36. The OJS annual issue and citation metadata provide volume 11 and no separate issue number. Number 36 is retained as the numbered article/item within the annual volume rather than asserting a separate issue 36.",
+      "Pages 1–18 are printed article pagination, not an e-locator. Both the item number and printed pages are available.",
+      "A tool retrieval failure was followed by successful ordinary HTTP retrieval; the DOI has not been classified as broken."
+    ],
+    "verification_pending": [],
+    "verification_status": "verified_doi",
+    "identifier_search": {
+      "checked_at": "2026-12-06",
+      "doi": "verified",
+      "scope": "Publisher/institutional sources listed below, plus a Crossref title-candidate search. Search results alone were not treated as identity confirmation."
+    },
+    "registered_title": "A Parceria Global pela Educação e o Financiamento da Educação: países, atores e contribuições",
+    "registry_metadata": {
+      "registry": "Crossref",
+      "type": "journal-article",
+      "published_online": "2021-10-14",
+      "published": "2021-10-14"
+    },
+    "doi_resolver_check": {
+      "checked_at": "2026-12-06T04:49:25+00:00",
+      "method": "HEAD; redirects not followed",
+      "http_status": 302,
+      "location": "https://seer.ufrgs.br/fineduca/article/view/113005/64909",
+      "scope": "DOI resolver only; this check does not establish publisher access or open-access status."
+    },
+    "citation_year_basis": "Printed or assigned issue year when supported; online/platform dates are retained separately."
+  },
+  {
+    "id": "rdasilva-014",
+    "year": 2020,
+    "contributors": [
+      "Silva, R. da",
+      "Oliveira, J."
+    ],
+    "title": "Privatização da educação em 24 países africanos: tendências, pontos comuns e atípicos",
+    "container": "Educação & Sociedade 41, e238622",
+    "type": "article",
+    "source": "https://www.scielo.br/j/es/a/p9RyKML6HwprLvTZVLwsYzw/?lang=pt",
+    "doi": "10.1590/ES.238622",
+    "verification": "DOI registration and work identity verified; bibliographic fields reconciled against publisher or journal sources and Crossref. Source-specific date or role differences are recorded explicitly.",
+    "authors": [
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      },
+      {
+        "given": "Joana",
+        "family": "Oliveira"
+      }
+    ],
+    "journal": "Educação & Sociedade",
+    "volume": "41",
+    "article_number": "e238622",
+    "year_online": 2020,
+    "date_online": "2020-09-25",
+    "verification_sources": [
+      {
+        "url": "https://api.crossref.org/works/10.1590/ES.238622",
+        "title": "Crossref DOI metadata",
+        "fields": [
+          "DOI",
+          "title",
+          "authors",
+          "publication metadata"
+        ],
+        "access_method": "Direct public Crossref REST API response",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://www.scielo.br/j/es/a/p9RyKML6HwprLvTZVLwsYzw/?lang=pt",
+        "title": "Privatização da educação em 24 países africanos",
+        "fields": [
+          "DOI",
+          "title",
+          "authors",
+          "journal",
+          "volume",
+          "year",
+          "article number"
+        ],
+        "access_method": "publisher/journal webpage",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://www.scielo.br/j/es/a/p9RyKML6HwprLvTZVLwsYzw/?lang=pt",
+        "title": "SciELO recommended citation",
+        "fields": [
+          "online date",
+          "article number"
+        ],
+        "access_method": "indexed extract of publisher-hosted article",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "verification_status": "verified_doi",
+    "last_verified": "2026-12-06",
+    "verification_pending": [],
+    "verification_notes": [
+      "Confirmed e238622 is an article identifier, not a page range. Preserve DOI spelling; DOI case differences are immaterial."
+    ],
+    "registry_metadata": {
+      "registry": "Crossref",
+      "type": "journal-article",
+      "published_online": "2020",
+      "published": "2020"
+    },
+    "citation_year_basis": "Final journal issue year when assigned; otherwise the verified online publication year."
+  },
+  {
+    "id": "rdasilva-015",
+    "year": 2020,
+    "contributors": [
+      "Silva, R. da",
+      "Oliveira, J."
+    ],
+    "title": "Impactos e Efeitos de Programas de Cooperação para o Desenvolvimento em Escolas: Um olhar focado sobre o programa de apoio ao sistema educativo da Guiné-Bissau",
+    "container": "Cadernos de Estudos Africanos 39, 85–111",
+    "type": "article",
+    "source": "https://journals.openedition.org/cea/pdf/4826",
+    "doi": "10.4000/cea.4826",
+    "verification": "DOI registration and work identity verified; bibliographic fields reconciled against publisher or journal sources and Crossref. Source-specific date or role differences are recorded explicitly.",
+    "authors": [
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      },
+      {
+        "given": "Joana",
+        "family": "Oliveira"
+      }
+    ],
+    "journal": "Cadernos de Estudos Africanos",
+    "issue": "39",
+    "pages": "85-111",
+    "year_online": 2020,
+    "year_print": 2020,
+    "date_print": "2020-07-01",
+    "date_online": "2020-09-23",
+    "verification_sources": [
+      {
+        "url": "https://api.crossref.org/works/10.4000/cea.4826",
+        "title": "Crossref DOI metadata",
+        "fields": [
+          "DOI",
+          "title",
+          "authors",
+          "publication metadata"
+        ],
+        "access_method": "Direct public Crossref REST API response",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://journals.openedition.org/cea/pdf/4826",
+        "title": "OpenEdition published article PDF, front matter",
+        "fields": [
+          "DOI",
+          "title",
+          "authors",
+          "issue",
+          "pages",
+          "print date",
+          "online date"
+        ],
+        "access_method": "indexed extract of publisher PDF",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://revistas.rcaap.pt/cea/article/view/30536",
+        "title": "Cadernos de Estudos Africanos article record",
+        "fields": [
+          "DOI",
+          "title",
+          "authors",
+          "journal",
+          "issue year"
+        ],
+        "access_method": "publisher/journal webpage",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "verification_status": "verified_doi",
+    "last_verified": "2026-12-06",
+    "verification_pending": [],
+    "verification_notes": [
+      "RCAAP/OJS page lists Publicado 28-03-2023, but links to issue No.39 (2020). Original OpenEdition PDF and Crossref confirm 2020; the later platform timestamp must not replace the citation year.",
+      "No volume is asserted: 39 is the issue number. Direct DOI/HTML access sometimes met an anti-bot page; this is not evidence of a broken DOI."
+    ],
+    "registry_metadata": {
+      "registry": "Crossref",
+      "type": "journal-article",
+      "published_print": "2020-07-01",
+      "published": "2020-07-01"
+    },
+    "citation_year_basis": "Final journal issue year when assigned; otherwise the verified online publication year."
+  },
+  {
+    "id": "rdasilva-016",
+    "year": 2020,
+    "contributors": [
+      "Martins, B.",
+      "Silva, R. da",
+      "Coelho, L. S."
+    ],
+    "title": "O Poder Simbólico e a Cooperação Portuguesa: Uma análise sobre o papel da língua",
+    "container": "Cadernos de Estudos Africanos 39, 17–30",
+    "type": "article",
+    "source": "https://journals.openedition.org/cea/4706",
+    "doi": "10.4000/cea.4706",
+    "verification": "DOI registration and work identity verified; bibliographic fields reconciled against publisher or journal sources and Crossref. Source-specific date or role differences are recorded explicitly.",
+    "authors": [
+      {
+        "given": "Bruna",
+        "family": "Martins"
+      },
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      },
+      {
+        "given": "La Salete",
+        "family": "Coelho"
+      }
+    ],
+    "journal": "Cadernos de Estudos Africanos",
+    "issue": "39",
+    "pages": "17-30",
+    "verification_sources": [
+      {
+        "url": "https://api.crossref.org/works/10.4000/cea.4706",
+        "title": "Crossref DOI metadata",
+        "fields": [
+          "DOI",
+          "title",
+          "authors",
+          "publication metadata"
+        ],
+        "access_method": "Direct public Crossref REST API response",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://journals.openedition.org/cea/4706",
+        "title": "O Poder Simbólico e a Cooperação Portuguesa",
+        "fields": [
+          "DOI",
+          "title",
+          "authors",
+          "journal",
+          "issue",
+          "pages",
+          "year"
+        ],
+        "access_method": "DOI resolver redirected to publisher article; initially readable",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "verification_status": "verified_doi",
+    "last_verified": "2026-12-06",
+    "verification_pending": [],
+    "verification_notes": [
+      "No volume is asserted: 39 is the issue number. Later requests encountered an anti-bot page; initial publisher retrieval provided the bibliographic data."
+    ],
+    "registry_metadata": {
+      "registry": "Crossref",
+      "type": "journal-article",
+      "published_print": "2020-07-01",
+      "published": "2020-07-01"
+    },
+    "citation_year_basis": "Final journal issue year when assigned; otherwise the verified online publication year."
+  },
+  {
+    "id": "rdasilva-017",
+    "year": 2020,
+    "contributors": [
+      "Adrião, T.",
+      "Silva, R. da"
+    ],
+    "title": "Public funding to private providers of compulsory education: crossed looks between Brazil and Portugal in the context of globalisations",
+    "container": "Globalisation, Societies and Education 18(4), 420–434",
+    "type": "article",
+    "source": "https://www.tandfonline.com/doi/abs/10.1080/14767724.2020.1764336",
+    "doi": "10.1080/14767724.2020.1764336",
+    "verification": "DOI registration and work identity verified; bibliographic fields reconciled against publisher or journal sources and Crossref. Source-specific date or role differences are recorded explicitly.",
+    "authors": [
+      {
+        "given": "Theresa",
+        "family": "Adrião"
+      },
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      }
+    ],
+    "journal": "Globalisation, Societies and Education",
+    "volume": "18",
+    "issue": "4",
+    "pages": "420-434",
+    "year_online": 2020,
+    "date_online": "2020-05-15",
+    "verification_sources": [
+      {
+        "url": "https://www.tandfonline.com/doi/abs/10.1080/14767724.2020.1764336",
+        "title": "Public funding to private providers of compulsory education",
+        "fields": [
+          "DOI",
+          "title",
+          "authors",
+          "pages",
+          "online date"
+        ],
+        "access_method": "indexed publisher article page",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://www.uni-kassel.de/forschung/files/Incher/FID_Documents/2020_INCHER_Compilation_of_Journals_and_Abstracts.pdf",
+        "title": "University of Kassel journal compilation, publisher abstract and reference",
+        "fields": [
+          "journal",
+          "volume",
+          "issue",
+          "pages",
+          "year"
+        ],
+        "access_method": "institutional compilation of journal metadata",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://api.crossref.org/works/10.1080/14767724.2020.1764336",
+        "title": "Crossref DOI record",
+        "fields": [
+          "DOI registration",
+          "title and contributor metadata",
+          "bibliographic fields"
+        ],
+        "access_method": "Direct public Crossref REST API response",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "verification_status": "verified_doi",
+    "last_verified": "2026-12-06",
+    "verification_pending": [],
+    "verification_notes": [
+      "Title, authors, pages and online date match the publisher record. Volume/issue also corroborated by an institutional compilation. Direct publisher retrieval returned an access error, not a DOI invalidity result."
+    ],
+    "registry_metadata": {
+      "registry": "Crossref",
+      "type": "journal-article",
+      "published_online": "2020-05-15",
+      "published_print": "2020-08-07",
+      "published": "2020-05-15"
+    },
+    "citation_year_basis": "Final journal issue year when assigned; otherwise the verified online publication year."
+  },
+  {
+    "id": "rdasilva-018",
+    "year": 2020,
+    "contributors": [
+      "Marshall, J. H.",
+      "Nicolai, M.",
+      "Silva, R. da"
+    ],
+    "title": "Out-of-school children in Guinea-Bissau: A mixed-methods analysis",
+    "container": "International Journal of Educational Development 77, 102223",
+    "type": "article",
+    "source": "https://www.sciencedirect.com/science/article/abs/pii/S0738059320303825",
+    "doi": "10.1016/j.ijedudev.2020.102223",
+    "verification": "DOI registration and work identity verified; bibliographic fields reconciled against publisher or journal sources and Crossref. Source-specific date or role differences are recorded explicitly.",
+    "authors": [
+      {
+        "given": "Jeffery H.",
+        "family": "Marshall"
+      },
+      {
+        "given": "Mathilde",
+        "family": "Nicolai"
+      },
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      }
+    ],
+    "journal": "International Journal of Educational Development",
+    "volume": "77",
+    "article_number": "102223",
+    "year_print": 2020,
+    "date_print": "2020-09",
+    "verification_sources": [
+      {
+        "url": "https://api.crossref.org/works/10.1016/j.ijedudev.2020.102223",
+        "title": "Crossref DOI metadata",
+        "fields": [
+          "DOI",
+          "title",
+          "authors",
+          "publication metadata"
+        ],
+        "access_method": "Direct public Crossref REST API response",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0738059320303825",
+        "title": "Out-of-school children in Guinea-Bissau",
+        "fields": [
+          "DOI",
+          "title",
+          "journal",
+          "volume",
+          "article number",
+          "issue date"
+        ],
+        "access_method": "indexed publisher article page",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "verification_status": "verified_doi",
+    "last_verified": "2026-12-06",
+    "verification_pending": [],
+    "verification_notes": [
+      "102223 is the article number (Crossref repeats it in page and article-number). Export as article number rather than treating it as conventional pagination."
+    ],
+    "registry_metadata": {
+      "registry": "Crossref",
+      "type": "journal-article",
+      "published_print": "2020-09",
+      "published": "2020-09"
+    },
+    "citation_year_basis": "Final journal issue year when assigned; otherwise the verified online publication year."
+  },
+  {
+    "id": "rdasilva-019",
+    "year": 2020,
+    "contributors": [
+      "Silva, R. da",
+      "Oliveira, J."
+    ],
+    "title": "Support for teachers in challenging situations as a factor of change: reflections from a continuing professional development programme in Guinea-Bissau",
+    "container": "FIRE: Forum for International Research in Education 6(2), 71–88",
+    "type": "article",
+    "source": "https://files.eric.ed.gov/fulltext/EJ1248140.pdf",
+    "doi": "10.32865/fire202062181",
+    "verification": "Core bibliographic identity and supported citation fields checked against the listed publisher or institutional sources. The preferred DOI registration and resolver redirect were also verified; the publisher evidence establishes work identity.",
+    "authors": [
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      },
+      {
+        "given": "Joana",
+        "family": "Oliveira"
+      }
+    ],
+    "year_online": 2020,
+    "date_online": "2020-02-04",
+    "publication_date": "2020-02-04",
+    "journal": "FIRE: Forum for International Research in Education",
+    "volume": "6",
+    "issue": "2",
+    "pages": "71-88",
+    "url": "https://fire-ojs-ttu.tdl.org/fire/index.php/FIRE/article/view/181",
+    "publication_status": "published",
+    "publication_date_precision": "day",
+    "verification_sources": [
+      {
+        "url": "https://files.eric.ed.gov/fulltext/EJ1248140.pdf",
+        "title": "FIRE article PDF preserved by ERIC",
+        "fields": [
+          "title",
+          "authors",
+          "year",
+          "volume",
+          "issue",
+          "pages"
+        ],
+        "access_method": "Publisher-formatted PDF hosted by ERIC; first page metadata",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://www.ipvc.pt/wp-content/uploads/2020/09/RAC-ESE-Educacao-Pre-Escolar-e-Ensino-do-1o-Ciclo-do-EB-2019_20.pdf#page=15",
+        "title": "IPVC programme annual report",
+        "fields": [
+          "doi",
+          "title",
+          "year",
+          "volume",
+          "issue",
+          "pages"
+        ],
+        "access_method": "Search-indexed institutional report",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://api.crossref.org/works/10.32865/fire202062181",
+        "title": "Crossref metadata for 10.32865/fire202062181",
+        "fields": [
+          "doi",
+          "title",
+          "authors",
+          "volume",
+          "issue",
+          "date_online"
+        ],
+        "access_method": "Crossref public API title-search response; exact DOI item matched against publisher",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "last_verified": "2026-12-06",
+    "verification_notes": [
+      "Crossref omits pagination; pages 71–88 are supplied by the publisher-formatted PDF.",
+      "The legacy publisher landing page was inaccessible to the web tool; this is not evidence that the registered DOI is invalid."
+    ],
+    "verification_pending": [],
+    "verification_status": "verified_doi",
+    "identifier_search": {
+      "checked_at": "2026-12-06",
+      "doi": "verified",
+      "scope": "Publisher/institutional sources listed below, plus a Crossref title-candidate search. Search results alone were not treated as identity confirmation."
+    },
+    "registered_title": "Support for teachers in challenging situations as a factor of change: reflections from a continuing professional development programme in Guinea-Bissau",
+    "registry_metadata": {
+      "registry": "Crossref",
+      "type": "journal-article",
+      "published_online": "2020-02-04",
+      "published": "2020-02-04"
+    },
+    "doi_resolver_check": {
+      "checked_at": "2026-12-06T04:49:38+00:00",
+      "method": "HEAD; redirects not followed",
+      "http_status": 302,
+      "location": "https://fire-ojs-ttu.tdl.org/fire/index.php/FIRE/article/view/181",
+      "scope": "DOI resolver only; this check does not establish publisher access or open-access status."
+    },
+    "citation_year_basis": "Printed or assigned issue year when supported; online/platform dates are retained separately."
+  },
+  {
+    "id": "rdasilva-020",
+    "year": 2019,
+    "contributors": [
+      "Silva, R. da"
+    ],
+    "title": "Impactos e efeitos de um programa de ajuda pública ao desenvolvimento em escolas públicas e privadas: um caso na Guiné-Bissau",
+    "container": "Revista Brasileira de Política e Administração da Educação 35(1), 99–118",
+    "type": "article",
+    "source": "https://educa.fcc.org.br/pdf/rbpae/v35n1/2447-4193-rbpae-35-01-99.pdf",
+    "doi": "10.21573/vol1n12019.89874",
+    "verification": "DOI registration and work identity verified; bibliographic fields reconciled against publisher or journal sources and Crossref. Source-specific date or role differences are recorded explicitly.",
+    "authors": [
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      }
+    ],
+    "journal": "Revista Brasileira de Política e Administração da Educação",
+    "volume": "35",
+    "issue": "1",
+    "pages": "99-118",
+    "verification_sources": [
+      {
+        "url": "https://educa.fcc.org.br/pdf/rbpae/v35n1/2447-4193-rbpae-35-01-99.pdf",
+        "title": "Published journal PDF, pp.99–118",
+        "fields": [
+          "DOI",
+          "title",
+          "authors",
+          "journal",
+          "volume",
+          "issue",
+          "pages",
+          "year"
+        ],
+        "access_method": "publisher PDF",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://educa.fcc.org.br/scielo.php?lng=es&nrm=iso&pid=S2447-41932019000100099&script=sci_arttext&tlng=pt",
+        "title": "Educ@ article HTML",
+        "fields": [
+          "DOI",
+          "author",
+          "journal",
+          "volume",
+          "issue",
+          "year"
+        ],
+        "access_method": "publisher/journal webpage",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://api.crossref.org/works/10.21573/vol1n12019.89874",
+        "title": "Crossref DOI record",
+        "fields": [
+          "DOI registration",
+          "title and contributor metadata",
+          "bibliographic fields"
+        ],
+        "access_method": "Direct public Crossref REST API response",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "verification_status": "verified_doi",
+    "last_verified": "2026-12-06",
+    "verification_pending": [],
+    "verification_notes": [
+      "The Educ@ HTML incorrectly has provadas in the Portuguese title; its published PDF clearly has privadas. Preserve the correct existing title rather than propagating the HTML typo.",
+      "Printed pages 099–118 are normalized to 99–118."
+    ],
+    "registry_metadata": {
+      "registry": "Crossref",
+      "type": "journal-article",
+      "published_online": "2019-05-22",
+      "published": "2019-05-22"
+    },
+    "citation_year_basis": "Final journal issue year when assigned; otherwise the verified online publication year."
+  },
+  {
+    "id": "rdasilva-021",
+    "year": 2018,
+    "contributors": [
+      "Rehder, M.",
+      "Silva, R. da",
+      "Monteiro, T."
+    ],
+    "title": "Da Guiné-Bissau ao Brasil: impactos da instabilidade política na manutenção dos princípios constitucionais para a educação",
+    "container": "Educação & Sociedade 39(145), 962–979",
+    "type": "article",
+    "source": "https://www.scielo.br/j/es/a/VfhbcHmQV6ZqvgTh6LBTCVM/?format=html&lang=pt",
+    "doi": "10.1590/es0101-73302018201813",
+    "verification": "DOI registration and work identity verified; bibliographic fields reconciled against publisher or journal sources and Crossref. Source-specific date or role differences are recorded explicitly.",
+    "authors": [
+      {
+        "given": "Maria",
+        "family": "Rehder"
+      },
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      },
+      {
+        "given": "Talismã Nice Fero Gomes Dias da Silva",
+        "family": "Monteiro"
+      }
+    ],
+    "journal": "Educação & Sociedade",
+    "volume": "39",
+    "issue": "145",
+    "pages": "962-979",
+    "year_online": 2018,
+    "verification_sources": [
+      {
+        "url": "https://api.crossref.org/works/10.1590/es0101-73302018201813",
+        "title": "Crossref DOI metadata",
+        "fields": [
+          "DOI",
+          "title",
+          "authors",
+          "publication metadata"
+        ],
+        "access_method": "Direct public Crossref REST API response",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://www.scielo.br/j/es/a/VfhbcHmQV6ZqvgTh6LBTCVM/?format=html&lang=pt",
+        "title": "Da Guiné-Bissau ao Brasil",
+        "fields": [
+          "DOI",
+          "title",
+          "authors",
+          "journal",
+          "volume",
+          "issue",
+          "pages",
+          "year"
+        ],
+        "access_method": "indexed publisher article page",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "verification_status": "verified_doi",
+    "last_verified": "2026-12-06",
+    "verification_pending": [],
+    "verification_notes": [
+      "Normalize all-capitals publisher title to sentence case; preserve the substantive wording. Exact author names are provided for structured metadata."
+    ],
+    "registry_metadata": {
+      "registry": "Crossref",
+      "type": "journal-article",
+      "published_online": "2018-12",
+      "published": "2018-12"
+    },
+    "citation_year_basis": "Final journal issue year when assigned; otherwise the verified online publication year."
+  },
+  {
+    "id": "rdasilva-022",
+    "year": 2018,
+    "contributors": [
+      "Silva, R. da"
+    ],
+    "title": "O papel da parceria global para a educação na promoção dos referentes da globalização nos planos setoriais da educação dos PALOP",
+    "container": "Revista on line de Política e Gestão Educacional 22(esp3), 1258–1275",
+    "type": "article",
+    "source": "https://periodicos.fclar.unesp.br/rpge/en/article/view/12010",
+    "doi": "10.22633/rpge.v22iesp3.12010",
+    "verification": "DOI registration and work identity verified; bibliographic fields reconciled against publisher or journal sources and Crossref. Source-specific date or role differences are recorded explicitly.",
+    "authors": [
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      }
+    ],
+    "journal": "Revista on line de Política e Gestão Educacional",
+    "volume": "22",
+    "issue": "esp3",
+    "pages": "1258-1275",
+    "year_online": 2018,
+    "date_online": "2018-12-02",
+    "verification_sources": [
+      {
+        "url": "https://api.crossref.org/works/10.22633/rpge.v22iesp3.12010",
+        "title": "Crossref DOI metadata",
+        "fields": [
+          "DOI",
+          "title",
+          "authors",
+          "publication metadata"
+        ],
+        "access_method": "Direct public Crossref REST API response",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://periodicos.fclar.unesp.br/rpge/en/article/view/12010",
+        "title": "The global partnership for education role in the education sectorial papers from lusophone africa",
+        "fields": [
+          "DOI",
+          "author",
+          "journal",
+          "volume",
+          "issue",
+          "pages",
+          "year",
+          "online date"
+        ],
+        "access_method": "indexed official journal page",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "verification_status": "verified_doi",
+    "last_verified": "2026-12-06",
+    "verification_pending": [],
+    "verification_notes": [
+      "English interface exposes an English translated title; retain the Portuguese original supplied by Crossref."
+    ],
+    "registry_metadata": {
+      "registry": "Crossref",
+      "type": "journal-article",
+      "published_online": "2018-12-02",
+      "published": "2018-12-02"
+    },
+    "citation_year_basis": "Final journal issue year when assigned; otherwise the verified online publication year."
+  },
+  {
+    "id": "rdasilva-023",
+    "year": 2017,
+    "contributors": [
+      "Silva, R. da",
+      "Oliveira, J."
+    ],
+    "title": "40 years of educational research in Guinea-Bissau: Mapping the terrain",
+    "container": "International Journal of Educational Development 57, 21–29",
+    "type": "article",
+    "source": "https://www.sciencedirect.com/science/article/abs/pii/S073805931730295X",
+    "doi": "10.1016/j.ijedudev.2017.09.003",
+    "verification": "DOI registration and work identity verified; bibliographic fields reconciled against publisher or journal sources and Crossref. Source-specific date or role differences are recorded explicitly.",
+    "authors": [
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      },
+      {
+        "given": "Joana",
+        "family": "Oliveira"
+      }
+    ],
+    "journal": "International Journal of Educational Development",
+    "volume": "57",
+    "pages": "21-29",
+    "year_print": 2017,
+    "date_print": "2017-11",
+    "verification_sources": [
+      {
+        "url": "https://api.crossref.org/works/10.1016/j.ijedudev.2017.09.003",
+        "title": "Crossref DOI metadata",
+        "fields": [
+          "DOI",
+          "title",
+          "authors",
+          "publication metadata"
+        ],
+        "access_method": "Direct public Crossref REST API response",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S073805931730295X",
+        "title": "40 years of educational research in Guinea-Bissau",
+        "fields": [
+          "DOI",
+          "title",
+          "journal",
+          "volume",
+          "pages",
+          "issue date"
+        ],
+        "access_method": "indexed publisher article page",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "verification_status": "verified_doi",
+    "last_verified": "2026-12-06",
+    "verification_pending": [],
+    "verification_notes": [],
+    "registry_metadata": {
+      "registry": "Crossref",
+      "type": "journal-article",
+      "published_print": "2017-11",
+      "published": "2017-11"
+    },
+    "citation_year_basis": "Final journal issue year when assigned; otherwise the verified online publication year."
+  },
+  {
+    "id": "rdasilva-024",
+    "year": 2017,
+    "contributors": [
+      "Silva, R. da",
+      "Silva, R.",
+      "Silva, M. F."
+    ],
+    "title": "Sindicalismo, professores e Educação para Todos: reflexões sobre a Guiné-Bissau e Moçambique",
+    "container": "Africana Studia 28, 143–152",
+    "type": "article",
+    "source": "https://ojs.letras.up.pt/index.php/AfricanaStudia/article/download/7606/6974/24660",
+    "doi": null,
+    "verification": "Core bibliographic identity and supported citation fields checked against the listed publisher or institutional sources. The author explicitly confirmed on 2026-12-06 that this publication has no work-specific DOI. Earlier identifier-search evidence is retained separately.",
+    "authors": [
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      },
+      {
+        "given": "Rosa",
+        "family": "Silva"
+      },
+      {
+        "given": "Miguel Filipe",
+        "family": "Silva"
+      }
+    ],
+    "year_print": 2017,
+    "journal": "Africana Studia",
+    "issue": "28",
+    "pages": "143-152",
+    "url": "https://ojs.letras.up.pt/index.php/AfricanaStudia/article/view/7606",
+    "platform_publication_date": "2020-05-12",
+    "publication_status": "published",
+    "verification_sources": [
+      {
+        "url": "https://ojs.letras.up.pt/index.php/AfricanaStudia/article/download/7606/6974/24660",
+        "title": "Sindicalismo: publisher PDF",
+        "fields": [
+          "title",
+          "authors",
+          "year_print",
+          "issue",
+          "pages"
+        ],
+        "access_method": "publisher page or PDF via web retrieval",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://ojs.letras.up.pt/index.php/AfricanaStudia/article/view/7606",
+        "title": "Sindicalismo: journal landing page",
+        "fields": [
+          "authors",
+          "issue",
+          "year_print",
+          "platform_publication_date"
+        ],
+        "access_method": "publisher page or PDF via web retrieval",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "last_verified": "2026-12-06",
+    "verification_notes": [
+      "Citation year remains 2017 (printed issue), not the OJS upload/publication field dated 2020-05-12. The original first online date is not established.",
+      "No DOI found in the checked publisher page/PDF or the completed Crossref title search. This is not proof that no DOI exists.",
+      "Do not merge Rosa Silva with Rui da Silva despite overlapping initials."
+    ],
+    "verification_pending": [],
+    "verification_status": "source_verified",
+    "identifier_search": {
+      "checked_at": "2026-12-06",
+      "doi": "not_found_in_consulted_sources",
+      "scope": "Publisher/institutional sources listed below, plus a Crossref title-candidate search. Search results alone were not treated as identity confirmation."
+    },
+    "citation_year_basis": "Printed or assigned issue year when supported; online/platform dates are retained separately.",
+    "doi_status": "no_doi_author_confirmed",
+    "doi_status_date": "2026-12-06",
+    "doi_status_source": {
+      "source_type": "author statement",
+      "author": "Rui da Silva",
+      "statement": "The author explicitly confirmed that this publication has no work-specific DOI.",
+      "scope": "The identified publication itself; not a containing volume, a reviewed book, an ISBN or another identifier.",
+      "access_method": "Explicit confirmation by the author in the conversation",
+      "confirmed_at": "2026-12-06"
+    }
+  },
+  {
+    "id": "rdasilva-025",
+    "year": 2017,
+    "contributors": [
+      "Santos, J.",
+      "Silva, R. da"
+    ],
+    "title": "Theory and praxis: reflections and lessons from a bilateral educational aid programme in Guinea-Bissau",
+    "container": "Globalisation, Societies and Education 15(2), 202–216",
+    "type": "article",
+    "source": "https://www.tandfonline.com/doi/abs/10.1080/14767724.2016.1195722",
+    "doi": "10.1080/14767724.2016.1195722",
+    "verification": "DOI registration and work identity verified; bibliographic fields reconciled against publisher or journal sources and Crossref. Source-specific date or role differences are recorded explicitly.",
+    "authors": [
+      {
+        "given": "Júlio Gonçalves dos",
+        "family": "Santos"
+      },
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      }
+    ],
+    "registered_title": "Theory and praxis: reflections and lessons from a bilateral educational aid programme in Guinea-Bissau",
+    "year_online": 2016,
+    "year_print": 2017,
+    "journal": "Globalisation, Societies and Education",
+    "volume": "15",
+    "issue": "2",
+    "pages": "202-216",
+    "date_online": "2016-07-17",
+    "date_print": "2017-03-15",
+    "verification_sources": [
+      {
+        "url": "https://api.crossref.org/works/10.1080/14767724.2016.1195722",
+        "title": "Crossref work record",
+        "fields": [
+          "DOI",
+          "registered title",
+          "authors",
+          "publication dates",
+          "container metadata",
+          "pages when present"
+        ],
+        "access_method": "Direct public Crossref REST API response",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://www.tandfonline.com/doi/abs/10.1080/14767724.2016.1195722",
+        "title": "Taylor & Francis: Theory and praxis",
+        "fields": [
+          "title",
+          "authors",
+          "year",
+          "volume",
+          "issue",
+          "pages",
+          "online date"
+        ],
+        "access_method": "publisher web page or indexed extract",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "verification_status": "verified_doi",
+    "last_verified": "2026-12-06",
+    "verification_pending": [],
+    "verification_notes": [
+      "Correct title uses programme, not program. Bibliographic year is issue year 2017; first online was 2016."
+    ],
+    "registry_metadata": {
+      "registry": "Crossref",
+      "type": "journal-article",
+      "published_online": "2016-07-17",
+      "published_print": "2017-03-15",
+      "published": "2016-07-17"
+    },
+    "citation_year_basis": "Final journal issue year when assigned; otherwise the verified online publication year."
+  },
+  {
+    "id": "rdasilva-026",
+    "year": 2016,
+    "contributors": [
+      "Morgado, J. C.",
+      "Santos, J.",
+      "Silva, R. da"
+    ],
+    "title": "Currículo, memória e fragilidades: contributos para (re)pensar a educação na Guiné-Bissau",
+    "container": "Configurações 17, 57–77",
+    "type": "article",
+    "source": "https://journals.openedition.org/configuracoes/3283",
+    "doi": "10.4000/configuracoes.3283",
+    "verification": "Core bibliographic identity and supported citation fields checked against the listed publisher or institutional sources. The preferred DOI registration and resolver redirect were also verified; the publisher evidence establishes work identity.",
+    "authors": [
+      {
+        "given": "José Carlos",
+        "family": "Morgado"
+      },
+      {
+        "given": "Júlio",
+        "family": "Santos"
+      },
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      }
+    ],
+    "year_print": 2016,
+    "year_online": 2016,
+    "date_print": "2016-06-27",
+    "date_online": "2016-06-30",
+    "publication_date": "2016-06-27",
+    "journal": "Configurações",
+    "issue": "17",
+    "pages": "57-77",
+    "alternate_dois": [
+      "10.4000/configuracoes.2930"
+    ],
+    "url": "https://journals.openedition.org/configuracoes/3283",
+    "publication_status": "published",
+    "publication_date_precision": "day",
+    "verification_sources": [
+      {
+        "url": "https://journals.openedition.org/configuracoes/3283",
+        "title": "Current Configurações article and citation metadata",
+        "fields": [
+          "title",
+          "authors",
+          "issue",
+          "pages",
+          "doi",
+          "date_print",
+          "date_online"
+        ],
+        "access_method": "Direct publisher HTTP 200 HTML, citation metadata and article text",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://journals.openedition.org/configuracoes/pdf/3283#page=1",
+        "title": "Current publisher PDF title and bibliographic page",
+        "fields": [
+          "title",
+          "authors",
+          "year",
+          "pages",
+          "doi",
+          "date_print",
+          "date_online"
+        ],
+        "access_method": "Search-indexed publisher PDF",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://journals.openedition.org/configuracoes/pdf/3283#page=2",
+        "title": "Publisher PDF original printed first page",
+        "fields": [
+          "title",
+          "authors",
+          "pages",
+          "year"
+        ],
+        "access_method": "Search-indexed publisher PDF",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://api.crossref.org/works/10.4000/configuracoes.3283",
+        "title": "Crossref metadata for 10.4000/configuracoes.3283",
+        "fields": [
+          "title",
+          "authors",
+          "year",
+          "pages",
+          "doi"
+        ],
+        "access_method": "Crossref public API title-search response; exact DOI item matched against publisher",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://api.crossref.org/works/10.4000/configuracoes.2930",
+        "title": "Crossref metadata for 10.4000/configuracoes.2930",
+        "fields": [
+          "title",
+          "authors",
+          "year",
+          "pages",
+          "alternate_dois"
+        ],
+        "access_method": "Crossref public API title-search response; exact DOI item matched against publisher",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "last_verified": "2026-12-06",
+    "verification_notes": [
+      "Two genuine Crossref registrations exist for the same title, authors and printed pagination. The earlier .2930 was registered 2016-07-01; .3283 was registered 2016-07-25. The current publisher HTML citation_doi and PDF both explicitly select .3283.",
+      "Keep one publication and prefer .3283. Preserve .2930 only as another registered identifier for the same work, not as a second publication. Crossref does not declare an explicit alias/replacement relationship, so that formal relationship is not established.",
+      "Ordinary HTTP retrieval of the old /2930 landing page returned HTTP 404. The current /3283 returned HTTP 200 with the article; web-tool Anubis failures do not establish DOI invalidity.",
+      "Current publisher citation metadata labels 17 as citation_issue. The printed running citation says vol. 17 and Crossref .3283 stores volume 17. Prefer the current publisher issue field and do not populate both volume and issue with 17.",
+      "Use the printed byline Júlio Santos; do not silently expand his name beyond what the article prints."
+    ],
+    "verification_pending": [
+      "Formal registry replacement/alias relation between .2930 and .3283 is not declared."
+    ],
+    "verification_status": "verified_doi",
+    "identifier_search": {
+      "checked_at": "2026-12-06",
+      "doi": "verified",
+      "scope": "Publisher/institutional sources listed below, plus a Crossref title-candidate search. Search results alone were not treated as identity confirmation."
+    },
+    "citation_note": "The preferred DOI follows the current publisher citation. An older registered DOI for the same work is documented in the metadata.",
+    "registered_title": "Currículo, memória e fragilidades: contributos para (re)pensar a educação na Guiné-Bissau",
+    "registry_metadata": {
+      "registry": "Crossref",
+      "type": "journal-article",
+      "published_print": "2016",
+      "published": "2016"
+    },
+    "doi_resolver_check": {
+      "checked_at": "2026-12-06T04:49:51+00:00",
+      "method": "HEAD; redirects not followed",
+      "http_status": 302,
+      "location": "https://journals.openedition.org/configuracoes/3283",
+      "scope": "DOI resolver only; this check does not establish publisher access or open-access status."
+    },
+    "citation_year_basis": "Printed or assigned issue year when supported; online/platform dates are retained separately.",
+    "alternate_doi_note": "Both DOI records identify the same work. The current publisher citation selects .3283. Crossref does not declare a formal alias or replacement relation. The old /2930 publisher page returned HTTP 404 on 2026-12-06, although the DOI resolver itself still redirects."
+  },
+  {
+    "id": "rdasilva-027",
+    "year": 2015,
+    "contributors": [
+      "Silva, R. da",
+      "Santos, J.",
+      "Pacheco, J. A."
+    ],
+    "title": "Crossed looks: globalisations and curriculum in Guinea-Bissau",
+    "container": "Compare: A Journal of Comparative and International Education 45(6), 978–999",
+    "type": "article",
+    "source": "https://www.tandfonline.com/doi/permissions/10.1080/03057925.2015.1013018?scroll=top",
+    "doi": "10.1080/03057925.2015.1013018",
+    "verification": "DOI registration and work identity verified; bibliographic fields reconciled against publisher or journal sources and Crossref. Source-specific date or role differences are recorded explicitly.",
+    "authors": [
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      },
+      {
+        "given": "Júlio Gonçalves dos",
+        "family": "Santos"
+      },
+      {
+        "given": "José Augusto",
+        "family": "Pacheco"
+      }
+    ],
+    "registered_title": "Crossed looks: globalisations and curriculum in Guinea-Bissau",
+    "year_online": 2015,
+    "year_print": 2015,
+    "journal": "Compare: A Journal of Comparative and International Education",
+    "volume": "45",
+    "issue": "6",
+    "pages": "978-999",
+    "date_online": "2015-03-31",
+    "date_print": "2015-11-02",
+    "verification_sources": [
+      {
+        "url": "https://api.crossref.org/works/10.1080/03057925.2015.1013018",
+        "title": "Crossref work record",
+        "fields": [
+          "DOI",
+          "registered title",
+          "authors",
+          "publication dates",
+          "container metadata",
+          "pages when present"
+        ],
+        "access_method": "Direct public Crossref REST API response",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://www.tandfonline.com/doi/permissions/10.1080/03057925.2015.1013018?scroll=top",
+        "title": "Taylor & Francis: Crossed looks",
+        "fields": [
+          "title",
+          "authors",
+          "year",
+          "journal",
+          "volume",
+          "issue",
+          "pages",
+          "online date"
+        ],
+        "access_method": "publisher web page or indexed extract",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "verification_status": "verified_doi",
+    "last_verified": "2026-12-06",
+    "verification_pending": [],
+    "verification_notes": [
+      "Add complete journal title, volume 45, issue 6 and final pages 978-999. Existing 2015 year is correct."
+    ],
+    "registry_metadata": {
+      "registry": "Crossref",
+      "type": "journal-article",
+      "published_online": "2015-03-31",
+      "published_print": "2015-11-02",
+      "published": "2015-03-31"
+    },
+    "citation_year_basis": "Final journal issue year when assigned; otherwise the verified online publication year."
+  },
+  {
+    "id": "rdasilva-028",
+    "year": 2014,
+    "contributors": [
+      "Santos, J.",
+      "Silva, R. da",
+      "Mendes, C."
+    ],
+    "title": "PASEG II – uma aposta contínua na qualidade e inovação educativa na Guiné-Bissau",
+    "container": "Africana Studia 22, 59–72",
+    "type": "article",
+    "source": "https://ojs.letras.up.pt/index.php/AfricanaStudia/article/download/7485/6864/24377",
+    "doi": null,
+    "verification": "Core bibliographic identity and supported citation fields checked against the listed publisher or institutional sources. The author explicitly confirmed on 2026-12-06 that this publication has no work-specific DOI. Earlier identifier-search evidence is retained separately.",
+    "authors": [
+      {
+        "given": "Júlio",
+        "family": "Santos"
+      },
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      },
+      {
+        "given": "Carolina",
+        "family": "Mendes"
+      }
+    ],
+    "year_print": 2014,
+    "journal": "Africana Studia",
+    "issue": "22",
+    "pages": "59-72",
+    "url": "https://ojs.letras.up.pt/index.php/AfricanaStudia/article/view/7485",
+    "publication_status": "published",
+    "verification_sources": [
+      {
+        "url": "https://ojs.letras.up.pt/index.php/AfricanaStudia/article/download/7485/6864/24377",
+        "title": "PASEG II: publisher PDF",
+        "fields": [
+          "title",
+          "authors",
+          "year_print",
+          "issue",
+          "pages"
+        ],
+        "access_method": "publisher page or PDF via web retrieval",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://ojs.letras.up.pt/index.php/AfricanaStudia/article/view/7485",
+        "title": "PASEG II: journal landing page",
+        "fields": [
+          "title",
+          "authors"
+        ],
+        "access_method": "Search-indexed publisher article page",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://ojs.letras.up.pt/index.php/AfricanaStudia/issue/view/514",
+        "title": "Africana Studia no. 22 (2014) contents",
+        "fields": [
+          "issue",
+          "year",
+          "title"
+        ],
+        "access_method": "Search-indexed publisher issue page",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "last_verified": "2026-12-06",
+    "verification_notes": [
+      "The article first page states p. 59–72 and the footer names issue 22, 2014.",
+      "A submission note mentions July 2012 and revisions in 2013/2014; these are not alternative publication years.",
+      "No DOI found in the checked publisher page/PDF or Crossref title-search results. This is not proof that no DOI exists."
+    ],
+    "verification_pending": [],
+    "verification_status": "source_verified",
+    "identifier_search": {
+      "checked_at": "2026-12-06",
+      "doi": "not_found_in_consulted_sources",
+      "scope": "Publisher/institutional sources listed below, plus a Crossref title-candidate search. Search results alone were not treated as identity confirmation."
+    },
+    "citation_year_basis": "Printed or assigned issue year when supported; online/platform dates are retained separately.",
+    "doi_status": "no_doi_author_confirmed",
+    "doi_status_date": "2026-12-06",
+    "doi_status_source": {
+      "source_type": "author statement",
+      "author": "Rui da Silva",
+      "statement": "The author explicitly confirmed that this publication has no work-specific DOI.",
+      "scope": "The identified publication itself; not a containing volume, a reviewed book, an ISBN or another identifier.",
+      "access_method": "Explicit confirmation by the author in the conversation",
+      "confirmed_at": "2026-12-06"
+    }
+  },
+  {
+    "id": "rdasilva-029",
+    "year": 2014,
+    "contributors": [
+      "Silva, R. da"
+    ],
+    "title": "Globalização e currículo – um caso de estudo na Guiné-Bissau",
+    "container": "Africana Studia 22, 39–57",
+    "type": "article",
+    "source": "https://ojs.letras.up.pt/index.php/AfricanaStudia/article/download/7483/6863/24374",
+    "doi": null,
+    "verification": "Core bibliographic identity and supported citation fields checked against the listed publisher or institutional sources. The author explicitly confirmed on 2026-12-06 that this publication has no work-specific DOI. Earlier identifier-search evidence is retained separately.",
+    "authors": [
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      }
+    ],
+    "year_print": 2014,
+    "journal": "Africana Studia",
+    "issue": "22",
+    "pages": "39-57",
+    "url": "https://ojs.letras.up.pt/index.php/AfricanaStudia/article/view/7483",
+    "platform_publication_date": "2020-05-13",
+    "publication_status": "published",
+    "verification_sources": [
+      {
+        "url": "https://ojs.letras.up.pt/index.php/AfricanaStudia/article/download/7483/6863/24374",
+        "title": "Globalização e currículo: publisher PDF",
+        "fields": [
+          "title",
+          "authors",
+          "year_print",
+          "issue",
+          "pages"
+        ],
+        "access_method": "publisher page or PDF via web retrieval",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://ojs.letras.up.pt/index.php/AfricanaStudia/article/view/7483",
+        "title": "Globalização e currículo: journal landing page",
+        "fields": [
+          "title",
+          "authors",
+          "year_print",
+          "issue",
+          "platform_publication_date"
+        ],
+        "access_method": "publisher page or PDF via web retrieval",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "last_verified": "2026-12-06",
+    "verification_notes": [
+      "Retain 2014 from the printed issue rather than OJS platform date 2020-05-13. The original first online date is not established.",
+      "Use the PDF printed pagination 39–57; a third-party bibliography reports 39–58, which is not preferred over the primary article.",
+      "No DOI found in the checked publisher page/PDF or Crossref title-search results. This is not proof that no DOI exists."
+    ],
+    "verification_pending": [],
+    "verification_status": "source_verified",
+    "identifier_search": {
+      "checked_at": "2026-12-06",
+      "doi": "not_found_in_consulted_sources",
+      "scope": "Publisher/institutional sources listed below, plus a Crossref title-candidate search. Search results alone were not treated as identity confirmation."
+    },
+    "citation_year_basis": "Printed or assigned issue year when supported; online/platform dates are retained separately.",
+    "doi_status": "no_doi_author_confirmed",
+    "doi_status_date": "2026-12-06",
+    "doi_status_source": {
+      "source_type": "author statement",
+      "author": "Rui da Silva",
+      "statement": "The author explicitly confirmed that this publication has no work-specific DOI.",
+      "scope": "The identified publication itself; not a containing volume, a reviewed book, an ISBN or another identifier.",
+      "access_method": "Explicit confirmation by the author in the conversation",
+      "confirmed_at": "2026-12-06"
+    }
+  },
+  {
+    "id": "rdasilva-030",
+    "year": 2012,
+    "contributors": [
+      "Santos, J. G. dos",
+      "Silva, R. da",
+      "Silva, R."
+    ],
+    "title": "Cooperação e Educação Internacional: algumas lições da aprendizagem com o Sul",
+    "container": "Global Education Magazine 1, 79–85",
+    "type": "article",
+    "source": "https://globaleducationmagazine.com/cooperacao-e-educacao-internacional-algumas-licoes-da-aprendizagem-com-o-sul/",
+    "doi": null,
+    "verification": "Core bibliographic identity and supported citation fields checked against the listed publisher or institutional sources. The author explicitly confirmed on 2026-12-06 that this publication has no work-specific DOI. Earlier identifier-search evidence is retained separately.",
+    "authors": [
+      {
+        "given": "Júlio Gonçalves dos",
+        "family": "Santos"
+      },
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      },
+      {
+        "given": "Rosa",
+        "family": "Silva"
+      }
+    ],
+    "journal": "Global Education Magazine",
+    "issue": "1",
+    "pages": "79-85",
+    "url": "https://globaleducationmagazine.com/cooperacao-e-educacao-internacional-algumas-licoes-da-aprendizagem-com-o-sul/",
+    "publication_status": "published",
+    "verification_sources": [
+      {
+        "url": "https://globaleducationmagazine.com/cooperacao-e-educacao-internacional-algumas-licoes-da-aprendizagem-com-o-sul/",
+        "title": "Publisher full article",
+        "fields": [
+          "title",
+          "authors",
+          "journal"
+        ],
+        "access_method": "publisher page or PDF via web retrieval",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://globaleducationmagazine.com/global-education-magazine-1/",
+        "title": "Publisher issue 1: International Day for the Eradication of Poverty, 17 October 2012",
+        "fields": [
+          "year",
+          "issue",
+          "title",
+          "authors"
+        ],
+        "access_method": "publisher page or PDF via web retrieval",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://globaleducationmagazine.wordpress.com/2012/12/14/global-education-magazine-1/",
+        "title": "Publisher announcement/archive of first issue",
+        "fields": [
+          "year",
+          "issue",
+          "authors",
+          "title"
+        ],
+        "access_method": "publisher page or PDF via web retrieval",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://africanos.eu/index.php/pt/es/ceaup-i-d/investigadores/104-julio-pedrosa",
+        "title": "CEAUP institutional profile of coauthor Júlio Santos",
+        "fields": [
+          "year",
+          "issue",
+          "pages",
+          "title"
+        ],
+        "access_method": "Search-indexed institutional author bibliography",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "last_verified": "2026-12-06",
+    "verification_notes": [
+      "The publisher article and issue contents establish author order: Júlio Gonçalves dos Santos; Rui da Silva; Rosa Silva. The two Silva authors are distinct people.",
+      "Issue 1 is dated 17 October 2012; the publisher WordPress announcement was posted 14 December 2012. Retain year 2012; do not treat archive posting as the issue date.",
+      "Pagination 79–85 is independently corroborated by the coauthor institutional bibliography. The publisher-designated full-issue download on Academia was not accessible to the web tool.",
+      "No DOI found in the checked publisher article/issue pages or Crossref title-search results. This is not proof that no DOI exists."
+    ],
+    "verification_pending": [],
+    "verification_status": "source_verified",
+    "identifier_search": {
+      "checked_at": "2026-12-06",
+      "doi": "not_found_in_consulted_sources",
+      "scope": "Publisher/institutional sources listed below, plus a Crossref title-candidate search. Search results alone were not treated as identity confirmation."
+    },
+    "citation_year_basis": "Printed or assigned issue year when supported; online/platform dates are retained separately.",
+    "doi_status": "no_doi_author_confirmed",
+    "doi_status_date": "2026-12-06",
+    "doi_status_source": {
+      "source_type": "author statement",
+      "author": "Rui da Silva",
+      "statement": "The author explicitly confirmed that this publication has no work-specific DOI.",
+      "scope": "The identified publication itself; not a containing volume, a reviewed book, an ISBN or another identifier.",
+      "access_method": "Explicit confirmation by the author in the conversation",
+      "confirmed_at": "2026-12-06"
+    }
+  },
+  {
+    "id": "rdasilva-031",
+    "year": 2026,
+    "contributors": [
+      "Ridge, N.",
+      "Silva, R. da",
+      "Khamitkhanova, A."
+    ],
+    "title": "Private Philanthropy and Education in the Global South: From Service Delivery to Governance",
+    "container": "Routledge",
+    "type": "book",
+    "source": "https://www.routledge.com/Private-Philanthropy-and-Education-in-the-Global-South-From-Service-Delivery-to-Governance/Ridge-daSilva-Khamitkhanova/p/book/9781041134947",
+    "doi": "10.4324/9781003670056",
+    "verification": "DOI registration and work identity verified; bibliographic fields reconciled against publisher or journal sources and Crossref. Source-specific date or role differences are recorded explicitly.",
+    "note": "The repository uses the registered publication and release year 2026; the publisher lists copyright 2027 separately.",
+    "role": "editor",
+    "registered_title": "Private Philanthropy and Education in the Global South: From Service Delivery to Governance",
+    "year_online": 2026,
+    "copyright_year": 2027,
+    "publisher": "Routledge",
+    "publisher_release_date": "2026-07-30",
+    "isbn": "9781003670056",
+    "date_online": "2026-07-21",
+    "editor_people": [
+      {
+        "given": "Natasha",
+        "family": "Ridge"
+      },
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      },
+      {
+        "given": "Aiganym",
+        "family": "Khamitkhanova"
+      }
+    ],
+    "verification_sources": [
+      {
+        "url": "https://api.crossref.org/works/10.4324/9781003670056",
+        "title": "Crossref work record",
+        "fields": [
+          "DOI",
+          "registered title",
+          "authors",
+          "publication dates",
+          "container metadata",
+          "pages when present"
+        ],
+        "access_method": "Direct public Crossref REST API response",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://www.routledge.com/Private-Philanthropy-and-Education-in-the-Global-South-From-Service-Delivery-to-Governance/Ridge-daSilva-Khamitkhanova/p/book/9781041134947",
+        "title": "Routledge: Private Philanthropy and Education in the Global South",
+        "fields": [
+          "title",
+          "editors",
+          "editor role",
+          "copyright 2027",
+          "chapter 1 full title and authors"
+        ],
+        "access_method": "publisher web page or indexed extract",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://www.routledge.com/rsc/downloads/Education_and_Further_Education_Catalogue_Jul-Dec_2026_USD.pdf#page=48",
+        "title": "Routledge Education catalogue Jul-Dec 2026",
+        "fields": [
+          "July 2026 release",
+          "editors",
+          "print ISBN"
+        ],
+        "access_method": "publisher web page or indexed extract",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://www.routledge.com/routledge-research-in-international-and-comparative-education/book-series/rrice",
+        "title": "Routledge book series catalogue",
+        "fields": [
+          "release 2026-07-30"
+        ],
+        "access_method": "publisher web page or indexed extract",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "verification_status": "verified_doi",
+    "last_verified": "2026-12-06",
+    "verification_pending": [],
+    "verification_notes": [],
+    "registry_metadata": {
+      "registry": "Crossref",
+      "type": "book",
+      "published_online": "2026-07-21",
+      "published": "2026-07-21"
+    },
+    "citation_note": "The repository uses the registered publication and release year 2026; the publisher lists copyright 2027 separately.",
+    "citation_year_basis": "Repository convention: use the registered publication/release year, recording the separate publisher copyright year. This is not asserted as a universal citation-style rule."
+  },
+  {
+    "id": "rdasilva-032",
+    "year": 2025,
+    "contributors": [
+      "Semedo, R. J.",
+      "Silva, R. da",
+      "Silva, M. F."
+    ],
+    "title": "Memórias e legados de Amílcar Cabral: Pensar com a nossa cabeça e andar com os nossos pés",
+    "container": "INEP; CEAUP",
+    "type": "book",
+    "source": "https://africanos.eu/index.php/pt/noticias/item/724-cole%C3%A7%C3%A3o-estudos-africanos-mem%C3%B3rias-e-legados-de-am%C3%ADlcar-cabral-pensar-com-nossa-cabe%C3%A7a-e-andar-com-os-nossos-p%C3%A9s",
+    "doi": null,
+    "verification": "Title and subtitle, edition month and year, printed ISBN, coordinator order and publishing institutions checked against the publisher imprint supplied by the author on 2026-12-06. ISBN-13 check digit verified. Institutional sources corroborate the year and editorial roles.",
+    "role": "editor",
+    "role_label": "Coordenadores",
+    "publisher": "Instituto Nacional de Estudos e Pesquisa; Centro de Estudos Africanos da Universidade do Porto",
+    "last_verified": "2026-12-06",
+    "verification_sources": [
+      {
+        "source_type": "publisher imprint supplied by the author",
+        "access_method": "direct visual inspection of user-supplied image",
+        "supports": [
+          "title and exact subtitle",
+          "May 2025 edition",
+          "printed ISBN 978-989-8156-37-2",
+          "coordinator role and order",
+          "joint publishers",
+          "series wording"
+        ],
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://africanos.eu/index.php/pt/noticias/item/724-cole%C3%A7%C3%A3o-estudos-africanos-mem%C3%B3rias-e-legados-de-am%C3%ADlcar-cabral-pensar-com-nossa-cabe%C3%A7a-e-andar-com-os-nossos-p%C3%A9s",
+        "source_type": "publisher announcement",
+        "access_method": "indexed extract; direct page unavailable",
+        "supports": [
+          "coordinator role",
+          "coordinator order",
+          "institutional partnership"
+        ],
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://forward-college.eu/profiles/faculty/miguel-filipe-silva/",
+        "source_type": "institutional profile of a coeditor",
+        "supports": [
+          "year 2025",
+          "coordinator role",
+          "joint publishers",
+          "existing title wording"
+        ],
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://ww3.instituto-camoes.pt/activity/o-que-fazemos/cultura-portuguesa/agenda/lisboa-apresentacao-do-livro-memorias-e-legados-de-amilcar-cabral",
+        "source_type": "official launch announcement",
+        "supports": [
+          "launch on 2025-10-06",
+          "institutional partnership"
+        ],
+        "accessed": "2026-12-06"
+      }
+    ],
+    "verification_pending": [],
+    "publication_date": "2025-05",
+    "publication_date_precision": "month",
+    "isbn": "978-989-8156-37-2",
+    "series": "Revista Soronda / Coleção Estudos Africanos",
+    "source_note": "The supplied imprint shows a placeholder for legal deposit; no legal-deposit identifier is asserted. The imprint gives the third coordinator as M. F. Silva; the expanded name in BibTeX is corroborated by his institutional profile.",
+    "verification_status": "imprint_verified",
+    "editor_people": [
+      {
+        "given": "Rui Jorge",
+        "family": "Semedo"
+      },
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      },
+      {
+        "given": "Miguel Filipe",
+        "family": "Silva"
+      }
+    ]
+  },
+  {
+    "id": "rdasilva-033",
+    "year": 2024,
+    "contributors": [
+      "Silva, R. da",
+      "Adrião, T.",
+      "Lauwerier, T.",
+      "Locatelli, R."
+    ],
+    "title": "Education privatisation in Sub-Saharan Africa: Agendas, policies and trends",
+    "container": "Centro de Estudos Africanos da Universidade do Porto",
+    "type": "book",
+    "source": "https://africanos.eu/images/publicacoes/livros/Livro_12.pdf",
+    "doi": "10.21747/978-989-8156-35-8/edu",
+    "verification": "Core bibliographic identity and supported citation fields checked against the listed publisher or institutional sources. The preferred DOI registration and resolver redirect were also verified; the publisher evidence establishes work identity.",
+    "role": "editor",
+    "editor_people": [
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      },
+      {
+        "given": "Theresa",
+        "family": "Adrião"
+      },
+      {
+        "given": "Thibaut",
+        "family": "Lauwerier"
+      },
+      {
+        "given": "Rita",
+        "family": "Locatelli"
+      }
+    ],
+    "publication_date": "2024-10",
+    "edition": "1",
+    "publisher": "Centro de Estudos Africanos da Universidade do Porto",
+    "isbn": "978-989-8156-35-8",
+    "isbn_scope": "parent edited book; ISBN printed in publisher PDF imprint and classified as print by Crossref",
+    "doi_scope": "edited book",
+    "url": "https://doi.org/10.21747/978-989-8156-35-8/edu",
+    "pdf_url": "https://africanos.eu/images/publicacoes/livros/Livro_12.pdf",
+    "publication_status": "published",
+    "publication_date_precision": "month",
+    "verification_sources": [
+      {
+        "url": "https://africanos.eu/images/publicacoes/livros/Livro_12.pdf",
+        "title": "Publisher full book PDF: title and imprint, PDF pages 2–3",
+        "fields": [
+          "title",
+          "editor_people",
+          "role",
+          "type",
+          "year",
+          "publication_date",
+          "edition",
+          "publisher",
+          "isbn",
+          "doi"
+        ],
+        "access_method": "Publisher PDF downloaded directly and extracted as text; imprint inspected. Indexed search independently exposes the same imprint.",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://api.crossref.org/works/10.21747/978-989-8156-35-8/edu",
+        "title": "Crossref publisher-deposited record: 10.21747/978-989-8156-35-8/edu",
+        "fields": [
+          "doi",
+          "type",
+          "year",
+          "isbn"
+        ],
+        "access_method": "Exact DOI queried directly through the Crossref REST API; response cached and inspected",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://publires.unicatt.it/en/publications/education-privatisation-in-sub-saharan-africa-agendas-policies-an/",
+        "title": "Università Cattolica institutional record: edited book",
+        "fields": [
+          "title",
+          "editor_people",
+          "publisher",
+          "year",
+          "isbn",
+          "doi"
+        ],
+        "access_method": "Publisher/institution source inspected through web retrieval",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "last_verified": "2026-12-06",
+    "verification_notes": [
+      "The four named contributors are volume editors, in the original order, not the complete set of chapter authors. Preserve editor semantics in BibTeX and structured data.",
+      "Crossref deposits only Rui da Silva as editor; the publisher imprint and institutional record explicitly name all four. The complete imprint takes precedence over the incomplete Crossref contributor list.",
+      "The DOI ending /edu identifies the whole edited book. DOI suffixes such as /edua1 identify individual chapters and must not replace the book DOI.",
+      "The title differs from the existing title only in capitalization. No substantive title correction is required.",
+      "Rui da Silva is normalized to given=Rui, family=da Silva for consistency; the Crossref deposit segments the same printed name as given=Rui da, family=Silva."
+    ],
+    "verification_pending": [],
+    "verification_status": "verified_doi",
+    "identifier_search": {
+      "checked_at": "2026-12-06",
+      "doi": "verified",
+      "scope": "Publisher/institutional sources listed below, plus a Crossref title-candidate search. Search results alone were not treated as identity confirmation."
+    },
+    "registered_title": "Education privatisation in sub-Saharan Africa: agendas, policies and trends",
+    "registry_metadata": {
+      "registry": "Crossref",
+      "type": "edited-book",
+      "published_online": "2024",
+      "published": "2024"
+    },
+    "doi_resolver_check": {
+      "checked_at": "2026-12-06T04:49:57+00:00",
+      "method": "HEAD; redirects not followed",
+      "http_status": 302,
+      "location": "https://ler.letras.up.pt/site/default.aspx?qry=id039id1985&sum=sim&n0=Edi%C3%A7%C3%B5es%20do%20CEAUP&n1=Education%20privatisation%20in%20sub-Saharan%20Africa:%20agendas,%20policies%20and%20trends",
+      "scope": "DOI resolver only; this check does not establish publisher access or open-access status."
+    }
+  },
+  {
+    "id": "rdasilva-034",
+    "year": 2023,
+    "contributors": [
+      "Silva, R. da",
+      "Oliveira, J."
+    ],
+    "title": "40 anos de investigação no setor da educação na Guiné-Bissau: Um olhar sobre as publicações de 1975 a 2015",
+    "container": "Centro de Estudos Africanos da Universidade do Porto",
+    "type": "book",
+    "source": "https://ler.letras.up.pt/uploads/ficheiros/19804.pdf",
+    "doi": "10.21747/9789898156341/qua",
+    "verification": "DOI registration and work identity verified; bibliographic fields reconciled against publisher or journal sources and Crossref. Source-specific date or role differences are recorded explicitly.",
+    "authors": [
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      },
+      {
+        "given": "Joana",
+        "family": "Oliveira"
+      }
+    ],
+    "registered_title": "40 ANOS DE INVESTIGAÇÃO NO SETOR DA EDUCAÇÃO NA GUINÉ-BISSAU",
+    "publisher": "Centro de Estudos Africanos da Universidade do Porto",
+    "role": "author",
+    "publication_date": "2023-12",
+    "isbn": "978-989-8156-34-1",
+    "verification_sources": [
+      {
+        "url": "https://api.crossref.org/works/10.21747/9789898156341/qua",
+        "title": "Crossref work record",
+        "fields": [
+          "DOI",
+          "registered title",
+          "authors",
+          "publication dates",
+          "container metadata",
+          "pages when present"
+        ],
+        "access_method": "Direct public Crossref REST API response",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://ler.letras.up.pt/uploads/ficheiros/19804.pdf",
+        "title": "Publisher PDF: 40 anos de investigação",
+        "fields": [
+          "full title",
+          "authors",
+          "DOI",
+          "December 2023 edition",
+          "ISBN",
+          "publisher"
+        ],
+        "access_method": "publisher PDF, imprint page 2",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "verification_status": "verified_doi",
+    "last_verified": "2026-12-06",
+    "verification_pending": [],
+    "verification_notes": [
+      "Crossref published-online says 2024 and type edited-book; final DOI-linked imprint says December 2023 and explicitly labels Rui da Silva and Joana Oliveira as authors. Prefer 2023 edition year and author role. Preserve the registry online year 2024 as a separately attributed metadata value, not proof that the printed edition is 2024."
+    ],
+    "registry_metadata": {
+      "registry": "Crossref",
+      "type": "edited-book",
+      "published_online": "2024",
+      "published": "2024"
+    },
+    "publication_date_precision": "month",
+    "citation_year_basis": "December 2023 edition stated in the publisher imprint; Crossref online year 2024 retained only in registry_metadata.",
+    "citation_note": "The publisher imprint states December 2023; Crossref records an online year of 2024."
+  },
+  {
+    "id": "rdasilva-035",
+    "year": 2026,
+    "contributors": [
+      "Silva, R. da",
+      "Khamitkhanova, A."
+    ],
+    "title": "Education Privatisation in Sub-Saharan Africa: Policy Trends, Drivers, and Impacts",
+    "container": "The Oxford Handbook of Education in Africa",
+    "type": "incollection",
+    "source": "https://academic.oup.com/edited-volume/63031/chapter-abstract/568433753",
+    "doi": "10.1093/9780197826706.003.0011",
+    "verification": "DOI registration and work identity verified; bibliographic fields reconciled against publisher or journal sources and Crossref. Source-specific date or role differences are recorded explicitly.",
+    "authors": [
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      },
+      {
+        "given": "Aiganym",
+        "family": "Khamitkhanova"
+      }
+    ],
+    "registered_title": "Education Privatisation in Sub-Saharan Africa: Policy Trends, Drivers, and Impacts",
+    "year_online": 2026,
+    "publisher": "Oxford University Press",
+    "booktitle": "The Oxford Handbook of Education in Africa",
+    "book_editors": [
+      {
+        "given": "Radhamany",
+        "family": "Sooryamoorthy"
+      },
+      {
+        "given": "Relebohile",
+        "family": "Moletsane"
+      }
+    ],
+    "isbn": "9780197826706",
+    "verification_sources": [
+      {
+        "url": "https://api.crossref.org/works/10.1093/9780197826706.003.0011",
+        "title": "Crossref work record",
+        "fields": [
+          "DOI",
+          "registered title",
+          "authors",
+          "publication dates",
+          "container metadata",
+          "pages when present"
+        ],
+        "access_method": "Direct public Crossref REST API response",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://academic.oup.com/edited-volume/63031/chapter-abstract/568433753",
+        "title": "Oxford Academic: Education Privatisation in Sub-Saharan Africa",
+        "fields": [
+          "full title",
+          "authors",
+          "DOI",
+          "publication date"
+        ],
+        "access_method": "publisher web page or indexed extract",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://academic.oup.com/edited-volume/63031?searchresult=1",
+        "title": "Oxford Academic: The Oxford Handbook of Education in Africa",
+        "fields": [
+          "book title",
+          "book editors",
+          "publisher",
+          "ISBN",
+          "book in-progress status"
+        ],
+        "access_method": "publisher web page or indexed extract",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "verification_status": "verified_doi",
+    "last_verified": "2026-12-06",
+    "verification_pending": [
+      "No chapter page range was confirmed; none is supplied."
+    ],
+    "verification_notes": [
+      "Published chapter dated 22 July 2026 within an in-progress online handbook; no page range confirmed. Crossref combines publisher and location without spacing; normalize publisher to Oxford University Press.",
+      "Crossref labels 2026-07-22 as published-print while the publisher presents this as a chapter in an in-progress online handbook; represent the publication date without inventing print pagination."
+    ],
+    "registry_metadata": {
+      "registry": "Crossref",
+      "type": "book-chapter",
+      "published_print": "2026-07-22",
+      "published": "2026-07-22"
+    },
+    "isbn_scope": "containing book",
+    "publication_date": "2026-07-22",
+    "publication_status": "Published chapter in an in-progress online handbook",
+    "citation_note": "Published chapter in an in-progress online handbook; no page range has been confirmed."
+  },
+  {
+    "id": "rdasilva-036",
+    "year": 2026,
+    "contributors": [
+      "Silva, R. da",
+      "Ridge, N."
+    ],
+    "title": "Introduction: Education, Philanthropy, Governance, and Policy Spaces in the Global South",
+    "container": "Private Philanthropy and Education in the Global South: From Service Delivery to Governance, 1–6",
+    "type": "incollection",
+    "source": "https://www.routledge.com/Private-Philanthropy-and-Education-in-the-Global-South-From-Service-Delivery-to-Governance/Ridge-daSilva-Khamitkhanova/p/book/9781041134947",
+    "doi": "10.4324/9781003670056-1",
+    "verification": "DOI registration and work identity verified; bibliographic fields reconciled against publisher or journal sources and Crossref. Source-specific date or role differences are recorded explicitly.",
+    "note": "The repository uses registered publication year 2026; the parent volume lists copyright 2027.",
+    "authors": [
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      },
+      {
+        "given": "Natasha",
+        "family": "Ridge"
+      }
+    ],
+    "registered_title": "Introduction",
+    "year_print": 2026,
+    "copyright_year": 2027,
+    "publisher": "Routledge",
+    "booktitle": "Private Philanthropy and Education in the Global South: From Service Delivery to Governance",
+    "pages": "1-6",
+    "book_editors": [
+      {
+        "given": "Natasha",
+        "family": "Ridge"
+      },
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      },
+      {
+        "given": "Aiganym",
+        "family": "Khamitkhanova"
+      }
+    ],
+    "date_print": "2026-07-21",
+    "verification_sources": [
+      {
+        "url": "https://api.crossref.org/works/10.4324/9781003670056-1",
+        "title": "Crossref work record",
+        "fields": [
+          "DOI",
+          "registered title",
+          "authors",
+          "publication dates",
+          "container metadata",
+          "pages when present"
+        ],
+        "access_method": "Direct public Crossref REST API response",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://www.routledge.com/Private-Philanthropy-and-Education-in-the-Global-South-From-Service-Delivery-to-Governance/Ridge-daSilva-Khamitkhanova/p/book/9781041134947",
+        "title": "Routledge book contents",
+        "fields": [
+          "full Introduction title",
+          "chapter authors",
+          "book editors",
+          "parent book copyright"
+        ],
+        "access_method": "publisher web page or indexed extract",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "verification_status": "verified_doi",
+    "last_verified": "2026-12-06",
+    "verification_pending": [],
+    "verification_notes": [
+      "Registered Crossref title is Introduction, but the official publisher table of contents supplies the longer title already in the repository. Retain the full title; record registered_title separately if useful. The Crossref print publication date is 21 July 2026; parent-book copyright is 2027."
+    ],
+    "registry_metadata": {
+      "registry": "Crossref",
+      "type": "book-chapter",
+      "published_print": "2026-07-21",
+      "published": "2026-07-21"
+    },
+    "citation_note": "The repository uses registered publication year 2026; the parent volume lists copyright 2027.",
+    "citation_year_basis": "Repository convention: use the registered publication/release year, recording the separate publisher copyright year. This is not asserted as a universal citation-style rule."
+  },
+  {
+    "id": "rdasilva-037",
+    "year": 2026,
+    "contributors": [
+      "Silva, R. da",
+      "Khamitkhanova, A."
+    ],
+    "title": "European Foundations and Education in Africa: Networks, Geographies, and Policy Spaces",
+    "container": "Private Philanthropy and Education in the Global South: From Service Delivery to Governance, 104–123",
+    "type": "incollection",
+    "source": "https://www.routledge.com/Private-Philanthropy-and-Education-in-the-Global-South-From-Service-Delivery-to-Governance/Ridge-daSilva-Khamitkhanova/p/book/9781041134947",
+    "doi": "10.4324/9781003670056-7",
+    "verification": "Core bibliographic identity and supported citation fields checked against the listed publisher or institutional sources. The preferred DOI registration and resolver redirect were also verified; the publisher evidence establishes work identity.",
+    "note": "Publication year 2026; the parent volume lists copyright 2027 separately.",
+    "citation_note": "Publication year 2026; the parent volume lists copyright 2027 separately.",
+    "authors": [
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      },
+      {
+        "given": "Aiganym",
+        "family": "Khamitkhanova"
+      }
+    ],
+    "role": "author",
+    "publication_date": "2026-07-21",
+    "publication_date_source": "Crossref chapter record; deposited field is published-print",
+    "parent_release_date": "2026-07-30",
+    "copyright_year": 2027,
+    "booktitle": "Private Philanthropy and Education in the Global South: From Service Delivery to Governance",
+    "book_editors": [
+      {
+        "given": "Natasha",
+        "family": "Ridge"
+      },
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      },
+      {
+        "given": "Aiganym",
+        "family": "Khamitkhanova"
+      }
+    ],
+    "publisher": "Routledge",
+    "edition": "1",
+    "pages": "104-123",
+    "isbn": "9781003670056",
+    "isbn_scope": "parent book, electronic edition; not a chapter ISBN",
+    "doi_scope": "chapter",
+    "url": "https://doi.org/10.4324/9781003670056-7",
+    "publication_status": "published",
+    "publication_date_precision": "day",
+    "verification_sources": [
+      {
+        "url": "https://api.crossref.org/works/10.4324/9781003670056-7",
+        "title": "Crossref publisher-deposited record: 10.4324/9781003670056-7",
+        "fields": [
+          "doi",
+          "authors",
+          "year",
+          "publication_date",
+          "pages",
+          "publisher",
+          "isbn",
+          "booktitle"
+        ],
+        "access_method": "Exact DOI queried directly through the Crossref REST API; response cached and inspected",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://www.routledge.com/Private-Philanthropy-and-Education-in-the-Global-South-From-Service-Delivery-to-Governance/Ridge-daSilva-Khamitkhanova/p/book/9781041134947",
+        "title": "Routledge parent volume: title, editors, copyright and complete table of contents",
+        "fields": [
+          "title",
+          "authors",
+          "booktitle",
+          "book_editors",
+          "edition",
+          "copyright_year",
+          "publisher"
+        ],
+        "access_method": "Publisher catalogue content recovered through indexed web search; direct page retrieval unavailable",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://www.routledge.com/routledge-research-in-international-and-comparative-education/book-series/rrice",
+        "title": "Routledge series catalogue: Private Philanthropy and Education in the Global South",
+        "fields": [
+          "parent_release_date",
+          "year"
+        ],
+        "access_method": "Publisher/institution source inspected through web retrieval",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://publications.alqasimifoundation.com/en/private-philanthropy-and-education-in-the-global-south-from-service-delivery-to-governance?hsLang=en",
+        "title": "Al Qasimi Foundation institutional publication record",
+        "fields": [
+          "booktitle",
+          "book_editors",
+          "year",
+          "isbn",
+          "publisher"
+        ],
+        "access_method": "Publisher/institution source inspected through web retrieval",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "last_verified": "2026-12-06",
+    "verification_notes": [
+      "Crossref stores only the chapter main title (European Foundations and Education in Africa); the publisher table of contents verifies the full existing title including its subtitle. Do not truncate the title to match the abbreviated deposit.",
+      "Crossref labels 2026-07-21 as published-print even though its associated ISBN is electronic. Preserve this as the deposited chapter date without relabelling it as a verified online publication date.",
+      "The publisher series catalogue gives parent book release 2026-07-30 and the product catalogue states copyright 2027. These are separate source-specific dates; the bibliographic publication year remains 2026.",
+      "Book editors are Natasha Ridge, Rui da Silva and Aiganym Khamitkhanova. They must be distinct from the chapter authors.",
+      "The direct Taylor & Francis chapter landing page could not be fully retrieved by the web tool. This does not indicate a broken DOI: the exact DOI record was returned successfully by Crossref."
+    ],
+    "verification_pending": [],
+    "verification_status": "verified_doi",
+    "identifier_search": {
+      "checked_at": "2026-12-06",
+      "doi": "verified",
+      "scope": "Publisher/institutional sources listed below, plus a Crossref title-candidate search. Search results alone were not treated as identity confirmation."
+    },
+    "registered_title": "European Foundations and Education in Africa",
+    "registry_metadata": {
+      "registry": "Crossref",
+      "type": "book-chapter",
+      "published_print": "2026-07-21",
+      "published": "2026-07-21"
+    },
+    "doi_resolver_check": {
+      "checked_at": "2026-12-06T04:50:04+00:00",
+      "method": "HEAD; redirects not followed",
+      "http_status": 302,
+      "location": "https://www.taylorfrancis.com/books/9781003670056/chapters/10.4324/9781003670056-7",
+      "scope": "DOI resolver only; this check does not establish publisher access or open-access status."
+    },
+    "citation_year_basis": "Repository convention: use the registered publication/release year and record the separate publisher copyright year. This is not asserted as a universal citation-style rule."
+  },
+  {
+    "id": "rdasilva-038",
+    "year": 2026,
+    "contributors": [
+      "Silva, R. da",
+      "Ridge, N."
+    ],
+    "title": "Conclusion: Philanthropy, Governance, and Education Policy Spaces",
+    "container": "Private Philanthropy and Education in the Global South: From Service Delivery to Governance, 180–183",
+    "type": "incollection",
+    "source": "https://www.routledge.com/Private-Philanthropy-and-Education-in-the-Global-South-From-Service-Delivery-to-Governance/Ridge-daSilva-Khamitkhanova/p/book/9781041134947",
+    "doi": "10.4324/9781003670056-11",
+    "verification": "Core bibliographic identity and supported citation fields checked against the listed publisher or institutional sources. The preferred DOI registration and resolver redirect were also verified; the publisher evidence establishes work identity.",
+    "note": "Publication year 2026; the parent volume lists copyright 2027 separately.",
+    "citation_note": "Publication year 2026; the parent volume lists copyright 2027 separately.",
+    "authors": [
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      },
+      {
+        "given": "Natasha",
+        "family": "Ridge"
+      }
+    ],
+    "role": "author",
+    "publication_date": "2026-07-21",
+    "publication_date_source": "Crossref chapter record; deposited field is published-print",
+    "parent_release_date": "2026-07-30",
+    "copyright_year": 2027,
+    "booktitle": "Private Philanthropy and Education in the Global South: From Service Delivery to Governance",
+    "book_editors": [
+      {
+        "given": "Natasha",
+        "family": "Ridge"
+      },
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      },
+      {
+        "given": "Aiganym",
+        "family": "Khamitkhanova"
+      }
+    ],
+    "publisher": "Routledge",
+    "edition": "1",
+    "pages": "180-183",
+    "isbn": "9781003670056",
+    "isbn_scope": "parent book, electronic edition; not a chapter ISBN",
+    "doi_scope": "chapter",
+    "url": "https://doi.org/10.4324/9781003670056-11",
+    "publication_status": "published",
+    "publication_date_precision": "day",
+    "verification_sources": [
+      {
+        "url": "https://api.crossref.org/works/10.4324/9781003670056-11",
+        "title": "Crossref publisher-deposited record: 10.4324/9781003670056-11",
+        "fields": [
+          "doi",
+          "authors",
+          "year",
+          "publication_date",
+          "pages",
+          "publisher",
+          "isbn",
+          "booktitle"
+        ],
+        "access_method": "Exact DOI queried directly through the Crossref REST API; response cached and inspected",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://www.routledge.com/Private-Philanthropy-and-Education-in-the-Global-South-From-Service-Delivery-to-Governance/Ridge-daSilva-Khamitkhanova/p/book/9781041134947",
+        "title": "Routledge parent volume: title, editors, copyright and complete table of contents",
+        "fields": [
+          "title",
+          "authors",
+          "booktitle",
+          "book_editors",
+          "edition",
+          "copyright_year",
+          "publisher"
+        ],
+        "access_method": "Publisher catalogue content recovered through indexed web search; direct page retrieval unavailable",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://www.routledge.com/routledge-research-in-international-and-comparative-education/book-series/rrice",
+        "title": "Routledge series catalogue: Private Philanthropy and Education in the Global South",
+        "fields": [
+          "parent_release_date",
+          "year"
+        ],
+        "access_method": "Publisher/institution source inspected through web retrieval",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://publications.alqasimifoundation.com/en/private-philanthropy-and-education-in-the-global-south-from-service-delivery-to-governance?hsLang=en",
+        "title": "Al Qasimi Foundation institutional publication record",
+        "fields": [
+          "booktitle",
+          "book_editors",
+          "year",
+          "isbn",
+          "publisher"
+        ],
+        "access_method": "Publisher/institution source inspected through web retrieval",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "last_verified": "2026-12-06",
+    "verification_notes": [
+      "Crossref stores only the chapter main title (Conclusion); the publisher table of contents verifies the full existing title including its subtitle. Do not truncate the title to match the abbreviated deposit.",
+      "Crossref labels 2026-07-21 as published-print even though its associated ISBN is electronic. Preserve this as the deposited chapter date without relabelling it as a verified online publication date.",
+      "The publisher series catalogue gives parent book release 2026-07-30 and the product catalogue states copyright 2027. These are separate source-specific dates; the bibliographic publication year remains 2026.",
+      "Book editors are Natasha Ridge, Rui da Silva and Aiganym Khamitkhanova. They must be distinct from the chapter authors.",
+      "The direct Taylor & Francis chapter landing page could not be fully retrieved by the web tool. This does not indicate a broken DOI: the exact DOI record was returned successfully by Crossref."
+    ],
+    "verification_pending": [],
+    "verification_status": "verified_doi",
+    "identifier_search": {
+      "checked_at": "2026-12-06",
+      "doi": "verified",
+      "scope": "Publisher/institutional sources listed below, plus a Crossref title-candidate search. Search results alone were not treated as identity confirmation."
+    },
+    "registered_title": "Conclusion",
+    "registry_metadata": {
+      "registry": "Crossref",
+      "type": "book-chapter",
+      "published_print": "2026-07-21",
+      "published": "2026-07-21"
+    },
+    "doi_resolver_check": {
+      "checked_at": "2026-12-06T04:50:11+00:00",
+      "method": "HEAD; redirects not followed",
+      "http_status": 302,
+      "location": "https://www.taylorfrancis.com/books/9781003670056/chapters/10.4324/9781003670056-11",
+      "scope": "DOI resolver only; this check does not establish publisher access or open-access status."
+    },
+    "citation_year_basis": "Repository convention: use the registered publication/release year and record the separate publisher copyright year. This is not asserted as a universal citation-style rule."
+  },
+  {
+    "id": "rdasilva-039",
+    "year": 2026,
+    "contributors": [
+      "Silva, R. da"
+    ],
+    "title": "Philanthropy and Multistakeholder Initiatives in Fragile and Conflict-Affected States: Examining the Global Partnership for Education and Education Cannot Wait",
+    "container": "The Geopolitics of Education in Conflict-Affected Contexts, 87–108",
+    "type": "incollection",
+    "source": "https://link.springer.com/chapter/10.1007/978-3-032-18260-9_4",
+    "doi": "10.1007/978-3-032-18260-9_4",
+    "verification": "DOI registration and work identity verified; bibliographic fields reconciled against publisher or journal sources and Crossref. Source-specific date or role differences are recorded explicitly.",
+    "authors": [
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      }
+    ],
+    "registered_title": "Philanthropy and Multistakeholder Initiatives in Fragile and Conflict-Affected States: Examining the Global Partnership for Education and Education Cannot Wait",
+    "year_online": 2026,
+    "year_print": 2026,
+    "publisher": "Palgrave Macmillan",
+    "booktitle": "The Geopolitics of Education in Conflict-Affected Contexts",
+    "pages": "87-108",
+    "book_editors": [
+      {
+        "given": "Mario",
+        "family": "Novelli"
+      }
+    ],
+    "isbn": "9783032182609",
+    "date_online": "2026-05-01",
+    "verification_sources": [
+      {
+        "url": "https://api.crossref.org/works/10.1007/978-3-032-18260-9_4",
+        "title": "Crossref work record",
+        "fields": [
+          "DOI",
+          "registered title",
+          "authors",
+          "publication dates",
+          "container metadata",
+          "pages when present"
+        ],
+        "access_method": "Direct public Crossref REST API response",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://link.springer.com/chapter/10.1007/978-3-032-18260-9_4",
+        "title": "Springer Nature Link: Philanthropy and Multistakeholder Initiatives",
+        "fields": [
+          "title",
+          "author",
+          "DOI",
+          "publication date",
+          "pages",
+          "booktitle",
+          "book editor",
+          "publisher imprint",
+          "ISBN"
+        ],
+        "access_method": "publisher web page or indexed extract",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "verification_status": "verified_doi",
+    "last_verified": "2026-12-06",
+    "verification_pending": [],
+    "verification_notes": [
+      "Publisher citation uses Palgrave Macmillan, Cham; Crossref deposit lists corporate publisher Springer Nature Switzerland. Original page range is correct."
+    ],
+    "registry_metadata": {
+      "registry": "Crossref",
+      "type": "book-chapter",
+      "published_online": "2026-05-01",
+      "published_print": "2026",
+      "published": "2026"
+    },
+    "isbn_scope": "containing book"
+  },
+  {
+    "id": "rdasilva-040",
+    "year": 2025,
+    "contributors": [
+      "Silva, R. da",
+      "Silva, M. F.",
+      "Semedo, R. J."
+    ],
+    "title": "Amílcar Cabral: Memory and Legacy in the Language Policy of Guinea-Bissau’s Education System",
+    "container": "Amílcar Cabral and the PAIGC’s Binational Struggle for the Independence of Guinea-Bissau and Cabo Verde, 193–211",
+    "type": "incollection",
+    "source": "https://www.routledge.com/amilcar-cabral-and-independence-in-africa-a-binational-struggle/barros-almadaesantos/p/book/9781003204831",
+    "doi": "10.4324/9781003204831-13",
+    "verification": "Core bibliographic identity and supported citation fields checked against the listed publisher or institutional sources. The preferred DOI registration and resolver redirect were also verified; the publisher evidence establishes work identity.",
+    "note": "Published in 2025; the parent volume lists copyright 2026 separately.",
+    "citation_note": "Published in 2025; the parent volume lists copyright 2026 separately.",
+    "authors": [
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      },
+      {
+        "given": "Miguel Filipe",
+        "family": "Silva"
+      },
+      {
+        "given": "Rui Jorge",
+        "family": "Semedo"
+      }
+    ],
+    "role": "author",
+    "publication_date": "2025-11-15",
+    "publication_date_source": "Crossref chapter record; deposited field is published-print",
+    "parent_release_date": "2025-12-08",
+    "copyright_year": 2026,
+    "booktitle": "Amílcar Cabral and the PAIGC’s Binational Struggle for the Independence of Guinea-Bissau and Cabo Verde",
+    "book_editors": [
+      {
+        "given": "Víctor",
+        "family": "Barros"
+      },
+      {
+        "given": "Aurora",
+        "family": "Almada e Santos"
+      }
+    ],
+    "publisher": "Routledge",
+    "edition": "1",
+    "pages": "193-211",
+    "isbn": "9781003204831",
+    "isbn_scope": "parent book, electronic edition; not a chapter ISBN",
+    "doi_scope": "chapter",
+    "url": "https://doi.org/10.4324/9781003204831-13",
+    "publication_status": "published",
+    "publication_date_precision": "day",
+    "verification_sources": [
+      {
+        "url": "https://api.crossref.org/works/10.4324/9781003204831-13",
+        "title": "Crossref publisher-deposited record: 10.4324/9781003204831-13",
+        "fields": [
+          "doi",
+          "authors",
+          "year",
+          "publication_date",
+          "booktitle",
+          "pages",
+          "publisher",
+          "isbn"
+        ],
+        "access_method": "Exact DOI queried directly through the Crossref REST API; response cached and inspected",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://www.routledge.com/amilcar-cabral-and-independence-in-africa-a-binational-struggle/barros-almadaesantos/p/book/9781003204831",
+        "title": "Routledge parent volume: published title, editors, copyright and chapter table of contents",
+        "fields": [
+          "title",
+          "authors",
+          "booktitle",
+          "book_editors",
+          "edition",
+          "copyright_year",
+          "publisher"
+        ],
+        "access_method": "Publisher catalogue content recovered through indexed web search",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://www.routledge.com/the-routledge-global-1960s-and-1970s-series/book-series/globalsixties",
+        "title": "Routledge series catalogue: parent release 8 December 2025",
+        "fields": [
+          "parent_release_date",
+          "year"
+        ],
+        "access_method": "Publisher/institution source inspected through web retrieval",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://novaresearch.unl.pt/en/publications/am%C3%ADlcar-cabral-and-the-paigcs-binational-struggle-for-the-indepen/",
+        "title": "NOVA institutional record for the parent edited volume",
+        "fields": [
+          "booktitle",
+          "book_editors",
+          "year",
+          "publisher"
+        ],
+        "access_method": "Publisher/institution source inspected through web retrieval",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://www.cienciavitae.pt/921C-933F-063D",
+        "title": "CiênciaVitae: Miguel Filipe Silva chapter record",
+        "fields": [
+          "doi",
+          "authors",
+          "year"
+        ],
+        "access_method": "Publisher/institution source inspected through web retrieval",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "last_verified": "2026-12-06",
+    "verification_notes": [
+      "The existing chapter year 2025 is supported, despite the publisher copyright year 2026. Do not replace the release/publication year with copyright.",
+      "Crossref identifies 2025-11-15 as published-print for this chapter and the Routledge series catalogue gives 2025-12-08 as parent book release. Store both with source labels instead of presenting them as the same event.",
+      "Crossref stores only the chapter main title Amílcar Cabral; Routledge verifies the existing full subtitle and all three authors.",
+      "A title-only search can return DOI 10.4324/9781003204831-14 because that different chapter also has main title Amílcar Cabral. The -14 record has authors Paulo Cunha and Catarina Laranjeiro and pages 212–234. The correct -13 record has Rui da Silva, Miguel Filipe Silva and Rui Jorge Semedo and pages 193–211.",
+      "Publisher table of contents shows the volume editors in the order Víctor Barros, Aurora Almada e Santos. Preserve that order, independently of the old website citation.",
+      "The electronic ISBN belongs to the parent volume. DOI 10.4324/9781003204831 without suffix also belongs to the parent volume and must not be used as the chapter DOI.",
+      "Crossref segments Rui da Silva as given=Rui da, family=Silva; the normalized personal name here follows the repository convention given=Rui, family=da Silva without changing the credited identity."
+    ],
+    "verification_pending": [],
+    "verification_status": "verified_doi",
+    "identifier_search": {
+      "checked_at": "2026-12-06",
+      "doi": "verified",
+      "scope": "Publisher/institutional sources listed below, plus a Crossref title-candidate search. Search results alone were not treated as identity confirmation."
+    },
+    "registered_title": "Amílcar Cabral",
+    "registry_metadata": {
+      "registry": "Crossref",
+      "type": "book-chapter",
+      "published_print": "2025-11-15",
+      "published": "2025-11-15"
+    },
+    "doi_resolver_check": {
+      "checked_at": "2026-12-06T04:50:17+00:00",
+      "method": "HEAD; redirects not followed",
+      "http_status": 302,
+      "location": "https://www.taylorfrancis.com/books/9781003204831/chapters/10.4324/9781003204831-13",
+      "scope": "DOI resolver only; this check does not establish publisher access or open-access status."
+    },
+    "citation_year_basis": "Repository convention: use the registered publication/release year and record the separate publisher copyright year. This is not asserted as a universal citation-style rule."
+  },
+  {
+    "id": "rdasilva-041",
+    "year": 2025,
+    "contributors": [
+      "Croso, C.",
+      "Silva, R. da"
+    ],
+    "title": "Power and Politics between Global North and South: Analysis of Three Multi-Stakeholder Initiatives in Global Education Governance",
+    "container": "International Organisations Inside Out: Professional, Organisational and Contextual Realities of Global Education Development, 143–160",
+    "type": "incollection",
+    "source": "https://trepo.tuni.fi/bitstream/10024/231175/1/International_Organisations_Inside_Out_Professional_Organisational_and_Contextual_Realities_of_Global_Education_Development.pdf#page=166",
+    "doi": "10.1163/9789004689121_007",
+    "verification": "DOI registration and work identity verified; bibliographic fields reconciled against publisher or journal sources and Crossref. Source-specific date or role differences are recorded explicitly.",
+    "authors": [
+      {
+        "given": "Camilla",
+        "family": "Croso"
+      },
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      }
+    ],
+    "registered_title": "Power and Politics between Global North and South: Analysis of Three Multi-Stakeholder Initiatives in Global Education Governance",
+    "copyright_year": 2026,
+    "publisher": "Brill",
+    "booktitle": "International Organisations Inside Out: Professional, Organisational and Contextual Realities of Global Education Development",
+    "pages": "143-160",
+    "book_editors": [
+      {
+        "given": "Íris",
+        "family": "Santos"
+      },
+      {
+        "given": "Elias",
+        "family": "Pekkola"
+      },
+      {
+        "given": "Hanna",
+        "family": "Kontio"
+      }
+    ],
+    "isbn": "9789004689121",
+    "year_print": 2025,
+    "date_print": "2025-10-06",
+    "verification_sources": [
+      {
+        "url": "https://api.crossref.org/works/10.1163/9789004689121_007",
+        "title": "Crossref work record",
+        "fields": [
+          "DOI",
+          "registered title",
+          "authors",
+          "publication dates",
+          "container metadata",
+          "pages when present"
+        ],
+        "access_method": "Direct public Crossref REST API response",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://trepo.tuni.fi/bitstream/10024/231175/1/International_Organisations_Inside_Out_Professional_Organisational_and_Contextual_Realities_of_Global_Education_Development.pdf#page=166",
+        "title": "Publisher PDF in Tampere repository: International Organisations Inside Out",
+        "fields": [
+          "title",
+          "authors",
+          "DOI",
+          "pages",
+          "booktitle",
+          "editors",
+          "ISBN",
+          "copyright 2026"
+        ],
+        "access_method": "indexed publisher PDF text",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "verification_status": "verified_doi",
+    "last_verified": "2026-12-06",
+    "verification_pending": [],
+    "verification_notes": [
+      "Chapter opening explicitly prints DOI 10.1163/9789004689121_007 and copyright 2026. Keep publication date separate from copyright.",
+      "Crossref records print publication on 2025-10-06; the publisher PDF shows copyright 2026. Retain year 2025 from the publication record and preserve copyright year separately."
+    ],
+    "registry_metadata": {
+      "registry": "Crossref",
+      "type": "book-chapter",
+      "published_print": "2025-10-06",
+      "published": "2025-10-06"
+    },
+    "isbn_scope": "containing book",
+    "citation_note": "The repository uses the registered publication year 2025; the publisher PDF lists copyright 2026.",
+    "citation_year_basis": "Repository convention: use the registered publication/release year, recording the separate publisher copyright year. This is not asserted as a universal citation-style rule."
+  },
+  {
+    "id": "rdasilva-042",
+    "year": 2025,
+    "contributors": [
+      "Silva, R. da",
+      "Coelho, D. P."
+    ],
+    "title": "Development Aid, Coloniality and Technocracy: A Critical Reflection on the Global Partnership for Education in Guinea-Bissau",
+    "container": "International Organisations Inside Out: Professional, Organisational and Contextual Realities of Global Education Development, 234–255",
+    "type": "incollection",
+    "source": "https://trepo.tuni.fi/bitstream/10024/231175/1/International_Organisations_Inside_Out_Professional_Organisational_and_Contextual_Realities_of_Global_Education_Development.pdf#page=166",
+    "doi": "10.1163/9789004689121_011",
+    "verification": "DOI registration and work identity verified; bibliographic fields reconciled against publisher or journal sources and Crossref. Source-specific date or role differences are recorded explicitly.",
+    "authors": [
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      },
+      {
+        "given": "Dalila Pinto",
+        "family": "Coelho"
+      }
+    ],
+    "registered_title": "Development Aid, Coloniality and Technocracy: A Critical Reflection on the Global Partnership for Education in Guinea-Bissau",
+    "copyright_year": 2026,
+    "publisher": "Brill",
+    "booktitle": "International Organisations Inside Out: Professional, Organisational and Contextual Realities of Global Education Development",
+    "pages": "234-255",
+    "book_editors": [
+      {
+        "given": "Íris",
+        "family": "Santos"
+      },
+      {
+        "given": "Elias",
+        "family": "Pekkola"
+      },
+      {
+        "given": "Hanna",
+        "family": "Kontio"
+      }
+    ],
+    "isbn": "9789004689121",
+    "year_print": 2025,
+    "date_print": "2025-10-06",
+    "verification_sources": [
+      {
+        "url": "https://api.crossref.org/works/10.1163/9789004689121_011",
+        "title": "Crossref work record",
+        "fields": [
+          "DOI",
+          "registered title",
+          "authors",
+          "publication dates",
+          "container metadata",
+          "pages when present"
+        ],
+        "access_method": "Direct public Crossref REST API response",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://trepo.tuni.fi/bitstream/10024/231175/1/International_Organisations_Inside_Out_Professional_Organisational_and_Contextual_Realities_of_Global_Education_Development.pdf#page=166",
+        "title": "Publisher PDF contents: International Organisations Inside Out",
+        "fields": [
+          "chapter title",
+          "authors",
+          "chapter start 234",
+          "next chapter starts 256",
+          "book editors",
+          "book ISBN",
+          "book copyright"
+        ],
+        "access_method": "indexed publisher PDF text",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "verification_status": "verified_doi",
+    "last_verified": "2026-12-06",
+    "verification_pending": [],
+    "verification_notes": [
+      "Publisher PDF contents and DOI-specific Crossref record corroborate identity and page range; copyright 2026 is separate from publication date.",
+      "Crossref records print publication on 2025-10-06; the publisher PDF shows copyright 2026. Retain year 2025 from the publication record and preserve copyright year separately."
+    ],
+    "registry_metadata": {
+      "registry": "Crossref",
+      "type": "book-chapter",
+      "published_print": "2025-10-06",
+      "published": "2025-10-06"
+    },
+    "isbn_scope": "containing book",
+    "citation_note": "The repository uses the registered publication year 2025; the publisher PDF lists copyright 2026.",
+    "citation_year_basis": "Repository convention: use the registered publication/release year, recording the separate publisher copyright year. This is not asserted as a universal citation-style rule."
+  },
+  {
+    "id": "rdasilva-043",
+    "year": 2017,
+    "contributors": [
+      "Silva, R. da",
+      "Santos, J. G. dos",
+      "Pacheco, J. A."
+    ],
+    "title": "Políticas de cooperação para o desenvolvimento de Portugal no contexto educacional. Reflexões sobre a Guiné-Bissau",
+    "container": "Educação Superior, Desenvolvimento e Cooperação Sul-Sul, 75–97",
+    "type": "incollection",
+    "source": "https://livroaberto.ufpa.br/bitstreams/6f28bd9a-b981-4f93-93e4-686d4651a468/download",
+    "doi": null,
+    "verification": "Core bibliographic identity and supported citation fields checked against the listed publisher or institutional sources. The author explicitly confirmed on 2026-12-06 that this publication has no work-specific DOI. Earlier identifier-search evidence is retained separately.",
+    "authors": [
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      },
+      {
+        "given": "Júlio Gonçalves dos",
+        "family": "Santos"
+      },
+      {
+        "given": "José Augusto",
+        "family": "Pacheco"
+      }
+    ],
+    "role": "author",
+    "booktitle": "Educação Superior, Desenvolvimento e Cooperação Sul-Sul",
+    "book_editors": [
+      {
+        "given": "Jacqueline Cunha da Serra",
+        "family": "Freire"
+      },
+      {
+        "given": "Bartolomeu Lopes",
+        "family": "Varela"
+      },
+      {
+        "given": "José Augusto",
+        "family": "Pacheco"
+      },
+      {
+        "given": "Marcelo",
+        "family": "Galvão-Baptista"
+      }
+    ],
+    "publisher": "Universidade Federal do Pará; Edições Uni-CV",
+    "publisher_place": "Belém; Praia",
+    "pages": "75-97",
+    "isbn": "978-989-8707-41-3",
+    "isbn_scope": "parent book, electronic edition (Cabo Verde); not a chapter ISBN",
+    "alternate_isbns": [
+      {
+        "isbn": "978-85-63728-50-0",
+        "scope": "parent book, electronic edition (Brasil)"
+      },
+      {
+        "isbn": "978-989-8707-40-6",
+        "scope": "parent book, print edition (Cabo Verde)"
+      },
+      {
+        "isbn": "978-85-63728-48-7",
+        "scope": "parent book, print edition (Brasil)"
+      }
+    ],
+    "url": "https://livroaberto.ufpa.br/handle/prefix/78",
+    "pdf_url": "https://livroaberto.ufpa.br/bitstreams/6f28bd9a-b981-4f93-93e4-686d4651a468/download",
+    "publication_status": "published",
+    "verification_sources": [
+      {
+        "url": "https://livroaberto.ufpa.br/bitstreams/6f28bd9a-b981-4f93-93e4-686d4651a468/download",
+        "title": "UFPA official full book PDF: title, imprint and chapter pp. 75–97",
+        "fields": [
+          "title",
+          "authors",
+          "year",
+          "booktitle",
+          "book_editors",
+          "publisher",
+          "publisher_place",
+          "pages",
+          "isbn",
+          "alternate_isbns"
+        ],
+        "access_method": "Official university-hosted PDF downloaded directly; title page, imprint, table of contents, chapter opening and final printed page inspected after text extraction",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://livroaberto.ufpa.br/items/5682f526-abcd-44fe-ac30-0c238cce03d0",
+        "title": "UFPA Livro Aberto institutional record",
+        "fields": [
+          "booktitle",
+          "year",
+          "publisher",
+          "isbn",
+          "alternate_isbns",
+          "url"
+        ],
+        "access_method": "Publisher/institution source inspected through web retrieval",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://livroaberto.ufpa.br/items/5682f526-abcd-44fe-ac30-0c238cce03d0/full",
+        "title": "UFPA Livro Aberto complete metadata",
+        "fields": [
+          "booktitle",
+          "year",
+          "publisher",
+          "isbn",
+          "alternate_isbns"
+        ],
+        "access_method": "Publisher/institution source inspected through web retrieval",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "last_verified": "2026-12-06",
+    "verification_notes": [
+      "Printed chapter starts on page 75 and its final references end on page 97. Page 98 is blank; the next chapter starts on page 99. Do not infer 75–98 simply by subtracting one from the next chapter start.",
+      "The published book credits four organizadores, used here as volume editors. Full names and order are taken from the printed title page and imprint rather than institutional authority-name variants.",
+      "The four ISBNs identify the two countries’ print/electronic parent editions. The primary ISBN supplied here is the Cabo Verde ebook ISBN; the Brazilian ebook ISBN is also present in the same official PDF.",
+      "No chapter DOI was identified in the inspected full text or official institutional record. This does not prove that a DOI cannot exist; leave the chapter DOI empty unless a specific identifier is verified.",
+      "The publication year 2017, author order and chapter title already match the existing entry. Full authors, volume editors, page range, publisher and identifiers are now externally substantiated."
+    ],
+    "verification_pending": [],
+    "verification_status": "source_verified",
+    "identifier_search": {
+      "checked_at": "2026-12-06",
+      "doi": "not_found_in_consulted_sources",
+      "scope": "Publisher/institutional sources listed below, plus a Crossref title-candidate search. Search results alone were not treated as identity confirmation."
+    },
+    "citation_note": "The ISBN identifies the Cabo Verde electronic edition of the containing book; other edition ISBNs are recorded in the metadata.",
+    "doi_status": "no_doi_author_confirmed",
+    "doi_status_date": "2026-12-06",
+    "doi_status_source": {
+      "source_type": "author statement",
+      "author": "Rui da Silva",
+      "statement": "The author explicitly confirmed that this publication has no work-specific DOI.",
+      "scope": "The identified publication itself; not a containing volume, a reviewed book, an ISBN or another identifier.",
+      "access_method": "Explicit confirmation by the author in the conversation",
+      "confirmed_at": "2026-12-06"
+    }
+  },
+  {
+    "id": "rdasilva-044",
+    "year": 2023,
+    "contributors": [
+      "Silva, R. da",
+      "Croso, C.",
+      "Magalhães, G. M."
+    ],
+    "title": "Multistakeholderism in global education governance: losses for democracy, profits for business",
+    "container": "Transnational Institute",
+    "type": "report",
+    "source": "https://www.tni.org/files/2023-09/%20Multistakeholderism%20in%20global%20education%20governance%20TNI.pdf",
+    "doi": null,
+    "verification": "Core bibliographic identity and supported citation fields checked against the listed publisher or institutional sources. The author explicitly confirmed on 2026-12-06 that this publication has no work-specific DOI. Earlier identifier-search evidence is retained separately.",
+    "authors": [
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      },
+      {
+        "given": "Camilla",
+        "family": "Croso"
+      },
+      {
+        "given": "Giovanna Modé",
+        "family": "Magalhães"
+      }
+    ],
+    "publication_date": "2023-09",
+    "publisher": "Transnational Institute",
+    "publisher_place": "Amsterdam",
+    "url": "https://www.tni.org/en/publication/multistakeholderism-in-global-education-governance",
+    "pdf_url": "https://www.tni.org/files/2023-09/%20Multistakeholderism%20in%20global%20education%20governance%20TNI.pdf",
+    "publication_status": "published",
+    "publication_date_precision": "month",
+    "verification_sources": [
+      {
+        "url": "https://www.tni.org/files/2023-09/%20Multistakeholderism%20in%20global%20education%20governance%20TNI.pdf",
+        "title": "TNI report: cover and publication credits",
+        "fields": [
+          "title",
+          "authors",
+          "year",
+          "publication_date",
+          "publisher",
+          "publisher_place"
+        ],
+        "access_method": "Publisher/institution-hosted source inspected through web retrieval",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "last_verified": "2026-12-06",
+    "verification_notes": [
+      "The publisher PDF credits Rui da Silva, Camilla Croso and Giovanna Modé Magalhães as AUTHORS in that order. Gonzalo Berrón is credited as editor, not as a fourth author.",
+      "The imprint states Amsterdam, September 2023. No DOI, ISBN or report number was identified in the inspected publication credits; this does not establish that an identifier cannot exist.",
+      "The underlying metadata is correct; added full author names, publication month and primary links."
+    ],
+    "verification_pending": [],
+    "verification_status": "source_verified",
+    "identifier_search": {
+      "checked_at": "2026-12-06",
+      "doi": "not_found_in_consulted_sources",
+      "scope": "Publisher/institutional sources listed below, plus a Crossref title-candidate search. Search results alone were not treated as identity confirmation."
+    },
+    "doi_status": "no_doi_author_confirmed",
+    "doi_status_date": "2026-12-06",
+    "doi_status_source": {
+      "source_type": "author statement",
+      "author": "Rui da Silva",
+      "statement": "The author explicitly confirmed that this publication has no work-specific DOI.",
+      "scope": "The identified publication itself; not a containing volume, a reviewed book, an ISBN or another identifier.",
+      "access_method": "Explicit confirmation by the author in the conversation",
+      "confirmed_at": "2026-12-06"
+    }
+  },
+  {
+    "id": "rdasilva-045",
+    "year": 2023,
+    "contributors": [
+      "Carvalho, C.",
+      "Santos, F.",
+      "Jabula, I.",
+      "Barreto, M. A.",
+      "Silva, R. da"
+    ],
+    "title": "Perfil do Estudante dos PALOP nas Instituições do Ensino Superior em Portugal: caracterização, expetativas, constrangimentos (2015–2021)",
+    "container": "CEI-Iscte — Centro de Estudos Internacionais do Iscte",
+    "type": "report",
+    "source": "https://cei.iscte-iul.pt/wp-content/uploads/2023/11/pepip_final16112023.pdf",
+    "doi": null,
+    "verification": "Core bibliographic identity and supported citation fields checked against the listed publisher or institutional sources. The author explicitly confirmed on 2026-12-06 that this publication has no work-specific DOI. Earlier identifier-search evidence is retained separately.",
+    "authors": [
+      {
+        "given": "Clara",
+        "family": "Carvalho"
+      },
+      {
+        "given": "Filipe",
+        "family": "Santos"
+      },
+      {
+        "given": "Isaiete",
+        "family": "Jabula"
+      },
+      {
+        "given": "Maria Antónia",
+        "family": "Barreto"
+      },
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      }
+    ],
+    "publisher": "CEI-Iscte — Centro de Estudos Internacionais do Iscte",
+    "url": "https://cei.iscte-iul.pt/wp-content/uploads/2023/11/pepip_final16112023.pdf",
+    "publication_status": "published",
+    "verification_sources": [
+      {
+        "url": "https://cei.iscte-iul.pt/wp-content/uploads/2023/11/pepip_final16112023.pdf",
+        "title": "PEPIP final report: title page and AUTORES/imprint page",
+        "fields": [
+          "title",
+          "authors",
+          "contributors",
+          "year",
+          "publisher"
+        ],
+        "access_method": "Official PDF web text; PDF also downloaded directly and page 2 rendered for visual verification",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "last_verified": "2026-12-06",
+    "verification_notes": [
+      "The five-author order was verified visually on PDF page 2: Clara Carvalho; Filipe Santos; Isaiete Jabula; Maria Antónia Barreto; Rui da Silva. No recommended citation with a competing order was found in the front matter.",
+      "Cover places 2015–2021 on a separate line without parentheses; the imprint repeats the title with the date range in parentheses. Existing title punctuation can therefore be retained.",
+      "The funding body Camões, I.P. is not a personal author. The imprint is © 2023 CEI-Iscte.",
+      "No DOI, ISBN or numbered report identifier was found in the inspected imprint."
+    ],
+    "verification_pending": [],
+    "verification_status": "source_verified",
+    "identifier_search": {
+      "checked_at": "2026-12-06",
+      "doi": "not_found_in_consulted_sources",
+      "scope": "Publisher/institutional sources listed below, plus a Crossref title-candidate search. Search results alone were not treated as identity confirmation."
+    },
+    "doi_status": "no_doi_author_confirmed",
+    "doi_status_date": "2026-12-06",
+    "doi_status_source": {
+      "source_type": "author statement",
+      "author": "Rui da Silva",
+      "statement": "The author explicitly confirmed that this publication has no work-specific DOI.",
+      "scope": "The identified publication itself; not a containing volume, a reviewed book, an ISBN or another identifier.",
+      "access_method": "Explicit confirmation by the author in the conversation",
+      "confirmed_at": "2026-12-06"
+    }
+  },
+  {
+    "id": "rdasilva-046",
+    "year": 2023,
+    "contributors": [
+      "Binesse, H.",
+      "Rose, P.",
+      "Silva, R. da"
+    ],
+    "title": "Literature search protocol: Mapping African-led Foundational Literacy and Numeracy publications in English, French and Portuguese",
+    "container": "REAL Centre, University of Cambridge",
+    "type": "report",
+    "source": "https://www.educ.cam.ac.uk/centres/real/researchprojects/ongoing/mapping-education-sub-saharan-africa/Literature-search-protocol-mapping-FLN-research-in-languages.pdf",
+    "doi": null,
+    "verification": "Core bibliographic identity and supported citation fields checked against the listed publisher or institutional sources. The author explicitly confirmed on 2026-12-06 that this publication has no work-specific DOI. Earlier identifier-search evidence is retained separately.",
+    "authors": [
+      {
+        "given": "Hélène",
+        "family": "Binesse"
+      },
+      {
+        "given": "Pauline",
+        "family": "Rose"
+      },
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      }
+    ],
+    "publication_date": "2023-11",
+    "publisher": "REAL Centre, University of Cambridge",
+    "edition": "First edition",
+    "genre": "Literature search protocol",
+    "url": "https://www.educ.cam.ac.uk/centres/real/researchprojects/ongoing/mapping-education-sub-saharan-africa/Literature-search-protocol-mapping-FLN-research-in-languages.pdf",
+    "publication_status": "published",
+    "publication_date_precision": "month",
+    "verification_sources": [
+      {
+        "url": "https://www.educ.cam.ac.uk/centres/real/researchprojects/ongoing/mapping-education-sub-saharan-africa/Literature-search-protocol-mapping-FLN-research-in-languages.pdf",
+        "title": "REAL Centre literature search protocol: cover, author roles, imprint and suggested citation",
+        "fields": [
+          "title",
+          "authors",
+          "author_order",
+          "year",
+          "publication_date",
+          "publisher",
+          "edition"
+        ],
+        "access_method": "Publisher/institution-hosted source inspected through web retrieval",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "last_verified": "2026-12-06",
+    "verification_notes": [
+      "The suggested citation explicitly orders Binesse, H.; Rose, P.; Silva, R. The authors paragraph gives their full names and distinct contributions; it does not override the recommended citation order.",
+      "The first edition imprint explicitly states publication in November 2023. ESSA is a project partner in the acknowledgements; the suggested citation names REAL Centre, University of Cambridge as publisher.",
+      "No DOI, ISBN or report number was identified in the inspected publication credits."
+    ],
+    "verification_pending": [],
+    "verification_status": "source_verified",
+    "identifier_search": {
+      "checked_at": "2026-12-06",
+      "doi": "not_found_in_consulted_sources",
+      "scope": "Publisher/institutional sources listed below, plus a Crossref title-candidate search. Search results alone were not treated as identity confirmation."
+    },
+    "doi_status": "no_doi_author_confirmed",
+    "doi_status_date": "2026-12-06",
+    "doi_status_source": {
+      "source_type": "author statement",
+      "author": "Rui da Silva",
+      "statement": "The author explicitly confirmed that this publication has no work-specific DOI.",
+      "scope": "The identified publication itself; not a containing volume, a reviewed book, an ISBN or another identifier.",
+      "access_method": "Explicit confirmation by the author in the conversation",
+      "confirmed_at": "2026-12-06"
+    }
+  },
+  {
+    "id": "rdasilva-047",
+    "year": 2016,
+    "contributors": [
+      "Silva, R. da"
+    ],
+    "title": "Portugal’s Process for Incorporating the SDGs in Education",
+    "container": "NORRAG News 54, 93",
+    "type": "report",
+    "source": "https://pure.au.dk/ws/files/108443910/NORRAG_News_54.pdf#page=93",
+    "doi": null,
+    "verification": "Core bibliographic identity and supported citation fields checked against the listed publisher or institutional sources. The author explicitly confirmed on 2026-12-06 that this publication has no work-specific DOI. Earlier identifier-search evidence is retained separately.",
+    "authors": [
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      }
+    ],
+    "issue_date": "2016-12",
+    "online_availability_date": "2017-01",
+    "journal": "NORRAG News",
+    "issue": "54",
+    "pages": "93",
+    "publisher": "NORRAG",
+    "genre": "Contribution to a policy report",
+    "issue_title": "Education, Training and Agenda 2030: What Progress One Year On?",
+    "url": "https://pure.au.dk/ws/files/108443910/NORRAG_News_54.pdf#page=93",
+    "publication_status": "published",
+    "verification_sources": [
+      {
+        "url": "https://pure.au.dk/ws/files/108443910/NORRAG_News_54.pdf#page=93",
+        "title": "NORRAG News 54: contents and Rui da Silva contribution, p. 93",
+        "fields": [
+          "title",
+          "authors",
+          "journal",
+          "issue",
+          "pages"
+        ],
+        "access_method": "Actual publisher PDF preserved by Aarhus University institutional repository",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://pure.au.dk/ws/files/108443910/NORRAG_News_54.pdf",
+        "title": "NORRAG News 54: cover and imprint",
+        "fields": [
+          "year",
+          "issue_date",
+          "online_availability_date",
+          "publisher",
+          "issue_title",
+          "genre"
+        ],
+        "access_method": "Actual publisher PDF preserved by Aarhus University institutional repository",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "last_verified": "2026-12-06",
+    "verification_notes": [
+      "The issue cover states December 2016. The imprint separately says that NORRAG News 54 is freely available on its website in January 2017. Keep citation year 2016 and distinguish the online availability statement.",
+      "The article occupies printed page 93. Page 94 is blank and page 95 is a section divider; neither belongs in the article page range.",
+      "NORRAG describes NORRAG News as a digital analytical report containing short policy articles. Keep its report/policy-output grouping rather than implying a peer-reviewed journal research article.",
+      "The title spells Incorporating, not Incorportating. No DOI or ISBN was identified in the inspected issue credits. The original norrag.org PDF link failed in the browsing tool; this is an access/migration issue, not evidence that the work is invalid."
+    ],
+    "verification_pending": [],
+    "verification_status": "source_verified",
+    "identifier_search": {
+      "checked_at": "2026-12-06",
+      "doi": "not_found_in_consulted_sources",
+      "scope": "Publisher/institutional sources listed below, plus a Crossref title-candidate search. Search results alone were not treated as identity confirmation."
+    },
+    "citation_note": "The issue is dated December 2016; its imprint states online availability in January 2017.",
+    "doi_status": "no_doi_author_confirmed",
+    "doi_status_date": "2026-12-06",
+    "doi_status_source": {
+      "source_type": "author statement",
+      "author": "Rui da Silva",
+      "statement": "The author explicitly confirmed that this publication has no work-specific DOI.",
+      "scope": "The identified publication itself; not a containing volume, a reviewed book, an ISBN or another identifier.",
+      "access_method": "Explicit confirmation by the author in the conversation",
+      "confirmed_at": "2026-12-06"
+    }
+  },
+  {
+    "id": "rdasilva-048",
+    "year": 2026,
+    "contributors": [
+      "Silva, R. da"
+    ],
+    "title": "Teaching About the Violent Past: Opportunities and Challenges for Teachers in Conflict-Affected African Societies",
+    "container": "Canadian Journal of African Studies / Revue canadienne des études africaines, 1–3",
+    "type": "review",
+    "source": "https://www.tandfonline.com/doi/full/10.1080/00083968.2026.2684477",
+    "doi": "10.1080/00083968.2026.2684477",
+    "verification": "DOI registration and work identity verified; bibliographic fields reconciled against publisher or journal sources and Crossref. Source-specific date or role differences are recorded explicitly.",
+    "authors": [
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      }
+    ],
+    "registered_title": "Teaching About the Violent Past: Opportunities and Challenges for Teachers in Conflict-Affected African Societies: by Line Kuppens and Justin Sheria Nfundiko, Leuven, Leuven University Press, 2025, 1–220 pp.",
+    "year_online": 2026,
+    "journal": "Canadian Journal of African Studies / Revue canadienne des études africaines",
+    "pages": "1-3",
+    "publication_type": "review",
+    "date_online": "2026-07-06",
+    "verification_sources": [
+      {
+        "url": "https://api.crossref.org/works/10.1080/00083968.2026.2684477",
+        "title": "Crossref work record",
+        "fields": [
+          "DOI",
+          "registered title",
+          "authors",
+          "publication dates",
+          "container metadata",
+          "pages when present"
+        ],
+        "access_method": "Direct public Crossref REST API response",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://www.tandfonline.com/doi/full/10.1080/00083968.2026.2684477",
+        "title": "Taylor & Francis: Teaching About the Violent Past",
+        "fields": [
+          "title",
+          "author",
+          "DOI",
+          "book-review classification",
+          "online date"
+        ],
+        "access_method": "publisher web page or indexed extract",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "verification_status": "verified_doi",
+    "last_verified": "2026-12-06",
+    "verification_pending": [
+      "Final volume and issue have not been confirmed."
+    ],
+    "verification_notes": [
+      "Crossref broad type journal-article does not negate the publisher label Book Review. Keep review classification. Review pages are 1-3; 1-220 in the Crossref subtitle describes the reviewed book, not this review. No assigned volume or issue confirmed."
+    ],
+    "registry_metadata": {
+      "registry": "Crossref",
+      "type": "journal-article",
+      "published_online": "2026-07-06",
+      "published": "2026-07-06"
+    },
+    "citation_year_basis": "Final journal issue year when assigned; otherwise the verified online publication year.",
+    "publication_status": "Online book review; no final volume or issue confirmed",
+    "citation_note": "Book review, pages 1–3; no final volume or issue has been confirmed."
+  },
+  {
+    "id": "rdasilva-049",
+    "year": 2022,
+    "contributors": [
+      "Silva, R. da",
+      "Coelho, L. S."
+    ],
+    "title": "Global Learning and International Development in the Age of Neoliberalism",
+    "container": "Sinergias – diálogos educativos para a transformação social 14, 139–142",
+    "type": "review",
+    "source": "https://sinergiased.org/global-learning-and-international-development-in-the-age-of-neoliberalism/",
+    "doi": null,
+    "verification": "Core bibliographic identity and supported citation fields checked against the listed publisher or institutional sources. The author explicitly confirmed on 2026-12-06 that this publication has no work-specific DOI. Earlier identifier-search evidence is retained separately.",
+    "authors": [
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      },
+      {
+        "given": "La Salete",
+        "family": "Coelho"
+      }
+    ],
+    "publication_date": "2022-07",
+    "journal": "Sinergias – diálogos educativos para a transformação social",
+    "issue": "14",
+    "pages": "139-142",
+    "url": "https://sinergiased.org/global-learning-and-international-development-in-the-age-of-neoliberalism/",
+    "pdf_url": "https://sinergiased.org/wp-content/uploads/2022/07/Global-Learning-and-International-Development-in-the-Age-of-Neoliberalism.pdf",
+    "reviewed_work": {
+      "title": "Global Learning and International Development in the Age of Neoliberalism",
+      "authors": [
+        {
+          "given": "Stephen",
+          "family": "McCloskey"
+        }
+      ],
+      "year": 2022,
+      "publisher": "Routledge"
+    },
+    "publication_type": "bookreview",
+    "publication_status": "published",
+    "publication_date_precision": "month",
+    "verification_sources": [
+      {
+        "url": "https://sinergiased.org/global-learning-and-international-development-in-the-age-of-neoliberalism/",
+        "title": "Sinergias official review article",
+        "fields": [
+          "title",
+          "authors",
+          "type"
+        ],
+        "access_method": "Publisher/institution-hosted source inspected through web retrieval",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://sinergiased.org/wp-content/uploads/2022/07/Global-Learning-and-International-Development-in-the-Age-of-Neoliberalism.pdf",
+        "title": "Sinergias review PDF, issue 14, pp. 139–142",
+        "fields": [
+          "title",
+          "authors",
+          "year",
+          "publication_date",
+          "journal",
+          "issue",
+          "pages",
+          "type",
+          "reviewed_work"
+        ],
+        "access_method": "Publisher/institution-hosted source inspected through web retrieval",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "last_verified": "2026-12-06",
+    "verification_notes": [
+      "The page range 139–142 is the review’s own four-page range, verified in the PDF headers. The 188 pp. in the bibliographic footnote describes the reviewed book and must not be used as review pagination.",
+      "Any matching DOI or ISBN for Stephen McCloskey’s book is not an identifier for this review. No review DOI or ISBN was identified on the official article or review PDF."
+    ],
+    "verification_pending": [],
+    "verification_status": "source_verified",
+    "identifier_search": {
+      "checked_at": "2026-12-06",
+      "doi": "not_found_in_consulted_sources",
+      "scope": "Publisher/institutional sources listed below, plus a Crossref title-candidate search. Search results alone were not treated as identity confirmation."
+    },
+    "citation_year_basis": "Printed or assigned issue year when supported; online/platform dates are retained separately.",
+    "doi_status": "no_doi_author_confirmed",
+    "doi_status_date": "2026-12-06",
+    "doi_status_source": {
+      "source_type": "author statement",
+      "author": "Rui da Silva",
+      "statement": "The author explicitly confirmed that this publication has no work-specific DOI.",
+      "scope": "The identified publication itself; not a containing volume, a reviewed book, an ISBN or another identifier.",
+      "access_method": "Explicit confirmation by the author in the conversation",
+      "confirmed_at": "2026-12-06"
+    }
+  },
+  {
+    "id": "rdasilva-050",
+    "year": 2020,
+    "contributors": [
+      "Silva, R. da"
+    ],
+    "title": "Sónia Vaz Borges. Militant Education, Liberation Struggle, Consciousness: The PAIGC education in Guinea Bissau 1963–1978",
+    "container": "Africana Studia 34, 207–208",
+    "type": "review",
+    "source": "https://ojs.letras.up.pt/index.php/AfricanaStudia/article/view/10517",
+    "doi": null,
+    "verification": "Core bibliographic identity and supported citation fields checked against the listed publisher or institutional sources. The author explicitly confirmed on 2026-12-06 that this publication has no work-specific DOI. Earlier identifier-search evidence is retained separately.",
+    "authors": [
+      {
+        "given": "Rui",
+        "family": "da Silva"
+      }
+    ],
+    "year_print": 2020,
+    "year_online": 2021,
+    "date_online": "2021-06-01",
+    "journal": "Africana Studia",
+    "issue": "34",
+    "pages": "207-208",
+    "publisher": "Centro de Estudos Africanos da Universidade do Porto",
+    "url": "https://ojs.letras.up.pt/index.php/AfricanaStudia/article/view/10517",
+    "pdf_url": "https://ojs.letras.up.pt/index.php/AfricanaStudia/article/download/10517/9608/35467",
+    "reviewed_work": {
+      "title": "Militant Education, Liberation Struggle, Consciousness: The PAIGC education in Guinea Bissau 1963-1978",
+      "authors": [
+        {
+          "given": "Sónia Vaz",
+          "family": "Borges"
+        }
+      ],
+      "year": 2019,
+      "publisher": "Peter Lang"
+    },
+    "publication_type": "bookreview",
+    "publication_status": "published",
+    "verification_sources": [
+      {
+        "url": "https://ojs.letras.up.pt/index.php/AfricanaStudia/article/view/10517",
+        "title": "Africana Studia official review record",
+        "fields": [
+          "title",
+          "authors",
+          "year",
+          "year_online",
+          "date_online",
+          "journal",
+          "issue"
+        ],
+        "access_method": "Publisher/institution-hosted source inspected through web retrieval",
+        "accessed": "2026-12-06"
+      },
+      {
+        "url": "https://ojs.letras.up.pt/index.php/AfricanaStudia/article/download/10517/9608/35467",
+        "title": "Africana Studia review PDF, pp. 207–208",
+        "fields": [
+          "title",
+          "authors",
+          "year",
+          "year_print",
+          "journal",
+          "issue",
+          "pages",
+          "publisher",
+          "type",
+          "reviewed_work"
+        ],
+        "access_method": "Publisher/institution-hosted source inspected through web retrieval",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "last_verified": "2026-12-06",
+    "verification_notes": [
+      "Unlike record 049, the official article landing title does include the prefix Sónia Vaz Borges. Preserve it as part of the published review title while retaining Rui da Silva as the sole review author.",
+      "The printed issue is explicitly no. 34, 2020; the article landing page separately reports publication on 2021-06-01. Retain citation year 2020 and record the online date separately.",
+      "The OJS navigation describes Vol. 1 N.º 34 (2020), but the printed citation uses no volume, only issue 34. Do not add volume 1 blindly from the platform wrapper.",
+      "The review occupies pp. 207–208. The 268 pp. in its heading describes the reviewed book, not review pagination. No DOI or ISBN for the review was identified on the official landing page or PDF."
+    ],
+    "verification_pending": [],
+    "verification_status": "source_verified",
+    "identifier_search": {
+      "checked_at": "2026-12-06",
+      "doi": "not_found_in_consulted_sources",
+      "scope": "Publisher/institutional sources listed below, plus a Crossref title-candidate search. Search results alone were not treated as identity confirmation."
+    },
+    "citation_note": "Book review. The printed issue is dated 2020; the journal website reports online publication on 1 June 2021.",
+    "citation_year_basis": "Printed or assigned issue year when supported; online/platform dates are retained separately.",
+    "doi_status": "no_doi_author_confirmed",
+    "doi_status_date": "2026-12-06",
+    "doi_status_source": {
+      "source_type": "author statement",
+      "author": "Rui da Silva",
+      "statement": "The author explicitly confirmed that this publication has no work-specific DOI.",
+      "scope": "The identified publication itself; not a containing volume, a reviewed book, an ISBN or another identifier.",
+      "access_method": "Explicit confirmation by the author in the conversation",
+      "confirmed_at": "2026-12-06"
+    }
+  }
+]

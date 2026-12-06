@@ -1,0 +1,97 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://rdasilvax.github.io/#person",
+  "name": "Rui da Silva",
+  "alternateName": "Rui Manuel Ferreira da Silva",
+  "url": "https://rdasilvax.home.blog/",
+  "sameAs": [
+    "https://orcid.org/0000-0003-3369-1285",
+    "https://www.cienciavitae.pt/en/D812-4D7C-403A",
+    "https://ciie.fpce.up.pt/pt/cv/243",
+    "https://scholar.google.com/citations?user=K7S_lmUAAAAJ",
+    "https://www.linkedin.com/in/rdasilvax/",
+    "https://www.researchgate.net/profile/Rui-Silva-29"
+  ],
+  "description": "Rui da Silva (Rui Manuel Ferreira da Silva) is a researcher in comparative and international education. At the University of Porto, he is a collaborating member of the Centre for Research and Intervention in Education (CIIE) and a collaborating researcher at the Centre for African Studies (CEAUP). He is also a Visiting Research Fellow at the University of Sussex.",
+  "knowsAbout": [
+    "Comparative and international education",
+    "Curriculum Studies",
+    "Education privatisation and public funding",
+    "Philanthropy and global education governance",
+    "Development cooperation in education",
+    "Education in emergencies and the right to education",
+    "Social media and education policy",
+    "Higher education and student mobility",
+    "Research mapping and evidence synthesis",
+    "Comparative education in the Gulf",
+    "Education research in Guinea-Bissau"
+  ],
+  "affiliation": [
+    {
+      "@type": "Organization",
+      "name": "Centre for Research and Intervention in Education",
+      "alternateName": "CIIE",
+      "url": "https://ciie.fpce.up.pt/en/ciie",
+      "parentOrganization": {
+        "@type": "CollegeOrUniversity",
+        "name": "University of Porto",
+        "url": "https://www.up.pt/portal/en/"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "Centre for African Studies of the University of Porto",
+      "alternateName": "CEAUP",
+      "url": "https://africanos.eu/",
+      "parentOrganization": {
+        "@type": "CollegeOrUniversity",
+        "name": "University of Porto",
+        "url": "https://www.up.pt/portal/en/"
+      }
+    },
+    {
+      "@type": "CollegeOrUniversity",
+      "name": "University of Sussex",
+      "url": "https://www.sussex.ac.uk/"
+    }
+  ],
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "University of Minho",
+    "url": "https://www.uminho.pt/EN"
+  },
+  "givenName": "Rui",
+  "familyName": "da Silva",
+  "mainEntityOfPage": [
+    "https://rdasilvax.home.blog/about/",
+    "https://rdasilvax.github.io/"
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "ORCID",
+      "value": "0000-0003-3369-1285",
+      "url": "https://orcid.org/0000-0003-3369-1285"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "Ciência ID",
+      "value": "D812-4D7C-403A",
+      "url": "https://www.cienciavitae.pt/en/D812-4D7C-403A"
+    }
+  ],
+  "memberOf": [
+    {
+      "@type": "Organization",
+      "name": "Gulf Comparative Education Society",
+      "alternateName": "GCES",
+      "url": "https://gces.ae/"
+    },
+    {
+      "@type": "Organization",
+      "name": "Privatisation in Education and Human Rights Consortium",
+      "alternateName": "PEHRC"
+    }
+  ]
+}

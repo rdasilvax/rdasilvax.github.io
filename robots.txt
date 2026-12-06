@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rdasilvax.github.io/sitemap.xml

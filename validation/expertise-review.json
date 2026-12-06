@@ -1,0 +1,482 @@
+{
+  "version": "1.6",
+  "review_date": "2026-12-06",
+  "scope": "Editorial synthesis of research expertise from the previously verified 50-record bibliography, the reviewed profile and targeted primary-source abstract checks.",
+  "basis_version": "1.5.1",
+  "core_research_area_count": 7,
+  "research_approach_count": 1,
+  "additional_recent_focus_count": 1,
+  "knowsAbout": [
+    "Comparative and international education",
+    "Curriculum Studies",
+    "Education privatisation and public funding",
+    "Philanthropy and global education governance",
+    "Development cooperation in education",
+    "Education in emergencies and the right to education",
+    "Social media and education policy",
+    "Higher education and student mobility",
+    "Research mapping and evidence synthesis",
+    "Comparative education in the Gulf"
+  ],
+  "topics": [
+    {
+      "id": "curriculum-studies",
+      "label": "Curriculum Studies",
+      "kind": "research_area",
+      "text": "His work examines curriculum in relation to globalisation, educational memory and language policy, with a particular focus on Guinea-Bissau.",
+      "scope_note": "Curriculum Studies is the author-confirmed English doctoral specialism. The research theme is also supported by publications on curriculum, memory and language policy; it is not inferred from the degree alone.",
+      "selected_record_ids": [
+        "rdasilva-027",
+        "rdasilva-026",
+        "rdasilva-040"
+      ],
+      "additional_record_ids": [],
+      "evidence": [
+        {
+          "record_id": "rdasilva-027",
+          "title": "Crossed looks: globalisations and curriculum in Guinea-Bissau",
+          "year": 2015,
+          "url": "https://doi.org/10.1080/03057925.2015.1013018",
+          "doi": "10.1080/03057925.2015.1013018",
+          "verification_status": "verified_doi"
+        },
+        {
+          "record_id": "rdasilva-026",
+          "title": "Currículo, memória e fragilidades: contributos para (re)pensar a educação na Guiné-Bissau",
+          "year": 2016,
+          "url": "https://doi.org/10.4000/configuracoes.3283",
+          "doi": "10.4000/configuracoes.3283",
+          "verification_status": "verified_doi"
+        },
+        {
+          "record_id": "rdasilva-040",
+          "title": "Amílcar Cabral: Memory and Legacy in the Language Policy of Guinea-Bissau’s Education System",
+          "year": 2025,
+          "url": "https://doi.org/10.4324/9781003204831-13",
+          "doi": "10.4324/9781003204831-13",
+          "verification_status": "verified_doi"
+        }
+      ]
+    },
+    {
+      "id": "privatisation",
+      "label": "Education privatisation and public funding",
+      "kind": "research_area",
+      "text": "Research on public–private relations in education includes public funding for private providers of compulsory education in Brazil and Portugal, and privatisation policies and trends in sub-Saharan Africa.",
+      "scope_note": "The Brazil–Portugal article supports those two countries. The African works support the broader regional theme. The former Cape Verde assertion is not assigned to the Brazil–Portugal article; project geography can be evidenced separately in a later projects review.",
+      "selected_record_ids": [
+        "rdasilva-017",
+        "rdasilva-014",
+        "rdasilva-035"
+      ],
+      "additional_record_ids": [],
+      "evidence": [
+        {
+          "record_id": "rdasilva-017",
+          "title": "Public funding to private providers of compulsory education: crossed looks between Brazil and Portugal in the context of globalisations",
+          "year": 2020,
+          "url": "https://doi.org/10.1080/14767724.2020.1764336",
+          "doi": "10.1080/14767724.2020.1764336",
+          "verification_status": "verified_doi"
+        },
+        {
+          "record_id": "rdasilva-014",
+          "title": "Privatização da educação em 24 países africanos: tendências, pontos comuns e atípicos",
+          "year": 2020,
+          "url": "https://doi.org/10.1590/ES.238622",
+          "doi": "10.1590/ES.238622",
+          "verification_status": "verified_doi"
+        },
+        {
+          "record_id": "rdasilva-035",
+          "title": "Education Privatisation in Sub-Saharan Africa: Policy Trends, Drivers, and Impacts",
+          "year": 2026,
+          "url": "https://doi.org/10.1093/9780197826706.003.0011",
+          "doi": "10.1093/9780197826706.003.0011",
+          "verification_status": "verified_doi"
+        }
+      ]
+    },
+    {
+      "id": "philanthropy-governance",
+      "label": "Philanthropy and global education governance",
+      "kind": "research_area",
+      "text": "He examines how philanthropic foundations and multistakeholder initiatives participate in education governance and policy. This work includes European foundations in Africa, the Global Partnership for Education, and power relations between actors in the Global North and South.",
+      "scope_note": "The text identifies objects of research. It does not attribute a single common effect or conclusion to all foundations or multistakeholder initiatives.",
+      "selected_record_ids": [
+        "rdasilva-037",
+        "rdasilva-009",
+        "rdasilva-041"
+      ],
+      "additional_record_ids": [],
+      "evidence": [
+        {
+          "record_id": "rdasilva-037",
+          "title": "European Foundations and Education in Africa: Networks, Geographies, and Policy Spaces",
+          "year": 2026,
+          "url": "https://doi.org/10.4324/9781003670056-7",
+          "doi": "10.4324/9781003670056-7",
+          "verification_status": "verified_doi"
+        },
+        {
+          "record_id": "rdasilva-009",
+          "title": "Global education policy in African fragile and conflict-affected states: examining the Global Partnership for Education",
+          "year": 2022,
+          "url": "https://doi.org/10.1080/14767724.2021.1947201",
+          "doi": "10.1080/14767724.2021.1947201",
+          "verification_status": "verified_doi"
+        },
+        {
+          "record_id": "rdasilva-041",
+          "title": "Power and Politics between Global North and South: Analysis of Three Multi-Stakeholder Initiatives in Global Education Governance",
+          "year": 2025,
+          "url": "https://doi.org/10.1163/9789004689121_007",
+          "doi": "10.1163/9789004689121_007",
+          "verification_status": "verified_doi"
+        }
+      ]
+    },
+    {
+      "id": "development-cooperation",
+      "label": "Development cooperation in education",
+      "kind": "research_area",
+      "text": "His work investigates education aid and its effects on schools and education systems, particularly in Guinea-Bissau. It also addresses the relationship between development aid, coloniality and technocratic approaches to education policy.",
+      "scope_note": "Effects and impacts in a publication title do not by themselves establish expertise in experimental or causal impact evaluation. No such methodological claim is added.",
+      "selected_record_ids": [
+        "rdasilva-015",
+        "rdasilva-025",
+        "rdasilva-042"
+      ],
+      "additional_record_ids": [],
+      "evidence": [
+        {
+          "record_id": "rdasilva-015",
+          "title": "Impactos e Efeitos de Programas de Cooperação para o Desenvolvimento em Escolas: Um olhar focado sobre o programa de apoio ao sistema educativo da Guiné-Bissau",
+          "year": 2020,
+          "url": "https://doi.org/10.4000/cea.4826",
+          "doi": "10.4000/cea.4826",
+          "verification_status": "verified_doi"
+        },
+        {
+          "record_id": "rdasilva-025",
+          "title": "Theory and praxis: reflections and lessons from a bilateral educational aid programme in Guinea-Bissau",
+          "year": 2017,
+          "url": "https://doi.org/10.1080/14767724.2016.1195722",
+          "doi": "10.1080/14767724.2016.1195722",
+          "verification_status": "verified_doi"
+        },
+        {
+          "record_id": "rdasilva-042",
+          "title": "Development Aid, Coloniality and Technocracy: A Critical Reflection on the Global Partnership for Education in Guinea-Bissau",
+          "year": 2025,
+          "url": "https://doi.org/10.1163/9789004689121_011",
+          "doi": "10.1163/9789004689121_011",
+          "verification_status": "verified_doi"
+        }
+      ]
+    },
+    {
+      "id": "crisis-conflict-access",
+      "label": "Education in emergencies and the right to education",
+      "kind": "research_area",
+      "text": "His research addresses educational access and exclusion in contexts affected by fragility, crisis and conflict. Studies include out-of-school children in Guinea-Bissau and a systematic mapping review of higher education during conflict.",
+      "scope_note": "Education in emergencies and the right to education are interests already stated in the reviewed profile. The selected studies illustrate access, crisis and conflict; the additional works support the global policy and emergency-education dimension. The earlier South Sudan assertion is not attributed to the Guinea-Bissau or higher-education papers.",
+      "selected_record_ids": [
+        "rdasilva-018",
+        "rdasilva-004",
+        "rdasilva-001"
+      ],
+      "additional_record_ids": [
+        "rdasilva-009",
+        "rdasilva-039"
+      ],
+      "evidence": [
+        {
+          "record_id": "rdasilva-018",
+          "title": "Out-of-school children in Guinea-Bissau: A mixed-methods analysis",
+          "year": 2020,
+          "url": "https://doi.org/10.1016/j.ijedudev.2020.102223",
+          "doi": "10.1016/j.ijedudev.2020.102223",
+          "verification_status": "verified_doi"
+        },
+        {
+          "record_id": "rdasilva-004",
+          "title": "Acesso à educação, atores externos e crises crónicas: Uma análise a partir da Guiné-Bissau",
+          "year": 2025,
+          "url": "https://doi.org/10.14507/epaa.33.8708",
+          "doi": "10.14507/epaa.33.8708",
+          "verification_status": "verified_doi"
+        },
+        {
+          "record_id": "rdasilva-001",
+          "title": "Higher education in times of conflict: a systematic mapping review",
+          "year": 2026,
+          "url": "https://doi.org/10.1080/14767724.2025.2499608",
+          "doi": "10.1080/14767724.2025.2499608",
+          "verification_status": "verified_doi"
+        },
+        {
+          "record_id": "rdasilva-009",
+          "title": "Global education policy in African fragile and conflict-affected states: examining the Global Partnership for Education",
+          "year": 2022,
+          "url": "https://doi.org/10.1080/14767724.2021.1947201",
+          "doi": "10.1080/14767724.2021.1947201",
+          "verification_status": "verified_doi"
+        },
+        {
+          "record_id": "rdasilva-039",
+          "title": "Philanthropy and Multistakeholder Initiatives in Fragile and Conflict-Affected States: Examining the Global Partnership for Education and Education Cannot Wait",
+          "year": 2026,
+          "url": "https://doi.org/10.1007/978-3-032-18260-9_4",
+          "doi": "10.1007/978-3-032-18260-9_4",
+          "verification_status": "verified_doi"
+        }
+      ]
+    },
+    {
+      "id": "social-media-policy",
+      "label": "Social media and education policy",
+      "kind": "research_area",
+      "text": "His studies examine how education organisations use social media to communicate policy agendas and circulate ideas. Published cases include the Ayrton Senna Institute and the Global Partnership for Education, with analyses of Twitter communication.",
+      "scope_note": "Social media is the supported research object. No claim about software development, data-science engineering, sentiment analysis or a particular network-analysis method is inferred.",
+      "selected_record_ids": [
+        "rdasilva-008",
+        "rdasilva-011"
+      ],
+      "additional_record_ids": [
+        "rdasilva-010",
+        "rdasilva-012"
+      ],
+      "evidence": [
+        {
+          "record_id": "rdasilva-008",
+          "title": "To tweet, or not to tweet, that is the question: the Ayrton Senna Institute and education policy movement in Brazil",
+          "year": 2025,
+          "url": "https://doi.org/10.1080/14767724.2023.2225445",
+          "doi": "10.1080/14767724.2023.2225445",
+          "verification_status": "verified_doi"
+        },
+        {
+          "record_id": "rdasilva-011",
+          "title": "A Parceria Global para a Educação no Twitter: análise das tendências e das agendas veiculadas",
+          "year": 2021,
+          "url": "https://doi.org/10.24140/issn.1645-7250.rle54.05",
+          "doi": "10.24140/issn.1645-7250.rle54.05",
+          "verification_status": "verified_doi"
+        },
+        {
+          "record_id": "rdasilva-010",
+          "title": "Objetivo Desenvolvimento Sustentável 4, nas redes sociais. O que se pode concluir? Análise do Twitter de 2020 a 2022",
+          "year": 2022,
+          "url": "https://doi.org/10.21747/0874-2375/afr38a8",
+          "doi": "10.21747/0874-2375/afr38a8",
+          "verification_status": "verified_doi"
+        },
+        {
+          "record_id": "rdasilva-012",
+          "title": "Redes Sociais e Política Educacional: Análise do Instituto Ayrton Senna no Twitter de 2013 a 2020",
+          "year": 2021,
+          "url": "https://doi.org/10.21573/vol37n32021.111567",
+          "doi": "10.21573/vol37n32021.111567",
+          "verification_status": "verified_doi"
+        }
+      ]
+    },
+    {
+      "id": "higher-education-mobility",
+      "label": "Higher education and student mobility",
+      "kind": "research_area",
+      "text": "His work on higher education includes students from Portuguese-speaking African countries (PALOP) in Portugal. It examines student mobility, institutional responses, and the relationship between internationalisation and inclusion.",
+      "scope_note": "The scope is PALOP students and Portuguese higher education. The two outputs do not support a blanket claim of expertise in all forms of international migration.",
+      "selected_record_ids": [
+        "rdasilva-003",
+        "rdasilva-045"
+      ],
+      "additional_record_ids": [],
+      "evidence": [
+        {
+          "record_id": "rdasilva-003",
+          "title": "Mapping PALOP student mobility and institutional responses in Portuguese higher education",
+          "year": 2025,
+          "url": "https://doi.org/10.1080/03075079.2025.2601881",
+          "doi": "10.1080/03075079.2025.2601881",
+          "verification_status": "verified_doi"
+        },
+        {
+          "record_id": "rdasilva-045",
+          "title": "Perfil do Estudante dos PALOP nas Instituições do Ensino Superior em Portugal: caracterização, expetativas, constrangimentos (2015–2021)",
+          "year": 2023,
+          "url": "https://cei.iscte-iul.pt/wp-content/uploads/2023/11/pepip_final16112023.pdf",
+          "doi": null,
+          "verification_status": "source_verified"
+        }
+      ]
+    },
+    {
+      "id": "research-mapping",
+      "label": "Research mapping and evidence synthesis",
+      "kind": "research_approach",
+      "text": "Research mapping and evidence synthesis are used to examine the scope of education scholarship. Examples include research on education in Guinea-Bissau, the mapping review on higher education during conflict, and a coauthored literature search protocol for African-led foundational literacy and numeracy research.",
+      "scope_note": "This describes documented research approaches. The literacy and numeracy protocol is not presented as proof of conducting or evaluating a literacy intervention. No meta-analysis or experimental method is asserted.",
+      "selected_record_ids": [
+        "rdasilva-023",
+        "rdasilva-046"
+      ],
+      "additional_record_ids": [
+        "rdasilva-001",
+        "rdasilva-034"
+      ],
+      "evidence": [
+        {
+          "record_id": "rdasilva-023",
+          "title": "40 years of educational research in Guinea-Bissau: Mapping the terrain",
+          "year": 2017,
+          "url": "https://doi.org/10.1016/j.ijedudev.2017.09.003",
+          "doi": "10.1016/j.ijedudev.2017.09.003",
+          "verification_status": "verified_doi"
+        },
+        {
+          "record_id": "rdasilva-046",
+          "title": "Literature search protocol: Mapping African-led Foundational Literacy and Numeracy publications in English, French and Portuguese",
+          "year": 2023,
+          "url": "https://www.educ.cam.ac.uk/centres/real/researchprojects/ongoing/mapping-education-sub-saharan-africa/Literature-search-protocol-mapping-FLN-research-in-languages.pdf",
+          "doi": null,
+          "verification_status": "source_verified"
+        },
+        {
+          "record_id": "rdasilva-001",
+          "title": "Higher education in times of conflict: a systematic mapping review",
+          "year": 2026,
+          "url": "https://doi.org/10.1080/14767724.2025.2499608",
+          "doi": "10.1080/14767724.2025.2499608",
+          "verification_status": "verified_doi"
+        },
+        {
+          "record_id": "rdasilva-034",
+          "title": "40 anos de investigação no setor da educação na Guiné-Bissau: Um olhar sobre as publicações de 1975 a 2015",
+          "year": 2023,
+          "url": "https://doi.org/10.21747/9789898156341/qua",
+          "doi": "10.21747/9789898156341/qua",
+          "verification_status": "verified_doi"
+        }
+      ]
+    },
+    {
+      "id": "gulf-comparative-education",
+      "label": "Recent work on comparative education in the Gulf",
+      "kind": "additional_recent_focus",
+      "text": "His 2026 Gulf Comparative Education Society presidential address examines international assessments and the role of comparison in governing education in the Gulf. It also considers technology, human-capital narratives and educational purpose.",
+      "scope_note": "The description is expressly tied to the 2026 presidential address. A single regional work is not presented as multiple empirical studies or comprehensive coverage of all Gulf systems.",
+      "selected_record_ids": [
+        "rdasilva-002"
+      ],
+      "additional_record_ids": [],
+      "evidence": [
+        {
+          "record_id": "rdasilva-002",
+          "title": "Comparing from Here: The Gulf, International Assessments, and the Technological Promise",
+          "year": 2026,
+          "url": "https://doi.org/10.18502/gespr.v7i2.21283",
+          "doi": "10.18502/gespr.v7i2.21283",
+          "verification_status": "verified_doi"
+        }
+      ]
+    }
+  ],
+  "targeted_source_checks": [
+    {
+      "id": "author-research-page",
+      "url": "https://rdasilvax.home.blog/research/",
+      "checked": "2026-12-06",
+      "access": "page_retrieved",
+      "supports": "Author-stated research themes and project context. Previously corrected bibliography fields are not overwritten from this page."
+    },
+    {
+      "id": "curriculum-abstract",
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/03057925.2015.1013018",
+      "checked": "2026-12-06",
+      "access": "publisher_search_index_extract",
+      "supports": "Globalisation, curriculum and influence of international/regional and bilateral organisations in Guinea-Bissau."
+    },
+    {
+      "id": "privatisation-abstract",
+      "url": "https://academic.oup.com/edited-volume/63031/chapter-abstract/568433753",
+      "checked": "2026-12-06",
+      "access": "publisher_search_index_extract",
+      "supports": "Privatisation policies and trends in sub-Saharan Africa; attention to political and historical diversity."
+    },
+    {
+      "id": "palop-abstract",
+      "url": "https://ciencia.iscte-iul.pt/publications/mapping-palop-student-mobility-and-institutional-responses-in-portuguese-higher-education/114679",
+      "checked": "2026-12-06",
+      "access": "institutional_search_index_extract",
+      "supports": "PALOP student mobility, institutional responses, internationalisation and inclusion in Portuguese higher education."
+    },
+    {
+      "id": "social-media-abstract",
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/14767724.2023.2225445",
+      "checked": "2026-12-06",
+      "access": "publisher_search_index_extract",
+      "supports": "Ayrton Senna Institute, policy mobility and content analysis of Twitter communication."
+    },
+    {
+      "id": "oosc-abstract",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0738059320303825",
+      "checked": "2026-12-06",
+      "access": "publisher_search_index_extract",
+      "supports": "Out-of-school children, access barriers and mixed-methods research in Guinea-Bissau."
+    },
+    {
+      "id": "aid-abstract",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/14767724.2016.1195722",
+      "checked": "2026-12-06",
+      "access": "publisher_search_index_extract",
+      "supports": "Portuguese educational aid and the PASEG programme in Guinea-Bissau."
+    },
+    {
+      "id": "gulf-presidential-address",
+      "url": "https://kneopen.com/gespr/article/view/21283/",
+      "checked": "2026-12-06",
+      "access": "publisher_page_retrieved",
+      "supports": "2026 presidential address; comparison, international assessments, technology, human capital and educational purpose."
+    },
+    {
+      "id": "schema-knowsabout",
+      "url": "https://schema.org/knowsAbout",
+      "checked": "2026-12-06",
+      "access": "documentation_page_retrieved",
+      "supports": "knowsAbout accepts topic labels as text; it does not establish a skill level or externally certify expertise."
+    }
+  ],
+  "access_limits": [
+    "Direct retrieval of the CIIE profile failed during this step; the affiliations already reviewed in v1.5.1 were not re-audited or changed.",
+    "The OpenEdition page for record026 presented an anti-bot page; its previously verified bibliographic record was used without claiming a new full-text check.",
+    "Several publisher abstracts were inspected through search-index extracts. This step is not a new full-text review of all cited publications or a new resolver test of all DOI."
+  ],
+  "interpretation_limits": [
+    "Topic groupings and descriptions are an editorial synthesis, not independently assigned professional certifications.",
+    "Seven substantive areas are distinguished from a research approach and a specifically dated recent regional contribution.",
+    "Neither author order, research methods nor general regional coverage is inferred beyond the available evidence.",
+    "No new publications or identifiers were added, and the eleven author-confirmed no-DOI decisions remain unchanged."
+  ],
+  "validation": {
+    "status": "passed",
+    "checked_date": "2026-12-06",
+    "checks": [
+      "Bibliography, all 50 records, 38 preferred DOI, 11 author-confirmed no-DOI statuses and profile source preserved.",
+      "Only knowsAbout changed in Person; all 10 topics appear in the visible expertise source; embedded and standalone JSON-LD match.",
+      "Expertise is synchronized in Markdown, HTML and llms-full.txt exactly once; unrelated HTML is unchanged.",
+      "All 22 selected publication links are rendered as anchors and match the verified records; local files and section links resolve within the package.",
+      "Author-confirmed Curriculum Studies and CEAUP affiliation remain consistent with the reviewed profile.",
+      "A second complete build produces no file changes.",
+      "Unknown topic and duplicate expertise-section guards reject invalid input before any generated file is written."
+    ],
+    "publication_count": 50,
+    "preferred_doi_count": 38,
+    "author_confirmed_no_doi_count": 11,
+    "selected_publication_count": 22,
+    "knowsAbout_count": 10,
+    "deployment_performed": false,
+    "search_indexing_tested": false
+  }
+}

@@ -1,0 +1,1604 @@
+{
+  "version": "1.7.2",
+  "review_date": "2026-12-06",
+  "scope": "Nine selected research projects and collaborations, including the newly evidenced open-source education project.",
+  "project_count": 9,
+  "corroborated_record_count": 8,
+  "author_reported_only_record_count": 0,
+  "interpretation": "Eight records have institutional, funder or publisher corroboration of core elements. One uses the author portfolio and the coordinator’s CV through supplied text and a public reproduction. Verification is field-specific; the open-source project has a documented disagreement between institutional date records.",
+  "project_field_status": [
+    {
+      "id": "rdasilva-project-001",
+      "title": "Education privatisation in small states: Cape Verde and Guinea-Bissau",
+      "status": "corroborated_with_author_reported_role_and_start",
+      "pending_fields": [
+        "research_plan_end_date",
+        "current_activity_status"
+      ],
+      "notes": [
+        "The 2017 in the reference is not the project start. An indexed ongoing label is not used as current-status evidence. PI denotes a research-plan role, not a Portuguese employment rank."
+      ]
+    },
+    {
+      "id": "rdasilva-project-002",
+      "title": "Financialised capital and private education in Brazil",
+      "status": "institutionally_corroborated",
+      "pending_fields": [],
+      "notes": [
+        "The 2013–2022 analytical window is separate from the 2022–2025 project period. The collective book is not entered as an authored or edited publication by Rui.",
+        "The supplied transcription of Theresa Adrião’s Lattes projects agrees with the recorded project period and names Rui in the team."
+      ]
+    },
+    {
+      "id": "rdasilva-project-009",
+      "title": "Open-source technologies in public education systems",
+      "status": "institutionally_corroborated_with_date_discrepancy",
+      "pending_fields": [
+        "reconcile_alternative_period_in_USP_record",
+        "personal_engagement_dates",
+        "grant_reference_if_any"
+      ],
+      "notes": [
+        "GREPPE and the supplied coordinator-CV text list 2023–2024; USP Aberta’s Teise Garcia record lists 2024–2025 for the same title and team. The public period is explicitly attributed to GREPPE; the reason for the alternative interval is unresolved.",
+        "Team membership does not establish an employment relationship, a personal NEF grant or authorship of related reports.",
+        "A thematic CLADE/ReLAAPPe report was inspected, but its correspondence to this English project title is inferred and Rui is not in its credits. It is not assigned here as an authored output or added to the bibliography."
+      ],
+      "date_discrepancy": {
+        "source_url": "https://uspaberta.ime.usp.br/docentes/4464815211181255",
+        "start": "2024",
+        "end": "2025",
+        "source_type": "institutional_curriculum_record",
+        "resolution": "unresolved; use explicitly attributed GREPPE period corroborated by coordinator-CV transcription"
+      }
+    },
+    {
+      "id": "rdasilva-project-003",
+      "title": "Privatisation of basic education: state of the art, 1990–2021",
+      "status": "coordinator_cv_reported_via_secondary_mirror",
+      "pending_fields": [
+        "grant_reference",
+        "primary_institutional_project_record"
+      ],
+      "notes": [
+        "The 2020–2023 project period, coordinator, team membership and CNPq support type are reported in the coordinator’s CV as reproduced by Escavador; the official Lattes full CV was not retrieved.",
+        "The 1990–2021 literature window is separate from the execution period. The different 1990–2014 dataset is not attributed as an output of this project.",
+        "The CNPq support entry does not establish a personal scholarship for Rui. No grant number is inferred from another award with similar dates.",
+        "The supplied transcription of Theresa Adrião’s Lattes projects agrees with the recorded project period and names Rui in the team."
+      ]
+    },
+    {
+      "id": "rdasilva-project-004",
+      "title": "Privatisation strategies in Brazilian basic education",
+      "status": "funder_and_institutionally_corroborated_with_cv_reported_project_period",
+      "pending_fields": [
+        "cnpq_support_reference"
+      ],
+      "notes": [
+        "The 2019–2023 wider project period is reported by the secondary CV mirror; the exact 2019-12-01–2022-05-31 FAPESP funding period remains independently verified.",
+        "FAPESP describes earlier CNPq support in the background to the prior mapping. The reproduced coordinator CV also lists CNPq scholarship support for this entry, without its recipient or reference; it is not assigned as a personal scholarship to Rui.",
+        "Rui’s confirmed Phase 2 contribution is not extrapolated to Phase 1.",
+        "The supplied transcription of Theresa Adrião’s Lattes projects agrees with the recorded project period and names Rui in the team."
+      ]
+    },
+    {
+      "id": "rdasilva-project-005",
+      "title": "PALOP students in Portuguese higher education (PEPIP)",
+      "status": "institutionally_corroborated",
+      "pending_fields": [],
+      "notes": [
+        "Project and contract end dates are kept distinct. Rui is not identified as coordinator. The explicit project period takes precedence over an older Current label in the CV."
+      ]
+    },
+    {
+      "id": "rdasilva-project-006",
+      "title": "Mapping education research in sub-Saharan Africa",
+      "status": "institutionally_corroborated_contributions",
+      "pending_fields": [
+        "complete_personal_engagement_dates"
+      ],
+      "notes": [
+        "Programme phases do not establish continuous personal participation or Cambridge employment. Acknowledgement in the 2018/2019 documents is not authorship of those documents. The newly identified 2024 report is linked here as an external project output; it is not added to the previously reviewed 50-record bibliography in this stage."
+      ]
+    },
+    {
+      "id": "rdasilva-project-007",
+      "title": "Public subsidies to private provision of compulsory education",
+      "status": "corroborated_with_scope_and_date_limits",
+      "pending_fields": [
+        "complete_personal_engagement_dates"
+      ],
+      "notes": [
+        "The funder names three other associated researchers; Rui’s team role is supported by GREPPE and the associated coauthored publication. Georgia in the author’s broader entry is not assigned to the specific FAPESP grant. The 2016–2018 funding period is not the complete period of Rui’s participation.",
+        "The broader collaboration period 2013–2019 and its completed status are reported in the coordinator’s CV via the secondary mirror. These dates do not establish Rui’s personal engagement interval.",
+        "The supplied transcription of Theresa Adrião’s Lattes projects agrees with the recorded project period and names Rui in the team."
+      ]
+    },
+    {
+      "id": "rdasilva-project-008",
+      "title": "Doctoral research on development cooperation and education in Guinea-Bissau",
+      "status": "corroborated_with_author_reported_studentship_period",
+      "pending_fields": [
+        "complete_research_project_start_date",
+        "complete_research_project_end_date"
+      ],
+      "notes": [
+        "The studentship reference year, recorded studentship period and defence date are not substituted for the complete research-project period. Curriculum Studies remains the author-confirmed English specialism."
+      ]
+    }
+  ],
+  "decisions": [
+    "Separate the four UNICAMP collaborations previously grouped together.",
+    "Represent CEEC Individual as scientific employment support associated with a research plan.",
+    "Distinguish project periods, funding intervals, personal contribution periods, data windows and academic milestones.",
+    "Use the institutional PEPIP project period and retain its shorter funding-contract interval separately.",
+    "Attribute programme funding by strand in the REAL Centre/ESSA work.",
+    "Keep collective project resources distinct from individually authored publications.",
+    "Link the 2024 Portuguese mapping report and doctoral thesis as external outputs; do not silently expand the 50-record bibliography.",
+    "Use the coordinator-CV reproduction for three newly supplied project periods, with explicit secondary-source provenance.",
+    "Keep the verified 2019/12230-7 grant period separate from the wider mapping project; attribute the additional CNPq Bolsa listing to the reproduced CV, with recipient and reference unspecified.",
+    "Resolve the state-of-the-art execution years through the attributed CV record while retaining the unknown grant reference and lack of a project-specific primary institutional record.",
+    "Add the open-source project from named membership in the supplied coordinator CV and the GREPPE institutional record.",
+    "Use the explicit GREPPE 2023–2024 period while retaining the unresolved USP 2024–2025 discrepancy in the audit.",
+    "Do not turn project membership into individual authorship of a related collective report."
+  ],
+  "source_evidence": [
+    {
+      "review_date": "2026-12-06",
+      "scope": "Four UNICAMP-related projects in Rui da Silva’s public portfolio, with the coordinator-CV date follow-up.",
+      "projects": [
+        {
+          "id": "unicamp-financialised-capital",
+          "status": "institutionally_verified",
+          "author_title_en": "Private-for-profit education in Brazil: characterisation and analysis of financialised capital strategies in educational provision",
+          "primary_title_pt": "O ensino privado-mercantil no Brasil: caracterização e análise das estratégias de inserção do capital financeirizado para a oferta educacional",
+          "role": {
+            "public_label": "Research team member",
+            "primary_label": "Integrante",
+            "verification": "GREPPE lists Rui da Silva; project publisher names Dr. Rui M. Silva of CEAUP as a participant"
+          },
+          "institution": "GREPPE, Faculdade de Educação, Universidade Estadual de Campinas (UNICAMP)",
+          "coordinator": "Theresa Maria de Freitas Adrião",
+          "funding": [
+            {
+              "funder": "Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq)",
+              "grant_number": "405647/2021-2",
+              "verification": "GREPPE confirms CNPq; ANPAE project output introduction supplies grant number"
+            }
+          ],
+          "dates": {
+            "project_start_year": 2022,
+            "project_end_year": 2025,
+            "status": "completed",
+            "basis": "GREPPE project directory"
+          },
+          "study_coverage": {
+            "start_year": 2013,
+            "end_year": 2022,
+            "note": "Analytical coverage stated in the project description, separate from the project period."
+          },
+          "direct_project_outputs": [
+            {
+              "title": "A oferta educacional sob influência da financeirização econômica: estudos sobre a atuação das holdings Eleva e Cogna em diferentes regiões do Brasil",
+              "year": 2025,
+              "url": "https://anpae.org.br/EDITORA-ANPAE/1-Livros/picLivros/2025/pic0225L.html",
+              "isbn": "978-65-87561-61-5",
+              "relation": "Collective project output explicitly identified by the coordinator in the publisher introduction. Not asserted as an authored or edited book by Rui da Silva.",
+              "editors": [
+                "Theresa Adrião",
+                "Marcelo Mocarzel"
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://rdasilvax.home.blog/research/",
+              "title": "Research — Rui da Silva",
+              "source_type": "author_website",
+              "access_method": "web_page_retrieved",
+              "checked": "2026-12-06",
+              "fields": [
+                "author title",
+                "researcher role",
+                "UNICAMP",
+                "CNPq"
+              ]
+            },
+            {
+              "url": "https://www.greppe.fe.unicamp.br/pt-br/pesquisas",
+              "title": "Pesquisas — GREPPE/UNICAMP",
+              "source_type": "institutional_project_directory",
+              "access_method": "web_page_retrieved",
+              "checked": "2026-12-06",
+              "fields": [
+                "primary title",
+                "2022–2025",
+                "completed",
+                "coordinator",
+                "Rui team membership",
+                "CNPq",
+                "scope"
+              ]
+            },
+            {
+              "url": "https://anpae.org.br/EDITORA-ANPAE/1-Livros/picLivros/2025/pic0225L.html",
+              "title": "ANPAE — project book presentation (April 2025)",
+              "source_type": "publisher_project_output",
+              "access_method": "web_page_retrieved",
+              "fields": [
+                "grant 405647/2021-2",
+                "Rui participant",
+                "book explicitly derived from project",
+                "coordinator"
+              ]
+            },
+            {
+              "url": "https://anpae.org.br/EDITORA-ANPAE/1-Livros/pdfLivros/Livros2025/0225L-AOferta-Educacional-Sob-Influencia.pdf",
+              "title": "A oferta educacional sob influência da financeirização econômica",
+              "source_type": "publisher_pdf",
+              "access_method": "direct public HTTP 200; PDF title page and imprint inspected",
+              "fields": [
+                "book title",
+                "2025",
+                "editors",
+                "ISBN"
+              ]
+            },
+            {
+              "url": "https://www.escavador.com/sobre/6714024/theresa-maria-de-freitas-adriao",
+              "title": "Theresa Adrião’s CV reproduced by Escavador",
+              "source_type": "secondary_lattes_mirror",
+              "checked": "2026-12-06",
+              "mirror_declared_collection_date": "2026-06-22",
+              "fields": [
+                "project period",
+                "reported completed status",
+                "Rui team membership"
+              ]
+            }
+          ],
+          "limits": [
+            "The project role does not imply employment by UNICAMP.",
+            "No unverified publication from the existing 50-record inventory is assigned to this project."
+          ],
+          "coordinator_cv_date_followup": {
+            "project_period": "2022–2025",
+            "reported_status": "completed",
+            "source_url": "https://www.escavador.com/sobre/6714024/theresa-maria-de-freitas-adriao",
+            "source_type": "secondary_lattes_mirror",
+            "mirror_declared_collection_date": "2026-06-22"
+          }
+        },
+        {
+          "id": "unicamp-state-of-the-art",
+          "status": "coordinator_cv_reported_via_secondary_mirror",
+          "author_title_en": "Privatisation of basic education: state of the art, 1990–2021",
+          "role": {
+            "public_label": "Research team member",
+            "verification": "Named team member in the secondary coordinator-CV reproduction; author portfolio also lists researcher role."
+          },
+          "institution": "State University of Campinas (UNICAMP), Brazil",
+          "institution_verification": "Author portfolio and GREPPE context in the coordinator-CV reproduction.",
+          "coordinator": "Theresa Maria de Freitas Adrião",
+          "funding": [
+            {
+              "funder": "Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq)",
+              "grant_number": null,
+              "verification": "secondary_coordinator_cv_reported",
+              "support_type_as_listed": "Bolsa",
+              "recipient": null
+            }
+          ],
+          "dates": {
+            "project_start_year": 2020,
+            "project_end_year": 2023,
+            "reported_status": "completed",
+            "basis": "Coordinator CV reproduced by Escavador",
+            "source_url": "https://www.escavador.com/sobre/6714024/theresa-maria-de-freitas-adriao"
+          },
+          "study_coverage": {
+            "start_year": 1990,
+            "end_year": 2021,
+            "basis": "review window in author title; not project dates"
+          },
+          "direct_project_outputs": [],
+          "sources": [
+            {
+              "url": "https://rdasilvax.home.blog/research/",
+              "title": "Research — Rui da Silva",
+              "source_type": "author_website",
+              "access_method": "web_page_retrieved",
+              "checked": "2026-12-06",
+              "fields": [
+                "title",
+                "role",
+                "institution",
+                "CNPq"
+              ]
+            },
+            {
+              "url": "https://www.escavador.com/sobre/6714024/theresa-maria-de-freitas-adriao",
+              "title": "Theresa Adrião’s CV reproduced by Escavador",
+              "source_type": "secondary_lattes_mirror",
+              "checked": "2026-12-06",
+              "mirror_declared_collection_date": "2026-06-22",
+              "fields": [
+                "project period",
+                "reported completed status",
+                "Rui team membership"
+              ]
+            }
+          ],
+          "limits": [
+            "No project-specific primary institutional or funder record was retrieved for direct confirmation of the CV-reported years, coordinator or nominal role; the CNPq reference remains unknown.",
+            "The 1990–2021 interval is a literature-review window; it must not populate project start/end dates.",
+            "A related UNICAMP dataset published in 2022 describes 1990–2014 materials from Theresa Adrião’s earlier habilitation research and names Adrião as its author; it cannot be silently relabelled as this project’s output or as Rui’s dataset.",
+            "No project grant number can be inferred from another productivity award with similar dates."
+          ],
+          "excluded_near_match": {
+            "url": "https://redu.unicamp.br/dataset.xhtml?persistentId=doi:10.25824/redu/JY6OMK",
+            "doi": "10.25824/redu/JY6OMK",
+            "reason": "Dataset covers 1990–2014, not the author-listed 1990–2021 project; direct project attribution not established."
+          },
+          "coordinator_cv_date_followup": {
+            "project_period": "2020–2023",
+            "reported_status": "completed",
+            "source_url": "https://www.escavador.com/sobre/6714024/theresa-maria-de-freitas-adriao",
+            "source_type": "secondary_lattes_mirror",
+            "mirror_declared_collection_date": "2026-06-22"
+          }
+        },
+        {
+          "id": "unicamp-privatisation-mapping",
+          "status": "funder_and_institutionally_corroborated_with_cv_reported_project_period",
+          "author_title_en": "Mapping the privatisation strategies of basic education in Brazil: actors, programmes and consequences for public education",
+          "primary_title_pt": "Análise do mapeamento das estratégias de privatização da educação básica no Brasil: atores, programas e consequências para a educação pública",
+          "role": {
+            "public_label": "Associated researcher",
+            "primary_label": "Pesquisadores associados / Pesquisadores associados estrangeiros",
+            "verification": "FAPESP names Rui Manuel Ferreira da Silva; project database names Rui da Silva, CEAUP, in Phase 2"
+          },
+          "institution": "GREPPE, Faculdade de Educação, Universidade Estadual de Campinas (UNICAMP)",
+          "coordinator": "Theresa Maria de Freitas Adrião",
+          "funding": [
+            {
+              "funder": "Fundação de Amparo à Pesquisa do Estado de São Paulo (FAPESP)",
+              "grant_number": "2019/12230-7",
+              "verification": "funder_verified"
+            },
+            {
+              "funder": "Friedrich Ebert Foundation (FES)",
+              "grant_number": null,
+              "verification": "institutional_project_directory_verified"
+            },
+            {
+              "funder": "CNPq",
+              "grant_number": null,
+              "support_type_as_listed": "Bolsa",
+              "recipient": null,
+              "verification": "secondary_coordinator_cv_reported",
+              "source_url": "https://www.escavador.com/sobre/6714024/theresa-maria-de-freitas-adriao"
+            }
+          ],
+          "dates": {
+            "funded_project_start": "2019-12-01",
+            "funded_project_end": "2022-05-31",
+            "public_year_label": "2019–2023 (coordinator-CV reproduction)",
+            "status": "completed",
+            "basis": "Exact funding dates: FAPESP grant record. Wider project years: secondary coordinator-CV reproduction.",
+            "reported_project_start_year": 2019,
+            "reported_project_end_year": 2023
+          },
+          "study_coverage": {
+            "full_mapping": "2005–2018",
+            "phase_2_update": "July 2015–December 2018",
+            "note": "Phase 2 began updating the data in 2019; the studied years are separate from project dates."
+          },
+          "direct_project_outputs": [
+            {
+              "title": "Mapeamento da inserção do setor privado nas redes estaduais e distrital de educação básica",
+              "url": "https://www.greppe.fe.unicamp.br/pt-br/mapeamento_da_insercao_do_setor_privado_nas_redes_estaduais_de_educacao",
+              "relation": "Official public project database; its Phase 2 team names Rui among foreign associated researchers."
+            },
+            {
+              "title": "Oferta Educacional e Incidência de Atores Privados: implicações para a realização do direito humano à educação",
+              "year": 2023,
+              "url": "https://revistas.ufpr.br/jpe/issue/view/3446",
+              "relation": "Collective project dossier explicitly attributed by UNICAMP to FAPESP 2019/12230-7; do not assert that Rui authored every contribution or edited the dossier."
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://bv.fapesp.br/pt/auxilios/105589/analise-do-mapeamento-das-estrategias-de-privatizacao-da-educacao-basica-no-brasil-atores-programas-/",
+              "title": "FAPESP grant 19/12230-7",
+              "source_type": "funder_grant_record",
+              "access_method": "web_page_retrieved",
+              "fields": [
+                "title",
+                "grant",
+                "exact grant dates",
+                "PI",
+                "host institution",
+                "Rui full-name associated researcher"
+              ]
+            },
+            {
+              "url": "https://www.greppe.fe.unicamp.br/pt-br/mapeamento_da_insercao_do_setor_privado_nas_redes_estaduais_de_educacao",
+              "title": "GREPPE mapping database",
+              "source_type": "institutional_project_output",
+              "access_method": "web_page_retrieved",
+              "fields": [
+                "Phase 2 role",
+                "team",
+                "data coverage",
+                "public output"
+              ]
+            },
+            {
+              "url": "https://www.greppe.fe.unicamp.br/pt-br/pesquisas",
+              "title": "Pesquisas — GREPPE/UNICAMP",
+              "source_type": "institutional_project_directory",
+              "access_method": "web_page_retrieved",
+              "checked": "2026-12-06",
+              "fields": [
+                "FES support",
+                "phase continuity",
+                "scope"
+              ]
+            },
+            {
+              "url": "https://www.cienciavitae.pt/en/D812-4D7C-403A",
+              "title": "Rui Manuel Ferreira da Silva — CiênciaVitae",
+              "source_type": "author_maintained_cv",
+              "access_method": "public_search_index_extract; direct page retrieval failed",
+              "checked": "2026-12-06",
+              "fields": [
+                "author-reported 2019–2022",
+                "researcher role",
+                "FAPESP grant"
+              ]
+            },
+            {
+              "url": "https://www2.unicamp.br/anuario/2021/FE/FE-projetosSediados.html",
+              "title": "UNICAMP 2021 institutional yearbook: hosted projects",
+              "source_type": "institutional_project_register",
+              "access_method": "web_page_retrieved",
+              "fields": [
+                "December 2019–May 2022 grant period",
+                "grant",
+                "PI"
+              ]
+            },
+            {
+              "url": "https://portal.fe.unicamp.br/noticias/dossie-oferta-educacional-e-incidencia-de-atores-privados-implicacoes-para-a-realizacao-do-direito-humano-a-educacao/",
+              "title": "UNICAMP project dossier announcement, 17 February 2023",
+              "source_type": "institutional_output_announcement",
+              "access_method": "web_page_retrieved",
+              "fields": [
+                "2023 collective dossier",
+                "explicit FAPESP 2019/12230-7 relation"
+              ]
+            },
+            {
+              "url": "https://www.escavador.com/sobre/6714024/theresa-maria-de-freitas-adriao",
+              "title": "Theresa Adrião’s CV reproduced by Escavador",
+              "source_type": "secondary_lattes_mirror",
+              "checked": "2026-12-06",
+              "mirror_declared_collection_date": "2026-06-22",
+              "fields": [
+                "project period",
+                "reported completed status",
+                "Rui team membership"
+              ]
+            }
+          ],
+          "limits": [
+            "The prior-phase CNPq support described by FAPESP and the CNPq Bolsa listing in the reproduced 2019–2023 CV entry are separately attributed; neither identifies a scholarship held by Rui.",
+            "The reproduced CV supplies the wider project period; FAPESP supplies the shorter grant period. The new CNPq listing does not supply its own award reference.",
+            "Do not convert a lingering ongoing label in the CV or old project text into a current project claim.",
+            "Do not assign Rui participation in Phase 1 merely because he is named in Phase 2."
+          ],
+          "coordinator_cv_date_followup": {
+            "project_period": "2019–2023",
+            "reported_status": "completed",
+            "source_url": "https://www.escavador.com/sobre/6714024/theresa-maria-de-freitas-adriao",
+            "source_type": "secondary_lattes_mirror",
+            "mirror_declared_collection_date": "2026-06-22"
+          }
+        },
+        {
+          "id": "unicamp-public-subsidies",
+          "status": "verified_with_scope_and_date_limits",
+          "recommended_public_title_en": "Public subsidies to private provision of compulsory education",
+          "author_title_en": "Government programmes of public subsidy to the private sector for basic education: Pernambuco, Dublin, Georgia and Portugal",
+          "institutional_project_title_pt": "Caracterização e análise de programas governamentais de subsídio público ao setor privado para a oferta da Educação Básica: estudos sobre diferentes contextos",
+          "grant_title_pt": "Privatização da oferta da educação básica obrigatória: análise de três programas governamentais de subsídio público ao setor privado",
+          "role": {
+            "public_label": "Research team member",
+            "verification": "GREPPE lists Rui da Silva in the broader research team; CV says Researcher. FAPESP lists only three other associated researchers for this grant; the publication funded by the grant includes Rui."
+          },
+          "institution": "GREPPE, Faculdade de Educação, Universidade Estadual de Campinas (UNICAMP)",
+          "coordinator": "Theresa Maria de Freitas Adrião",
+          "funding": [
+            {
+              "funder": "Fundação de Amparo à Pesquisa do Estado de São Paulo (FAPESP)",
+              "grant_number": "2015/21107-3",
+              "verification": "funder_verified"
+            }
+          ],
+          "dates": {
+            "grant_start": "2016-05-01",
+            "grant_end": "2018-06-30",
+            "public_label": "FAPESP-funded phase: 2016–2018",
+            "Rui_participation_start": null,
+            "Rui_participation_end": null,
+            "broader_project_current_status": "completed as reported in the secondary coordinator-CV reproduction",
+            "reported_broader_project_start_year": 2013,
+            "reported_broader_project_end_year": 2019
+          },
+          "date_source_discrepancies": [
+            {
+              "source": "CiênciaVitae public search extract",
+              "value": "2017–Current",
+              "interpretation": "Author-maintained collaboration entry, not the verified grant period; current status not established."
+            },
+            {
+              "source": "GREPPE project directory",
+              "value": "2013–atual",
+              "interpretation": "Broader line of investigation; item is also under completed projects, so do not publish as current without clarification."
+            }
+          ],
+          "scope": {
+            "funder_approved_contexts": [
+              "Portugal",
+              "Ireland",
+              "Pará (Brazil)"
+            ],
+            "funder_comparison_contexts": [
+              "Maryland, USA (Prince George County)",
+              "Washington, DC, USA"
+            ],
+            "broader_GREPPe_contexts": [
+              "Pernambuco (Brazil)",
+              "Pará (Brazil)",
+              "USA charter schools",
+              "Portugal",
+              "Dublin (Ireland)"
+            ],
+            "author_only_specific_context": "Georgia",
+            "public_wording": "Comparative research on public subsidies to private providers of compulsory education, including Brazil and Portugal."
+          },
+          "direct_project_outputs": [
+            {
+              "record_id": "rdasilva-017",
+              "title": "Public funding to private providers of compulsory education: crossed looks between Brazil and Portugal in the context of globalisations",
+              "year": 2020,
+              "doi": "10.1080/14767724.2020.1764336",
+              "url": "https://doi.org/10.1080/14767724.2020.1764336",
+              "relation": "FAPESP grant page lists the paper, and publisher funding statement explicitly acknowledges 2015/21107-3."
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://bv.fapesp.br/pt/auxilios/92892/privatizacao-da-oferta-da-educacao-basica-obrigatoria-analise-de-tres-programas-governamentais-de-su/",
+              "title": "FAPESP grant 15/21107-3",
+              "source_type": "funder_grant_record",
+              "access_method": "web_page_retrieved",
+              "fields": [
+                "formal grant title",
+                "exact grant dates",
+                "PI",
+                "host institution",
+                "formal scope",
+                "funded Rui/Adrião publication"
+              ]
+            },
+            {
+              "url": "https://www.greppe.fe.unicamp.br/pt-br/pesquisas",
+              "title": "Pesquisas — GREPPE/UNICAMP",
+              "source_type": "institutional_project_directory",
+              "access_method": "web_page_retrieved",
+              "checked": "2026-12-06",
+              "fields": [
+                "broader project title",
+                "Rui team membership",
+                "coordinator",
+                "broader contexts",
+                "FAPESP grant linkage"
+              ]
+            },
+            {
+              "url": "https://www.cienciavitae.pt/en/D812-4D7C-403A",
+              "title": "Rui Manuel Ferreira da Silva — CiênciaVitae",
+              "source_type": "author_maintained_cv",
+              "access_method": "public_search_index_extract; direct page retrieval failed",
+              "checked": "2026-12-06",
+              "fields": [
+                "author-reported researcher role",
+                "2017–Current entry",
+                "four author-listed contexts",
+                "grant reference"
+              ]
+            },
+            {
+              "url": "https://www.tandfonline.com/doi/abs/10.1080/14767724.2020.1764336",
+              "title": "Public funding to private providers of compulsory education",
+              "source_type": "publisher_article",
+              "access_method": "publisher_search_index_extract",
+              "fields": [
+                "Rui and Theresa article",
+                "explicit funding acknowledgement 2015/21107-3"
+              ]
+            },
+            {
+              "url": "https://www.escavador.com/sobre/6714024/theresa-maria-de-freitas-adriao",
+              "title": "Theresa Adrião’s CV reproduced by Escavador",
+              "source_type": "secondary_lattes_mirror",
+              "checked": "2026-12-06",
+              "mirror_declared_collection_date": "2026-06-22",
+              "fields": [
+                "project period",
+                "reported completed status",
+                "Rui team membership"
+              ]
+            }
+          ],
+          "limits": [
+            "Use the exact FAPESP period only as the grant-funded phase, not as Rui’s complete participation period.",
+            "The broader project and the grant have related but non-identical titles and geographical coverage.",
+            "Georgia appears in the broader collaboration title in the author portfolio and reproduced coordinator CV; it is not established as a formal context of the specific FAPESP grant.",
+            "Do not label Rui as the grant holder, coordinator or principal investigator."
+          ],
+          "coordinator_cv_date_followup": {
+            "project_period": "2013–2019",
+            "reported_status": "completed",
+            "source_url": "https://www.escavador.com/sobre/6714024/theresa-maria-de-freitas-adriao",
+            "source_type": "secondary_lattes_mirror",
+            "mirror_declared_collection_date": "2026-06-22"
+          }
+        }
+      ],
+      "access_notes": [
+        "The author’s current research page was retrieved.",
+        "Direct CiênciaVitae rendering failed; relevant project rows were recovered from indexed public extracts. Direct urllib request returned HTTP 503.",
+        "Official Theresa Adrião Lattes destination returned a CAPTCHA page; no attempt was made to circumvent it.",
+        "The publisher book PDF was publicly retrieved and its front matter inspected.",
+        "The public Escavador reproduction declares collection from Lattes on 2026-06-22; consulted on 2026-12-06."
+      ],
+      "integration_notes": [
+        "Three project periods are reported from the coordinator’s CV via Escavador, not direct Lattes verification.",
+        "The existing GREPPE financialised-capital period is unchanged; the mirror is corroborative.",
+        "The earlier mapping phase is not added as another project. No bibliography record is changed or added."
+      ]
+    },
+    {
+      "checked_at": "2026-12-06",
+      "scope": "Two publicly documented projects only: PEPIP and Mapping education research in sub-Saharan Africa. ",
+      "projects": [
+        {
+          "id": "pepip",
+          "status": "verified_with_source_specific_date_limits",
+          "title_pt": "Perfil do Estudante dos PALOP nas IES em Portugal: caracterização, expetativas, constrangimentos",
+          "title_en": "Profile of PALOP Students in Higher Education Institutions in Portugal: characterization, expectations, constraints",
+          "acronym": "PEPIP",
+          "rui_role": {
+            "preferred_label": "Researcher; project team member",
+            "institutional_wording": "Membro da Equipa",
+            "credited_institution": "Centro de Estudos Africanos da Universidade do Porto (CEAUP)",
+            "sources": [
+              "pepip_team",
+              "pepip_report_announcement",
+              "author_research"
+            ]
+          },
+          "coordination": {
+            "coordinator": "Clara Carvalho",
+            "co_coordinator": "Maria Antónia Barreto",
+            "source": "pepip_team"
+          },
+          "participating_institutions": [
+            {
+              "name": "Centro de Estudos Internacionais, Iscte — Instituto Universitário de Lisboa",
+              "sources": [
+                "pepip_project",
+                "pepip_report_announcement"
+              ]
+            },
+            {
+              "name": "Escola Superior de Educação e Ciências Sociais, Instituto Politécnico de Leiria",
+              "sources": [
+                "pepip_project",
+                "pepip_report_announcement"
+              ]
+            },
+            {
+              "name": "Centro de Estudos Africanos da Universidade do Porto",
+              "sources": [
+                "pepip_report_announcement",
+                "pepip_report_pdf"
+              ],
+              "qualification": "Participation documented in institutional report/announcement; not shown in the project registry external-partner table."
+            }
+          ],
+          "project_dates": {
+            "start": "2022-03-01",
+            "end": "2023-09-30",
+            "basis": "Explicit project start/end fields in the official Iscte registry",
+            "source": "pepip_project"
+          },
+          "funding": {
+            "funder": "Camões — Instituto da Cooperação e da Língua, I.P.",
+            "reference": "IP02019",
+            "programme": "Apoio à Organização de Congressos, Colóquios, Conferências, Seminários e Estudos",
+            "registered_contract_start": "2022-03-01",
+            "registered_contract_end": "2023-02-28",
+            "sources": [
+              "pepip_project",
+              "pepip_report_announcement",
+              "pepip_article"
+            ]
+          },
+          "milestones": [
+            {
+              "date": "2023-06-07",
+              "event": "Final project conference",
+              "source": "pepip_final_event"
+            },
+            {
+              "date": "2023-09-29",
+              "event": "CEI-Iscte announced report availability",
+              "source": "pepip_report_announcement"
+            }
+          ],
+          "scope": "Mapping and characterisation of PALOP students in Portuguese higher education and their institutional integration, using statistical data and interviews.",
+          "outputs": [
+            {
+              "repository_id": "rdasilva-045",
+              "type": "report",
+              "year": 2023,
+              "relation": "Explicitly published within PEPIP",
+              "data_window": {
+                "start": 2015,
+                "end": 2021
+              },
+              "rui_contribution": "Coauthor",
+              "sources": [
+                "pepip_report_announcement",
+                "pepip_report_pdf"
+              ]
+            },
+            {
+              "repository_id": "rdasilva-003",
+              "type": "journal_article",
+              "year": 2025,
+              "doi": "10.1080/03075079.2025.2601881",
+              "relation": "Explicit project-output link on both Iscte project and publication records",
+              "data_window": {
+                "start": 2015,
+                "end": 2022
+              },
+              "rui_contribution": "Coauthor",
+              "sources": [
+                "pepip_project",
+                "pepip_article"
+              ]
+            }
+          ],
+          "limits": [
+            "2015–2021 describes the report’s observation window, not the project’s administrative period. The later article extends the enrolment-data window to 2022.",
+            "The grant interval ends in February 2023, while the project record ends in September 2023; retain these as different fields.",
+            "Rui is explicitly a team member/researcher, not the project coordinator or principal investigator.",
+            "The structured project-team table does not list every collaborator; the attached team document explicitly includes Rui and links his CiênciaVitae identifier. Use that attachment and the institutional report announcement for his membership.",
+            "CiênciaVitae still indexes a 2022–Current entry; prefer the explicit institutional project end date rather than describing PEPIP as currently active.",
+            "No separate appointment or employment at Iscte is inferred from project participation."
+          ],
+          "safe_public_wording_en": "Researcher and team member in PEPIP, involving CEI-Iscte, the Polytechnic of Leiria and CEAUP. The project mapped PALOP students in Portuguese higher education and examined their institutional integration. The official project record spans March 2022 to September 2023 and identifies Camões, I.P. funding under reference IP02019. Outputs include the 2023 project report and the coauthored article on student mobility and institutional responses."
+        },
+        {
+          "id": "mapping_education_ssa",
+          "status": "verified_with_engagement_date_limits",
+          "title": "Mapping education research in sub-Saharan Africa",
+          "rui_role": {
+            "preferred_label": "Independent researcher; contributor to Portuguese-language research searches and cataloguing",
+            "role_label_basis": [
+              "author_research",
+              "author_cv"
+            ],
+            "institutional_task_confirmation": [
+              "mapping_protocol_2018",
+              "mapping_report_2019",
+              "mapping_fln_protocol",
+              "mapping_portuguese_2024"
+            ],
+            "institutional_affiliation_in_outputs": "University of Porto, Portugal",
+            "not_inferred": "No Cambridge employment, fellowship, principal-investigator role or continuous appointment is inferred."
+          },
+          "partners": [
+            "Research for Equitable Access and Learning (REAL) Centre, University of Cambridge",
+            "Education Sub Saharan Africa (ESSA)"
+          ],
+          "principal_investigator": {
+            "name": "Pauline Rose",
+            "source": "mapping_project"
+          },
+          "programme_phases": [
+            {
+              "name": "Original African Education Research Database development",
+              "start": "2017-06",
+              "end": "2019-06",
+              "source": "mapping_project",
+              "funders": [
+                {
+                  "name": "Robert Bosch Stiftung / Robert Bosch Foundation",
+                  "source": "mapping_report_2019"
+                },
+                {
+                  "name": "Jacobs Foundation",
+                  "source": "mapping_report_2019"
+                }
+              ]
+            },
+            {
+              "name": "Early childhood development and foundational literacy/numeracy focus",
+              "start_year": 2022,
+              "end_year": 2024,
+              "source": "mapping_project",
+              "funding_by_strand": [
+                {
+                  "strand": "Early childhood development",
+                  "funder": "Conrad N. Hilton Foundation",
+                  "source": "mapping_project"
+                },
+                {
+                  "strand": "Foundational literacy and numeracy",
+                  "funder": "Bill and Melinda Gates Foundation",
+                  "source": "mapping_fln_protocol"
+                }
+              ]
+            }
+          ],
+          "rui_engagement_dates": {
+            "start": "2017-11",
+            "end": "2018-01",
+            "scope": "One self-reported independent-researcher engagement",
+            "source": "author_cv",
+            "institutional_exact_dates_confirmed": false
+          },
+          "documented_contributions": [
+            {
+              "output_year": 2018,
+              "task": "Lusophone research for the original AERD protocol",
+              "attribution": "Acknowledged contributor; not protocol author",
+              "source": "mapping_protocol_2018"
+            },
+            {
+              "output_year": 2019,
+              "task": "Cataloguing Lusophone research for the database",
+              "attribution": "Acknowledged contributor; not synthesis-report author",
+              "source": "mapping_report_2019"
+            },
+            {
+              "output_date": "2023-11",
+              "task": "Adaptation of the FLN literature-search protocol to Portuguese searches",
+              "attribution": "Coauthor; explicit author-contribution statement",
+              "repository_id": "rdasilva-046",
+              "source": "mapping_fln_protocol"
+            },
+            {
+              "output_year": 2024,
+              "task": "Portuguese research-output searches, analysis and report writing",
+              "attribution": "Sole report author",
+              "source": "mapping_portuguese_2024"
+            }
+          ],
+          "direct_outputs": [
+            {
+              "repository_id": "rdasilva-046",
+              "title": "Literature search protocol: Mapping African-led Foundational Literacy and Numeracy publications in English, French and Portuguese",
+              "publication_date": "2023-11",
+              "relation": "Explicit output on the Cambridge project page; role described in author statement",
+              "literature_inclusion_window": {
+                "start": 2010,
+                "end": 2023
+              },
+              "sources": [
+                "mapping_project",
+                "mapping_fln_protocol"
+              ]
+            },
+            {
+              "repository_id": null,
+              "title": "Mapping education publications in Portuguese in sub-Saharan Africa: Report on analysis of international databases",
+              "publication_year": 2024,
+              "publication_month_from_project_listing": "2024-10",
+              "rui_role": "Author; searches and analysis",
+              "data_window": {
+                "start": 2018,
+                "end": 2022
+              },
+              "funder": "Conrad N. Hilton Foundation",
+              "grant_number": "28192",
+              "grant_scope": "This Portuguese-publications mapping report/work, as stated in its acknowledgements",
+              "sources": [
+                "mapping_project",
+                "mapping_portuguese_2024"
+              ],
+              "repository_note": "Relevant primary output not currently in the 50-record bibliography; no record added during this audit."
+            }
+          ],
+          "scope": "Increase the accessibility and use of education research produced by researchers based in sub-Saharan Africa, including Lusophone evidence and later ECD/FLN work.",
+          "limits": [
+            "Programme-phase dates are not Rui’s personal employment or engagement dates. Later coauthored/authored outputs establish specific contributions, not uninterrupted participation from 2017 through 2024.",
+            "Independent researcher is the label on the author website and CV. Institutional sources independently confirm his tasks and credit University of Porto, not Cambridge employment.",
+            "Rui is not listed as an author of the 2018 protocol or 2019 synthesis. Those acknowledgements are evidence of contribution only.",
+            "Bill and Melinda Gates Foundation support applies to the FLN strand/protocol; Conrad N. Hilton Foundation grant 28192 is explicitly attached to the Portuguese mapping report. Do not merge all funders into one undifferentiated grant.",
+            "No grant reference was established for the original database phase or the FLN protocol in the inspected sources. Absence of a grant number in these sources does not establish that none exists.",
+            "The Cambridge page records phase dates through 2024 but lists subsequent dissemination outputs. Do not infer current programme activity or Rui’s current role solely from its placement under an ongoing-projects URL.",
+            "The 2023 FLN protocol covers literature published in 2010–2023; the 2024 Portuguese report studies 2018–2022. These windows are not project dates."
+          ],
+          "safe_public_wording_en": "Independent researcher contributing Portuguese-language research searches and cataloguing to the REAL Centre and ESSA mapping initiative. University-hosted publications acknowledge his Lusophone database work and credit his adaptation of the Portuguese searches for the 2023 foundational literacy and numeracy protocol. He also authored the 2024 report on Portuguese-language education publications in sub-Saharan Africa."
+        }
+      ],
+      "sources": [
+        {
+          "id": "pepip_project",
+          "url": "https://ciencia.iscte-iul.pt/projects/perfil-do-estudante-dos-palop-nas-ies-em-portugal-caracterizacao-expetativas-constrangimentos/1860",
+          "title": "Ciência_Iscte official PEPIP project record",
+          "access_method": "Official institutional project page; full retrieved text",
+          "supports": [
+            "official project title and acronym",
+            "project dates 2022-03-01 to 2023-09-30",
+            "Camões funding reference IP02019",
+            "funding interval 2022-03-01 to 2023-02-28",
+            "article 003 explicitly listed as project output",
+            "team-description attachment"
+          ]
+        },
+        {
+          "id": "pepip_team",
+          "url": "https://ciencia.iscte-iul.pt/projects/files/40191",
+          "title": "PEPIP institutional team-description attachment",
+          "access_method": "One-page institutional PDF; extracted text",
+          "supports": [
+            "Rui da Silva explicitly listed as Membro da Equipa",
+            "Clara Carvalho coordinator",
+            "Maria Antónia Barreto co-coordinator"
+          ]
+        },
+        {
+          "id": "pepip_report_announcement",
+          "url": "https://cei.iscte-iul.pt/2023/09/relatorio-do-projeto-pepip-perfil-dos-estudantes-palop-nas-instituicoes-de-ensino-superior/",
+          "title": "CEI-Iscte PEPIP report announcement, 29 September 2023",
+          "access_method": "Official institutional news page",
+          "supports": [
+            "Rui as researcher associated with CEAUP",
+            "CEI-Iscte and IP Leiria research collaboration",
+            "Camões funding programme",
+            "report 045 is an output of PEPIP",
+            "2015-2021 is the report data window",
+            "mixed-method study scope"
+          ]
+        },
+        {
+          "id": "pepip_report_english",
+          "url": "https://cei.iscte-iul.pt/en/2023/09/pepip-project-report-profile-of-palop-students-in-higher-education-institutions/",
+          "title": "CEI-Iscte English PEPIP report announcement",
+          "access_method": "Indexed institutional page",
+          "supports": [
+            "institutional English project title",
+            "Rui researcher role",
+            "report and project connection"
+          ]
+        },
+        {
+          "id": "pepip_report_pdf",
+          "url": "https://cei.iscte-iul.pt/wp-content/uploads/2023/11/pepip_final16112023.pdf",
+          "title": "PEPIP final report, existing verified bibliography record 045",
+          "access_method": "Previously inspected publisher PDF retained in the v1.6 bibliography; role/funding corroborated anew by institutional announcement and team PDF",
+          "supports": [
+            "report authorship",
+            "2023 report date",
+            "partner institutions on report imprint"
+          ]
+        },
+        {
+          "id": "pepip_final_event",
+          "url": "https://cei.iscte-iul.pt/2023/06/conferencia-final-do-projeto-perfil-do-estudante-palop-nas-instituicoes-de-ensino-superior-em-portugal/",
+          "title": "CEI-Iscte final PEPIP conference announcement",
+          "access_method": "Indexed institutional page",
+          "supports": [
+            "final event held on 2023-06-07",
+            "announcement published 2023-06-14",
+            "event date separate from project end"
+          ]
+        },
+        {
+          "id": "pepip_article",
+          "url": "https://ciencia.iscte-iul.pt/publications/mapping-palop-student-mobility-and-institutional-responses-in-portuguese-higher-education/114679",
+          "title": "Ciência_Iscte article 003 institutional record",
+          "access_method": "Institutional publication page; abstract, funding and related-project fields",
+          "supports": [
+            "article 003 explicitly identified as PEPIP output",
+            "Rui coauthor",
+            "Camões reference IP02019",
+            "article enrolment-data window 2015-2022"
+          ]
+        },
+        {
+          "id": "author_research",
+          "url": "https://rdasilvax.home.blog/research/",
+          "title": "Rui da Silva research and projects page",
+          "access_method": "Author-maintained public page",
+          "supports": [
+            "PEPIP role Researcher",
+            "mapping role Independent researcher",
+            "REAL Centre/ESSA project identification"
+          ]
+        },
+        {
+          "id": "author_cv",
+          "url": "https://www.cienciavitae.pt/portal/en/D812-4D7C-403A",
+          "title": "Rui da Silva CiênciaVitae record",
+          "access_method": "Indexed author-maintained CV; direct retrieval unavailable",
+          "supports": [
+            "self-reported independent-researcher engagement 2017-11 to 2018-01",
+            "Portuguese-language structured searches and database cataloguing",
+            "PEPIP self-reported start 2022 with an ongoing label; superseded for project dates by the explicit Iscte project record"
+          ]
+        },
+        {
+          "id": "mapping_project",
+          "url": "https://www.educ.cam.ac.uk/centres/real/researchprojects/ongoing/mapping-education-sub-saharan-africa/",
+          "title": "University of Cambridge REAL Centre mapping project page",
+          "access_method": "Official university project page",
+          "supports": [
+            "official mapping title and REAL Centre/ESSA partnership",
+            "original database phase 2017-06 to 2019-06",
+            "ECD/FLN focus 2022-2024",
+            "Pauline Rose principal investigator",
+            "phase-specific funders",
+            "protocol 046 and Portuguese report 2024 listed as project outputs"
+          ]
+        },
+        {
+          "id": "mapping_protocol_2018",
+          "url": "https://www.educ.cam.ac.uk/centres/real/downloads/REAL%20Policy%20Brief%20Mapping%20education%20research%20in%20SSA_FINAL.pdf",
+          "title": "REAL Centre 2018 literature search protocol for the African Education Research Database",
+          "access_method": "Official university PDF; acknowledgement on PDF page 2",
+          "supports": [
+            "Rui da Silva, University of Porto, acknowledged for Lusophone research work",
+            "Rui is acknowledged contributor, not an author of this protocol"
+          ]
+        },
+        {
+          "id": "mapping_report_2019",
+          "url": "https://www.educ.cam.ac.uk/centres/real/downloads/Policy%20papers/AERD_Report.pdf",
+          "title": "REAL Centre 2019 AERD synthesis report",
+          "access_method": "Official university PDF; acknowledgement on PDF page 2",
+          "supports": [
+            "Rui da Silva, University of Porto, credited with cataloguing Lusophone research",
+            "Robert Bosch Foundation and Jacobs Foundation funding",
+            "Rui is acknowledged contributor, not a report author"
+          ]
+        },
+        {
+          "id": "mapping_fln_protocol",
+          "url": "https://www.educ.cam.ac.uk/centres/real/researchprojects/ongoing/mapping-education-sub-saharan-africa/Literature-search-protocol-mapping-FLN-research-in-languages.pdf",
+          "title": "REAL Centre FLN literature-search protocol, November 2023; bibliography record 046",
+          "access_method": "Official university PDF; author contribution statement and inclusion criteria",
+          "supports": [
+            "Rui adapted protocol for Portuguese searches",
+            "Rui identified with University of Porto",
+            "ESSA partnership",
+            "Bill and Melinda Gates Foundation support for FLN work",
+            "publication November 2023",
+            "literature inclusion date window 2010-2023"
+          ]
+        },
+        {
+          "id": "mapping_portuguese_2024",
+          "url": "https://www.educ.cam.ac.uk/centres/real/researchprojects/ongoing/mapping-education-sub-saharan-africa/SSA_Portuguese_publications_in_international_databases.pdf",
+          "title": "Mapping education publications in Portuguese in sub-Saharan Africa: Report on analysis of international databases, 2024",
+          "access_method": "Official university PDF; author and grant statement on PDF page 2, study window in summary",
+          "supports": [
+            "Rui sole author who conducted searches and analysis",
+            "REAL Centre/ESSA joint initiative",
+            "Conrad N. Hilton Foundation grant 28192 for this work",
+            "data window 2018-2022",
+            "publication year 2024"
+          ]
+        }
+      ]
+    },
+    {
+      "checked_on": "2026-12-06",
+      "scope": "Two research records: comparative small-states research supported through CEEC Individual; doctoral research supported through an FCT studentship.",
+      "records": [
+        {
+          "key": "comparative_small_states_ceec",
+          "status": "Core title, role, host and funding instrument verified; end date not confirmed.",
+          "confirmed": {
+            "title_as_host_lists_it": "Comparative study on the compulsory education privatization in small states: examining the role and impact in Cape Verde and Guinea-Bissau",
+            "title_on_author_research_page": "Comparative study on compulsory education privatisation in small states: examining the role and impact in Cape Verde and Guinea-Bissau",
+            "role": "Principal Investigator",
+            "role_evidence": "Principal Investigator on the public author research page; Principal investigator in the indexed English CiênciaVitae Contract entry.",
+            "host": "Centro de Estudos Africanos da Universidade do Porto (CEAUP)",
+            "host_english": "Centre for African Studies, University of Porto",
+            "funder": "Fundação para a Ciência e a Tecnologia (FCT)",
+            "funding_instrument_original": "Concurso Estímulo ao Emprego Científico Individual 2017",
+            "funding_instrument_english": "Individual Scientific Employment Stimulus (CEEC Individual)",
+            "funding_type": "Individual scientific employment support associated with a research plan; not established as a standalone project grant.",
+            "funding_reference": "CEECIND/01263/2017",
+            "funding_reference_variant_in_cv": "CEECIND- 01263/2017",
+            "recorded_start_year": 2019,
+            "start_context": "Start year of the CiênciaVitae Contract entry for this named research plan.",
+            "confirmed_end_date": null,
+            "recommended_period_label": "2019: start recorded in the CV; end date not confirmed.",
+            "current_status": "Do not treat the undated Current/Ongoing label as verified current funding or current project activity in December 2026."
+          },
+          "explicitly_associated_outputs": [
+            {
+              "publication_id": "rdasilva-014",
+              "title": "Privatização da educação em 24 países africanos: tendências, pontos comuns e atípicos",
+              "authors": [
+                "Rui da Silva",
+                "Joana Oliveira"
+              ],
+              "year": 2020,
+              "doi": "10.1590/ES.238622",
+              "url": "https://doi.org/10.1590/ES.238622",
+              "relationship": "Output explicitly linked to research supported under CEECIND-01263/2017 in the first-page funding footnote. Display as an output acknowledging this support, not as proof of a completed Cape Verde/Guinea-Bissau project deliverable.",
+              "evidence_url": "https://www.scielo.br/j/es/a/p9RyKML6HwprLvTZVLwsYzw/?format=pdf&lang=pt",
+              "location": "PDF page 1, funding footnote"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://africanos.eu/index.php/en/ceaup-r-d/researchers/116-rui-silva",
+              "title": "CEAUP researcher page: Rui da Silva",
+              "fields": [
+                "host",
+                "funding_reference",
+                "funding_link_to_contract_programme",
+                "title_as_host_lists_it"
+              ],
+              "access_method": "Official host webpage opened in web retrieval",
+              "context": "Professional affiliation explicitly linked to a contract-programme with FCT, application CEECIND/01263/2017. Named comparative study listed separately under CEAUP projects."
+            },
+            {
+              "url": "https://www.fct.pt/media/noticias/abertura-do-concurso-estimulo-ao-emprego-cientifico-individual-2017/",
+              "title": "FCT: Abertura do Concurso Estímulo ao Emprego Científico Individual 2017",
+              "fields": [
+                "funding_type",
+                "funding_instrument_original"
+              ],
+              "access_method": "Official funder webpage opened in web retrieval",
+              "context": "Published 2017-12-21; page says selected researchers are directly employed by the identified host through FCT funding. It describes the programme, not the individual project start/end dates."
+            },
+            {
+              "url": "https://rdasilvax.home.blog/research/",
+              "title": "Rui da Silva: Research projects",
+              "fields": [
+                "title_on_author_research_page",
+                "role",
+                "host",
+                "funder"
+              ],
+              "access_method": "Public author webpage opened in web retrieval"
+            },
+            {
+              "url": "https://www.cienciavitae.pt/en/D812-4D7C-403A",
+              "title": "CiênciaVitae: Rui Manuel Ferreira da Silva, Contract entry",
+              "fields": [
+                "recorded_start_year",
+                "role",
+                "funding_reference_variant_in_cv",
+                "title_as_host_lists_it"
+              ],
+              "access_method": "Indexed search excerpt; direct opening returned an access/server error",
+              "context": "2019–Current, named research plan, CEECIND-01263/2017, Principal investigator. Current is a CV field, not independently verified continuing activity."
+            },
+            {
+              "url": "https://www.cienciavitae.pt/portal/en/D812-4D7C-403A",
+              "title": "CiênciaVitae portal English record",
+              "fields": [
+                "recorded_start_year",
+                "role",
+                "funding_reference_variant_in_cv"
+              ],
+              "access_method": "Indexed search result; direct page opening failed."
+            }
+          ],
+          "limits": [
+            "No verified end date, standalone project-grant budget, grant agreement duration or separate project-grant identifier was found.",
+            "The year 2017 in CEECIND/01263/2017 identifies the call/reference; it is not the project start year. The call application period also does not establish project dates.",
+            "Principal Investigator is the project role reported by the author/CV. Do not confuse it with the Portuguese employment rank Investigador principal.",
+            "The CEAUP profile and CV have undated ongoing/current labels; their continued display alone does not establish current status in 2026.",
+            "Book 033, Education privatisation in sub-Saharan Africa: agendas, policies and trends, was checked in its full publisher PDF text. Its imprint acknowledges FCT UIDB/0495/2020 but no CEECIND/01263/2017 acknowledgement was found, so do not link that book to the individual CEEC support solely from thematic similarity."
+          ]
+        },
+        {
+          "key": "doctoral_research_guinea_bissau",
+          "status": "Original title, doctoral role, host, studentship reference and thesis identity verified; scholarship period is self-reported in the CV, not a reconstructed project period.",
+          "confirmed": {
+            "title_original": "Entre o internacional e o local – impacto e efeitos de programas de educação em cooperação para o desenvolvimento. Um estudo de caso na Guiné-Bissau",
+            "title_english_on_author_research_page": "Between the global and the local: impacts and effects of aid programmes. A case study in Guinea-Bissau",
+            "english_title_status": "Public author-supplied shortened English label; not asserted to be the complete official translation of the Portuguese thesis title.",
+            "role": "Doctoral researcher / PhD Student Fellow",
+            "host": "Universidade do Minho, Instituto de Educação",
+            "research_unit": "Centro de Investigação em Educação, Universidade do Minho",
+            "field_english": "Curriculum Studies",
+            "field_english_basis": "Author-confirmed English terminology retained per task instruction.",
+            "funder": "Fundação para a Ciência e a Tecnologia (FCT)",
+            "funding_type": "Individual doctoral studentship / bolsa de doutoramento",
+            "funding_reference": "SFRH/BD/85561/2012",
+            "funding_period_as_cv_reports": {
+              "start": "2013-02",
+              "end": "2016-11",
+              "precision": "month",
+              "source_type": "Author-maintained CiênciaVitae grant entry"
+            },
+            "research_project_period": {
+              "start": null,
+              "end": null,
+              "reason": "A complete independent research-project duration has not been established. Do not substitute studentship, enrolment, thesis-document, defence or degree dates."
+            },
+            "thesis_repository_date": "2017-03-28",
+            "defence_date": "2017-03-28",
+            "date_context": "Repository citation_publication_date and University of Minho doctoral-defence announcement. These are thesis/defence milestones, not the project end date."
+          },
+          "explicitly_associated_outputs": [
+            {
+              "type": "doctoral_thesis",
+              "title": "Entre o internacional e o local – impacto e efeitos de programas de educação em cooperação para o desenvolvimento. Um estudo de caso na Guiné-Bissau",
+              "author": "Rui Manuel Ferreira da Silva",
+              "repository_date": "2017-03-28",
+              "url": "https://hdl.handle.net/1822/48725",
+              "repository_url": "https://repositorium.uminho.pt/entities/publication/ab97c492-87d6-4c7b-9f2c-ffd072a569d5",
+              "pdf_url": "https://repositorium.uminho.pt/bitstreams/acaba015-cb93-4bcd-b870-2a0afb0e7262/download",
+              "relationship": "Doctoral thesis for the named research, verified from the institutional repository metadata and official defence announcement."
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.cienciavitae.pt/en/D812-4D7C-403A",
+              "title": "CiênciaVitae: doctoral studentship record",
+              "fields": [
+                "title_original",
+                "role",
+                "research_unit",
+                "funder",
+                "funding_reference",
+                "funding_period_as_cv_reports"
+              ],
+              "access_method": "Indexed search excerpt; direct HTTP returned 503",
+              "context": "2013/02–2016/11; SFRH/BD/85561/2012; PhD Student Fellow; Universidade do Minho Centro de Investigação em Educação; Fundação para a Ciência e a Tecnologia; Concluded."
+            },
+            {
+              "url": "https://www.cienciavitae.pt/portal/en/D812-4D7C-403A",
+              "title": "CiênciaVitae portal English record",
+              "fields": [
+                "funding_period_as_cv_reports",
+                "funding_reference",
+                "role",
+                "research_unit"
+              ],
+              "access_method": "Indexed search result; direct page opening failed."
+            },
+            {
+              "url": "https://repositorium.uminho.pt/entities/publication/ab97c492-87d6-4c7b-9f2c-ffd072a569d5",
+              "title": "RepositóriUM: doctoral thesis by Rui Manuel Ferreira da Silva",
+              "fields": [
+                "title_original",
+                "thesis_identity",
+                "thesis_repository_date",
+                "pdf_url"
+              ],
+              "access_method": "Direct public HTTP GET via the old handle URL returned 200 and redirected to the current institutional repository entity. HTML citation meta tags inspected. Web-tool parser failed.",
+              "context": "citation_title matches the original Portuguese title; citation_author is Silva, Rui Manuel Ferreira da; citation_publication_date is 2017-03-28; cite-as is https://hdl.handle.net/1822/48725. The HTML also provides the current public PDF URL."
+            },
+            {
+              "url": "https://www.ie.uminho.pt/pt/Eventos/ProvasAcademicas/Paginas/ProvasdeDoutoramento.aspx",
+              "title": "Instituto de Educação, Universidade do Minho: Provas de Doutoramento",
+              "fields": [
+                "title_original",
+                "defence_date",
+                "host"
+              ],
+              "access_method": "Official university page retrieved as indexed search result; direct opening failed.",
+              "context": "Names Rui Manuel Ferreira da Silva, the original thesis title and defence on 28 March 2017. Do not treat defence as project end."
+            },
+            {
+              "url": "https://repositorio.iscte-iul.pt/server/api/core/bitstreams/b91e2f20-ad28-4776-a77a-b6e5b7e2824a/content",
+              "title": "ECAS 2013 proceedings paper: Entre o global e o local — uma abordagem metodológica...",
+              "fields": [
+                "funding_type",
+                "funding_reference",
+                "funding_cofinancing"
+              ],
+              "access_method": "Official institutional repository PDF opened in web retrieval",
+              "context": "The acknowledgement explicitly identifies a doctoral studentship SFRH/BD/85561/2012, cofinanced by the European Social Fund and Portuguese national funds. The abstract says the paper discusses the methodology of doctoral research then in progress; not used to reconstruct whole-project dates."
+            },
+            {
+              "url": "https://rdasilvax.home.blog/research/",
+              "title": "Rui da Silva: Research projects",
+              "fields": [
+                "title_english_on_author_research_page",
+                "role",
+                "host",
+                "funder"
+              ],
+              "access_method": "Public author webpage opened in web retrieval"
+            }
+          ],
+          "limits": [
+            "The studentship period 2013-02 to 2016-11 is recorded explicitly as funding evidence; it should not be silently relabelled project duration.",
+            "The number 2012 in the studentship reference is not evidence of a project start date.",
+            "The university defence date and repository date 2017-03-28 do not by themselves establish the end of research or funding.",
+            "No project budget or separate team-project grant was verified.",
+            "Keep Curriculum Studies in English as confirmed by the author. The institution’s Portuguese degree-speciality terminology does not require substituting a different English translation.",
+            "The institutional repository landing page was retrieved successfully. A separate direct PDF download timed out; thesis-PDF content was not inspected in this pass. The PDF URL is exposed by the institutional landing metadata."
+          ]
+        }
+      ]
+    },
+    {
+      "reviewed": "2026-12-06",
+      "status": "project_identity_and_team_corroborated_with_date_discrepancy",
+      "scope": "Institutional corroboration and date comparison for the added open-source education project.",
+      "project": {
+        "title": "OPEN SOURCE TECHNOLOGIES USE IN PUBLIC EDUCATION SYSTEMS: MAPPING OF EXPERIENCES TO INSPIRE ANOTHER POSSIBLE DIGITAL EDUCATION",
+        "title_origin": "Transcrição fornecida pelo utilizador, corroborada pelos registos GREPPE e USP Aberta.",
+        "rui_role": "Research team member",
+        "coordinator": "Theresa Maria de Freitas Adrião",
+        "team_members_as_in_supplied_transcription": [
+          "Teise G Garcia",
+          "Janaina Maudonnet",
+          "Rui da Silva",
+          "Geo Saura",
+          "Laura Giannecchini"
+        ],
+        "status": "completed",
+        "period": {
+          "start": "2023",
+          "end": "2024",
+          "precision": "year",
+          "source_ids": [
+            "user_lattes_transcription",
+            "greppe_current"
+          ],
+          "qualification": "Período publicado pelo GREPPE e constante da transcrição de Theresa; manter atribuição explícita."
+        },
+        "conflicting_period": {
+          "start": "2024",
+          "end": "2025",
+          "precision": "year",
+          "source_id": "usp_aberta_teise",
+          "qualification": "O registo institucional de Teise tem o mesmo título/equipa/financiador mas outro intervalo. A causa da divergência não foi determinada."
+        },
+        "funding": {
+          "funder": "Network of European Foundations",
+          "support_type": "financial_aid",
+          "grant_reference": null,
+          "documented_recipient": null,
+          "source_ids": [
+            "greppe_current",
+            "usp_aberta_teise"
+          ]
+        },
+        "institutional_context": {
+          "listing": "GREPPE research-project directory, University of Campinas",
+          "output_partnership": [
+            "CLADE",
+            "ReLAAPPe"
+          ],
+          "rui_employment_not_asserted": true
+        }
+      },
+      "related_output": {
+        "title": "Tecnologías digitales libres en los sistemas públicos educativos: una transformación posible",
+        "url": "https://redclade.org/publicaciones/tecnologias-digitales-libres-en-los-sistemas-publicos-educativos-una-transformacion-posible/",
+        "pdf_url": "https://redclade.org/wp-content/uploads/Tecnologias-digitales-libres_03-07_1p.pdf",
+        "publication_date": "2024-05",
+        "isbn": "978-85-5679-013-2",
+        "institutional_producers": [
+          "CLADE",
+          "ReLAAPPe"
+        ],
+        "research_coordination": [
+          "Laura Giannecchini",
+          "Theresa Adrião"
+        ],
+        "rui_authorship": "not_asserted",
+        "credits_finding": "Rui não figura nos créditos da página 2; a pesquisa no texto integral também não encontrou Rui nem Silva. O projeto pode tê-lo como integrante sem o relatório lhe atribuir autoria.",
+        "study_period": {
+          "start": "2023-10",
+          "end": "2024-03",
+          "precision": "month",
+          "scope": "realização do estudo descrito pela CLADE, não período contratual pessoal"
+        },
+        "publication_support": [
+          "Education Out Loud / Global Partnership for Education",
+          "Privatisation in Education and Human Rights Consortium (PEHRC)"
+        ],
+        "relationship_assessment": "Resultado coletivo fortemente relacionado por tema, equipa, coordenação e calendário. A publicação não reproduz o título inglês do projeto; essa ligação é uma inferência identificada, não declaração literal de correspondência.",
+        "suggested_relationship_label": "Related collective report; Rui authorship not asserted",
+        "source_ids": [
+          "clade_publication",
+          "clade_report_pdf"
+        ]
+      },
+      "sources": [
+        {
+          "id": "user_lattes_transcription",
+          "type": "user_supplied_transcription",
+          "fields": [
+            "exact_title",
+            "period_2023_2024",
+            "completed_status",
+            "team_roles",
+            "NEF_support"
+          ],
+          "access_method": "User-supplied transcription, read on 2026-12-06; no direct CNPq full-CV retrieval.",
+          "url": "http://lattes.cnpq.br/3976705366604804"
+        },
+        {
+          "id": "greppe_current",
+          "url": "https://www.greppe.fe.unicamp.br/pt-br/pesquisas",
+          "title": "Pesquisas | GREPPE",
+          "type": "primary_institutional_project_directory",
+          "fields": [
+            "exact_title",
+            "period_2023_2024",
+            "completed_status",
+            "Rui_team_member",
+            "Theresa_coordinator",
+            "NEF_support"
+          ],
+          "access_method": "Direct public HTTP retrieval and HTML text extraction; web search also indexes the entry",
+          "sha256": "956997a0c0103517d95cc2b93f4a183301b2fc6a2f23a733ba9d3b8b8c8504ae",
+          "access_note": "The current Portuguese HTML and the institutional /en/node/2 page retrieved during this review contain the project entry.",
+          "alternate_retrieved_url": "https://www.greppe.fe.unicamp.br/en/node/2"
+        },
+        {
+          "id": "usp_aberta_teise",
+          "url": "https://uspaberta.ime.usp.br/docentes/4464815211181255",
+          "title": "USP Aberta — Teise de Oliveira Guaranha Garcia",
+          "type": "primary_institutional_curriculum_record",
+          "fields": [
+            "exact_title",
+            "conflicting_period_2024_2025",
+            "completed_status",
+            "team",
+            "NEF_support"
+          ],
+          "access_method": "web open and find",
+          "curriculum_updated": "2026-03-30"
+        },
+        {
+          "id": "clade_publication",
+          "url": "https://redclade.org/publicaciones/tecnologias-digitales-libres-en-los-sistemas-publicos-educativos-una-transformacion-posible/",
+          "title": "CLADE publication landing page",
+          "type": "primary_publisher",
+          "fields": [
+            "report_title",
+            "study_period_2023_10_2024_03",
+            "institutional_partnership",
+            "output_support",
+            "scope"
+          ],
+          "access_method": "web open"
+        },
+        {
+          "id": "clade_report_pdf",
+          "url": "https://redclade.org/wp-content/uploads/Tecnologias-digitales-libres_03-07_1p.pdf",
+          "title": "CLADE/ReLAAPPe report: imprint and presentation",
+          "type": "primary_publisher_pdf",
+          "fields": [
+            "publication_date",
+            "ISBN",
+            "institutional_producers",
+            "named_contribution_roles",
+            "Rui_not_in_credits",
+            "study_period",
+            "publication_support"
+          ],
+          "pages": [
+            2,
+            7
+          ],
+          "access_method": "Direct public HTTP download; pdftotext inspection of imprint/presentation and name search over the full PDF",
+          "sha256": "188507b0b953697791e30ab10fae1e5eabd81027176545d1379ca90009777e7f",
+          "access_note": "web.open/click could not retrieve the PDF, but the direct publisher download succeeded; this is not a broken-link conclusion."
+        }
+      ],
+      "pending_fields": [
+        "reconcile_USP_2024_2025_with_Theresa_and_GREPPE_2023_2024",
+        "personal_engagement_dates",
+        "grant_reference_if_any",
+        "documented_grant_recipient",
+        "explicit_output_to_English_project_title_link"
+      ],
+      "do_not_infer": [
+        "employment_at_UNICAMP_or_USP",
+        "personal_NEF_grant_or_beneficiary",
+        "individual_report_authorship",
+        "new_consultancy_contract",
+        "report_date_as_project_period"
+      ],
+      "recommended_public_statement": "Research team member in a completed project on open-source technologies in public education; coordinated by Theresa Adrião and listed by GREPPE for 2023–2024, with financial support from the Network of European Foundations."
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "date": "2026-12-06",
+    "checks": [
+      "Five CV-named projects match the supplied text. The new GREPPE period is institutionally attributed, with the alternative USP dates documented. All prior records retain their facts, supplemented only by transcription provenance.",
+      "JSON, Markdown, HTML and consolidated text match; all non-project HTML and consolidated-text content is unchanged.",
+      "Only eight intended files changed. Scripts, profile, expertise, Person identity and all 50 bibliography records are unchanged; no unconfirmed candidate projects or inferred report authorship were added.",
+      "Internal HTML links resolve and HTML identifiers are unique.",
+      "A second build is byte-stable; the existing builder needed no changes."
+    ],
+    "deployment_performed": false,
+    "external_source_scope": "The supplied transcription and institutional GREPPE project directory support the added project. The alternative USP date record and related CLADE material are documented separately. No direct CNPq full-CV retrieval is claimed."
+  },
+  "coordinator_cv_secondary_source_only_record_count": 1,
+  "date_followup": {
+    "review_date": "2026-12-06",
+    "source_url": "https://www.escavador.com/sobre/6714024/theresa-maria-de-freitas-adriao",
+    "source_type": "secondary_lattes_mirror",
+    "mirror_declared_collection_date": "2026-06-22",
+    "official_lattes_url": "http://lattes.cnpq.br/3976705366604804",
+    "official_lattes_access_result": "Security-code page; full CV not accessed.",
+    "records": [
+      {
+        "id": "rdasilva-project-002",
+        "reported_project_period": "2022–2025",
+        "reported_status": "completed",
+        "team_membership": "Rui listed as a member",
+        "cnpq_identifier_obtained_from_mirror": false
+      },
+      {
+        "id": "rdasilva-project-003",
+        "reported_project_period": "2020–2023",
+        "reported_status": "completed",
+        "team_membership": "Rui listed as a member",
+        "cnpq_identifier_obtained_from_mirror": false
+      },
+      {
+        "id": "rdasilva-project-004",
+        "reported_project_period": "2019–2023",
+        "reported_status": "completed",
+        "team_membership": "Rui listed as a member",
+        "cnpq_identifier_obtained_from_mirror": false
+      },
+      {
+        "id": "rdasilva-project-007",
+        "reported_project_period": "2013–2019",
+        "reported_status": "completed",
+        "team_membership": "Rui listed as a member",
+        "cnpq_identifier_obtained_from_mirror": false
+      }
+    ],
+    "interpretation": "Dates belong to projects or the broader collaboration, not automatically to Rui’s personal participation. Mirror collection date is not asserted to be the official CV update date."
+  },
+  "author_supplied_cv_followup": {
+    "supplied_on": "2026-12-06",
+    "source_type": "author_supplied_transcription_of_coordinator_cv",
+    "original_cv_url": "http://lattes.cnpq.br/3976705366604804",
+    "direct_online_cv_retrieval": false,
+    "named_project_ids": [
+      "rdasilva-project-002",
+      "rdasilva-project-003",
+      "rdasilva-project-004",
+      "rdasilva-project-007",
+      "rdasilva-project-009"
+    ],
+    "supported_fields": [
+      "project_periods",
+      "nominal_team_membership",
+      "coordination",
+      "listed_funding"
+    ],
+    "interpretation": "Supplied text is supplementary documentary evidence; project periods are not personal engagement intervals."
+  }
+}
