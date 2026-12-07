@@ -1,56 +1,33 @@
-# Publicar o repositório académico no GitHub Pages
+# Publicar a versão 1.13 no GitHub Pages
 
-Versão preparada: 1.12 (6 de dezembro de 2026).
+## Objetivo
 
-Este repositório foi preparado para `https://rdasilvax.github.io/`. O WordPress continua a ser o website pessoal principal; o GitHub Pages é um repositório complementar que disponibiliza conteúdos académicos também em HTML, Markdown e dados estruturados.
+WordPress (`https://rdasilvax.home.blog/`) = apresentação académica e profissional principal. GitHub Pages (`https://rdasilvax.github.io/`) = bibliografia em formatos reutilizáveis, bases de dados, protocolos de investigação e coleção temática em português sobre a Guiné-Bissau.
 
-## 1. Descompactar o pacote
+## Carregar os ficheiros
 
-Descarrega `rdasilvax_academic_repository_v1_12.zip` e extrai os ficheiros. Dentro da pasta extraída deves encontrar `index.html`, `robots.txt`, `sitemap.xml`, `llms.txt`, `llms-full.txt`, o ficheiro oculto `.nojekyll` e as pastas `academic`, `metadata`, `scripts`, `validation`, `pt` e `en`. **Não publiques apenas o ZIP.**
+1. Descompacta `rdasilvax_repositorio_complementar_v1_13.zip`.
+2. Abre `https://github.com/rdasilvax/rdasilvax.github.io`, no ramo `main`.
+3. Seleciona **Add file → Upload files** e carrega o **conteúdo** da pasta extraída para a raiz do repositório. Mantém `index.html`, `sitemap.xml`, `robots.txt`, `llms.txt` e as pastas `academic/`, `pt/`, `en/`, `metadata/`, `scripts/`, `templates/` e `validation/` nas respetivas posições. O ficheiro oculto `.nojekyll` também deve ficar na raiz.
+4. Confirma o commit e, se necessário, verifica `Settings → Pages`: ramo `main`, `/(root)`.
 
-## 2. Enviar para o repositório certo
+O GitHub substitui ficheiros com o mesmo caminho ao receber as novas versões. Os cinco antigos endereços HTML de perfil, consultoria e liderança continuam a existir, agora como páginas de encaminhamento com `noindex,follow`; não deves apagá-los nem submeter esses endereços à indexação.
 
-Abre `https://github.com/rdasilvax/rdasilvax.github.io` e confirma que estás no ramo `main`. Através da opção **Add file > Upload files**, envia os conteúdos extraídos para a raiz do repositório, preservando as pastas e o ficheiro oculto `.nojekyll`.
+## Verificações após publicar
 
-Em alguns computadores Mac, os ficheiros ocultos só aparecem no Finder depois de usar `Cmd + Shift + .`. Se o GitHub não aceitar uma pasta ao arrastar, podes usar o GitHub Desktop ou `git` para preservar a estrutura de diretórios. Ao concluir, escolhe **Commit changes**.
+- `https://rdasilvax.github.io/` — agora é um índice de recursos, não uma segunda biografia.
+- `https://rdasilvax.github.io/academic/publications.html` — bibliografia.
+- `https://rdasilvax.github.io/academic/datasets-and-resources.html` — recursos.
+- `https://rdasilvax.github.io/pt/educacao-guine-bissau.html` — coleção em português.
+- `https://rdasilvax.github.io/pt/base-dados-educacao-guine-bissau.html` — base de dados.
+- `https://rdasilvax.github.io/pt/publicacoes-educacao-guine-bissau.html` — artigos.
+- `https://rdasilvax.github.io/sitemap.xml` — 9 URLs (antes eram 14; é intencional).
+- `https://rdasilvax.github.io/academic/profile.html` — página curta que remete para o WordPress.
 
-## 3. Confirmar a publicação
+## Search Console
 
-Em **Settings > Pages**, confirma **Deploy from a branch**, ramo `main`, pasta `/ (root)`. A configuração já tinha sido preparada anteriormente, mas deve ser confirmada após o envio.
+Mantém as propriedades **WordPress** e **GitHub Pages** separadas. Após a publicação, confirma que o sitemap do GitHub é obtido com êxito e contém **nove** páginas HTML. Não precisas de cancelar os pedidos de indexação anteriores, mas as cinco páginas de navegação deixarão de ser indexáveis por decisão editorial. Continua a dar prioridade à bibliografia, aos recursos e à coleção sobre a Guiné-Bissau. Aguarda a atualização dos relatórios; não são imediatos.
 
-Depois, verifica estes endereços:
+## WordPress
 
-- `https://rdasilvax.github.io/`
-- `https://rdasilvax.github.io/academic/publications.html`
-- `https://rdasilvax.github.io/academic/research-projects.html`
-- `https://rdasilvax.github.io/academic/profile.html`
-- `https://rdasilvax.github.io/sitemap.xml`
-- `https://rdasilvax.github.io/llms.txt`
-- `https://rdasilvax.github.io/pt/educacao-guine-bissau.html`
-- `https://rdasilvax.github.io/pt/base-dados-educacao-guine-bissau.html`
-- `https://rdasilvax.github.io/pt/publicacoes-educacao-guine-bissau.html`
-
-Os endereços devem devolver páginas ou ficheiros públicos, sem erro 404. Se ainda não estiverem disponíveis, confirma no separador **Actions** se a publicação terminou e se houve erros. A validação local não substitui esta verificação.
-
-## 4. Ligar o WordPress ao repositório
-
-No WordPress, atualiza o texto da página inicial, que ainda mostra funções profissionais desatualizadas. Mantém a informação sobre o teu trabalho académico e acrescenta uma ligação explícita para `https://rdasilvax.github.io/`, por exemplo:
-
-`Academic publications, research projects and resources: https://rdasilvax.github.io/`
-
-Podes colocar a mesma ligação na página About ou no menu. Para a audiência lusófona, inclui também uma ligação com o texto «Educação na Guiné-Bissau — base de dados e artigos» para `https://rdasilvax.github.io/pt/educacao-guine-bissau.html`. Encontras uma sugestão pronta a colar no ficheiro `WORDPRESS_LIGACAO_GUINE_BISSAU_PT.md`. Não é necessário transferir o WordPress para o GitHub.
-
-## 5. Google Search Console
-
-Depois de os endereços funcionarem publicamente, adiciona `https://rdasilvax.github.io/` ao Google Search Console usando o método de verificação ao qual tens acesso (por exemplo, um ficheiro HTML). Envia `https://rdasilvax.github.io/sitemap.xml` e verifica a indexação de algumas páginas com a ferramenta de inspeção de URL. Esta etapa **não garante** que as páginas apareçam no Google, nem que sejam utilizadas por sistemas de IA.
-
-## Atualizações futuras
-
-Atualiza as fontes (`academic/*.md`, `metadata/*.json`) de acordo com o README e regenera tudo através de:
-
-```bash
-python3 scripts/build_repository.py
-python3 scripts/audit_site.py
-```
-
-A auditoria verifica ficheiros locais; não verifica a disponibilidade online de todas as páginas externas.
+O HTML completo da página inicial, com **apenas o bloco final sobre o GitHub alterado**, é fornecido separadamente como `rdasilvax_wordpress_home_v1_13.html`. Podes colá-lo no único bloco de HTML personalizado da página inicial. Mantém a restante página inalterada.

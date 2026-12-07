@@ -59,6 +59,9 @@ def audit(root):
         if not f.is_file(): report_error(f.relative_to(root),'Missing file');continue
         page=f.relative_to(root).as_posix(); expected=BASE if page=='index.html' else BASE+page
         src=f.read_text(encoding='utf-8'); p=Inspect();p.feed(src);parsed[page]=p
+        signpost=page in {'academic/profile.html','academic/research-expertise.html','academic/research-projects.html','academic/consultancy.html','academic/academic-leadership.html'}
+        has_noindex=bool(re.search(r'<meta\s+name="robots"\s+content="noindex,follow"', src))
+        if has_noindex != signpost: report_error(page,'Incorrect noindex policy for resource-focused release')
         expected_lang='pt' if page.startswith('pt/') else 'en'
         if p.lang!=[expected_lang]: report_error(page,'Incorrect or missing HTML lang')
         if not p.title or len(''.join(p.title).strip())<8: report_error(page,'Missing/short title')
@@ -73,7 +76,7 @@ def audit(root):
         nodes=graph.get('@graph',[])
         if not any(n.get('@type')=='Person' and n.get('@id')==person['@id'] for n in nodes):
             report_error(page,'Missing consistent Person in graph')
-        pagetype='WebPage' if page=='index.html' or page.endswith('education-database.html') or page.endswith('base-dados-educacao-guine-bissau.html') else 'ProfilePage' if page.endswith('/profile.html') else 'CollectionPage'
+        pagetype='WebPage' if page=='index.html' or page.endswith('education-database.html') or page.endswith('base-dados-educacao-guine-bissau.html') or any(page=='academic/'+x+'.html' for x in {'profile','research-expertise','research-projects','consultancy','academic-leadership'}) else 'CollectionPage'
         if not any(n.get('@type')==pagetype and n.get('url')==expected for n in nodes):
             report_error(page,'Missing matching page structured data')
         if page.startswith(('pt/','en/')):
@@ -118,14 +121,14 @@ def audit(root):
     ns={'s':'http://www.sitemaps.org/schemas/sitemap/0.9'}
     site=ET.parse(root/'sitemap.xml').getroot()
     locs=[x.findtext('s:loc',namespaces=ns) for x in site.findall('s:url',ns)]
-    expected=[BASE]+[BASE+'academic/'+s+'.html' for s in SLUGS]+[BASE+p for p in all_page_paths()]
+    expected=[BASE]+[BASE+'academic/'+s+'.html' for s in ('publications','datasets-and-resources')]+[BASE+p for p in all_page_paths()]
     if locs != expected: errors.append('Sitemap differs from the canonical HTML URL inventory')
     for s in site.findall('s:url',ns):
         stamp=s.findtext('s:lastmod',namespaces=ns)
         if not re.fullmatch(r'\d{4}-\d{2}-\d{2}',stamp or ''):errors.append('Invalid sitemap lastmod')
     if 'Sitemap: '+BASE+'sitemap.xml' not in (root/'robots.txt').read_text(): errors.append('robots.txt does not advertise the correct sitemap')
     llms=(root/'llms.txt').read_text(encoding='utf-8')
-    for slug in SLUGS:
+    for slug in ('publications','datasets-and-resources'):
         if BASE+'academic/'+slug+'.md' not in llms: errors.append('llms.txt omits '+slug)
     for lang in ('pt','en'):
         for kind in LOCALIZED_SLUGS:

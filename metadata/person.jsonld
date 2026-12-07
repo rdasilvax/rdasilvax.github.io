@@ -63,10 +63,7 @@
   },
   "givenName": "Rui",
   "familyName": "da Silva",
-  "mainEntityOfPage": [
-    "https://rdasilvax.home.blog/about/",
-    "https://rdasilvax.github.io/"
-  ],
+  "mainEntityOfPage": "https://rdasilvax.home.blog/about/",
   "identifier": [
     {
       "@type": "PropertyValue",

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rebuild profile, expertise, projects, identity metadata and bibliography views.
+"""Rebuild bibliographic resource site from structured metadata and a stable scaffold.
 
 Run: python3 scripts/build_repository.py --root /path/to/repository
 Python standard library only. Academic Markdown supports paragraphs, headings,
@@ -82,7 +82,7 @@ def render_profile(markdown):
 
 
 def render_projects(document, bibliography):
-    """Build the public projects Markdown from the reviewed project records."""
+    """Validate and optionally render reviewed project records, retained in JSON."""
     if not isinstance(document, dict) or document.get('schema_version') != '1.0':
         raise ValueError('projects.json must use project schema_version 1.0')
     projects = document.get('projects')
@@ -213,11 +213,12 @@ def build(root):
     for name in bibliography_tools['ACADEMIC_ORDER']:
         if name not in {'publications', 'research-projects'}:
             (root / f'academic/{name}.md').read_text(encoding='utf-8')
-    projects = render_projects(project_records, bibliography)
+    render_projects(project_records, bibliography)  # validate full source records
+    projects = (root / 'academic/research-projects.md').read_text(encoding='utf-8')  # public signpost
     if person.get('@type') != 'Person' or not person.get('@id'):
         raise ValueError('person.jsonld must contain an identified Person object')
-    if person.get('name') not in profile or person.get('description') not in profile:
-        raise ValueError('The Person name and description must also appear verbatim in profile.md')
+    if person.get('name') not in profile:
+        raise ValueError('Person name must appear in the short profile.md navigation document')
     topics = person.get('knowsAbout')
     if not isinstance(topics, list) or not topics or any(not isinstance(topic, str) or not topic.strip() for topic in topics):
         raise ValueError('Person knowsAbout must be a non-empty list of non-empty strings')
@@ -227,7 +228,7 @@ def build(root):
     missing_topics = [topic for topic, normalized in zip(topics, normalized_topics) if normalized not in expertise.casefold()]
     if missing_topics:
         raise ValueError('Person knowsAbout terms must appear in research-expertise.md: ' + ', '.join(missing_topics))
-    scaffold = (root / 'index.html').read_text(encoding='utf-8')
+    scaffold = (root / 'templates/index-scaffold.template').read_text(encoding='utf-8')
     sections = (PROFILE_SECTION, EXPERTISE_SECTION, PROJECTS_SECTION, CONSULTANCY_SECTION, LEADERSHIP_SECTION, RESOURCES_SECTION, JSONLD, bibliography_tools['SECTION'])
     if any(len(pattern.findall(scaffold)) != 1 for pattern in sections):
         raise ValueError('Expected exactly one profile, research-expertise, research-projects, consultancy, academic-leadership and publications sections and one JSON-LD script in index.html')
@@ -242,7 +243,7 @@ def build(root):
     scaffold = LEADERSHIP_SECTION.sub(lambda _: render_section(leadership, 'academic-leadership', 'Academic leadership and professional service', 'academic/academic-leadership.md'), scaffold, count=1)
     scaffold = RESOURCES_SECTION.sub(lambda _: render_section(resources, 'datasets-and-resources', 'Datasets and resources', 'academic/datasets-and-resources.md'), scaffold, count=1)
     (root / 'academic/datasets-and-resources.md').write_text(resources, encoding='utf-8')
-    (root / 'academic/research-projects.md').write_text(projects, encoding='utf-8')
+    # research-projects.md is deliberately a stable signpost; the full records live in projects.json.
     (root / 'index.html').write_text(scaffold, encoding='utf-8')
     subprocess.run([sys.executable, str(root / 'scripts/build_guinea_bissau.py'), '--root', str(root), '--markdown-only'], check=True)
     subprocess.run([sys.executable, str(root / 'scripts/build_bibliography.py'), '--root', str(root)], check=True)

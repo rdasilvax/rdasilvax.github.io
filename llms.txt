@@ -1,29 +1,37 @@
-# Rui da Silva — Academic Knowledge Repository
+# Rui da Silva — Bibliographic records and research resources
 
-> Research in comparative and international education, policy and consultancy. The author’s primary website is https://rdasilvax.home.blog/
+> This is a structured companion repository, not a duplicate academic website. Current biography, appointments, research overview, consultancy and contact details are maintained at https://rdasilvax.home.blog/.
 
-## Educação na Guiné-Bissau — recursos em português / Guinea-Bissau education research
+## Bibliography and machine-readable records
 
-- [Educação na Guiné-Bissau: investigação, base de dados e artigos](https://rdasilvax.github.io/pt/educacao-guine-bissau.md): índice em português para o sistema educativo guineense, currículo, professores, cooperação e acesso à escola.
-- [Base de dados de investigação em educação na Guiné-Bissau, 1975–2015](https://rdasilvax.github.io/pt/base-dados-educacao-guine-bissau.md): catálogo bibliográfico pesquisável na RELAAPPE; 139 registos no catálogo online, distintos dos 148 estudos referidos no artigo de 2017.
-- [Artigos e publicações sobre educação na Guiné-Bissau](https://rdasilvax.github.io/pt/publicacoes-educacao-guine-bissau.md): títulos completos, autores, anos e DOI ou fonte de 18 trabalhos selecionados.
-- [Guinea-Bissau education resources (English)](https://rdasilvax.github.io/en/guinea-bissau-education.md): English-language entry point, including database and selected publications.
+- [Bibliographic reference catalogue](https://rdasilvax.github.io/academic/publications.md): 50 reviewed references with DOI or source links.
+- [BibTeX export](https://rdasilvax.github.io/metadata/publications.bib): import references into citation managers.
+- [Publications JSON](https://rdasilvax.github.io/metadata/publications.json): bibliographic fields, source evidence and identifiers.
+- [Research projects JSON](https://rdasilvax.github.io/metadata/projects.json): source-linked records, historical project periods and research outputs.
+- [Research resources JSON](https://rdasilvax.github.io/metadata/resources.json): public catalogues, methods and reports.
+- [Research resources guide](https://rdasilvax.github.io/academic/datasets-and-resources.md).
 
-## Academic information
+## Educação na Guiné-Bissau — documentação em português
 
-- [Academic profile](https://rdasilvax.github.io/academic/profile.md): Academic profile for Rui da Silva.
-- [Research expertise](https://rdasilvax.github.io/academic/research-expertise.md): Research areas, selected publications and research approaches for Rui da Silva.
-- [Publications](https://rdasilvax.github.io/academic/publications.md): Publications for Rui da Silva.
-- [Research projects](https://rdasilvax.github.io/academic/research-projects.md): Research projects and collaborations, with roles, funding, date scope, outputs and sources.
-- [Consultancy](https://rdasilvax.github.io/academic/consultancy.md): Consultancy for Rui da Silva.
-- [Academic leadership](https://rdasilvax.github.io/academic/academic-leadership.md): Academic leadership for Rui da Silva.
-- [Datasets and resources](https://rdasilvax.github.io/academic/datasets-and-resources.md): Datasets and resources for Rui da Silva.
+- [Investigação em educação na Guiné-Bissau](https://rdasilvax.github.io/pt/educacao-guine-bissau.md): página temática e fontes.
+- [Base de dados bibliográfica, 1975–2015](https://rdasilvax.github.io/pt/base-dados-educacao-guine-bissau.md): acesso ao catálogo da RELAAPPE, atualmente com 139 registos online.
+- [Publicações sobre educação na Guiné-Bissau](https://rdasilvax.github.io/pt/publicacoes-educacao-guine-bissau.md): 18 referências selecionadas.
+
+## English Guinea-Bissau resources
+
+- [Overview](https://rdasilvax.github.io/en/guinea-bissau-education.md)
+- [Database](https://rdasilvax.github.io/en/guinea-bissau-education-database.md)
+- [Selected publications](https://rdasilvax.github.io/en/guinea-bissau-education-publications.md)
+
+## Primary academic website
+
+- [Rui da Silva — main website](https://rdasilvax.home.blog/)
+- [Research and publications](https://rdasilvax.home.blog/research/)
+- [Biography and positions](https://rdasilvax.home.blog/about/)
+- [Consultancy](https://rdasilvax.home.blog/consulting/)
 
 ## Optional
 
-- [Full text](https://rdasilvax.github.io/llms-full.txt)
-- [Reviewed resource records](https://rdasilvax.github.io/metadata/resources.json): Bibliographic database, research protocol and research report.
-- [Project records](https://rdasilvax.github.io/metadata/projects.json)
-- [Bibliographic JSON](https://rdasilvax.github.io/metadata/publications.json)
-- [BibTeX](https://rdasilvax.github.io/metadata/publications.bib)
-- [Person metadata](https://rdasilvax.github.io/metadata/person.jsonld)
+- [Consolidated resource text](https://rdasilvax.github.io/llms-full.txt).
+
+The llms.txt convention is experimental and does not guarantee discovery, indexation, training use or citation by AI services. Consult original sources and their licensing terms before reusing documents.

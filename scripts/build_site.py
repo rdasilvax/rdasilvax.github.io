@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
-"""Build a compact HTML hub plus seven indexable HTML pages.
+"""Build a resource-focused hub, indexable research records and legacy signposts.
 
-Called by build_repository.py after the bibliography generator has populated
-all seven <section> blocks in index.html. No external Python libraries needed.
+Called by build_repository.py. No third-party Python dependencies.
 """
 import html
 import json
@@ -14,14 +13,17 @@ SITE = 'https://rdasilvax.github.io/'
 PRIMARY = 'https://rdasilvax.home.blog/'
 
 PAGES = [
-    ('profile', 'Academic profile', 'Academic background, doctoral training in Curriculum Studies, and research affiliations of Rui da Silva.', 'About my research, affiliations and academic identifiers.'),
-    ('research-expertise', 'Research expertise', 'Research themes of Rui da Silva: Curriculum Studies, education privatisation, global governance, policy and international education.', 'Explore my main research areas and related publications.'),
-    ('publications', 'Publications', 'Selected scholarly publications, edited books, chapters, reports and reviews by Rui da Silva, with DOI and bibliographic links.', 'Browse 50 research publications and bibliographic references.'),
-    ('research-projects', 'Research projects', 'Research projects involving Rui da Silva in comparative education, Guinea-Bissau, educational privatisation and education policy.', 'Read about project roles, dates, partners and research outputs.'),
-    ('consultancy', 'Consultancy', 'Education research consultancy by Rui da Silva: education policy, children out of school, emergency education, and research synthesis.', 'Selected consultancy assignments and publicly documented outputs.'),
-    ('academic-leadership', 'Academic leadership', 'Scholarly societies, editorial service, advisory appointments, research networks and professional memberships of Rui da Silva.', 'Learn about academic leadership, editorial roles and professional networks.'),
-    ('datasets-and-resources', 'Datasets and resources', 'Public bibliographies, literature-search protocols and research reports on Guinea-Bissau and education research in Africa.', 'Access an education research database, a search protocol and reports.'),
+    ('profile', 'Academic profile', 'Rui da Silva primary academic biography and research identifiers; current profile is maintained on WordPress.', 'Current biography on the primary WordPress website.'),
+    ('research-expertise', 'Research expertise', 'Rui da Silva research fields, with a link to the primary research website and structured bibliography.', 'Research areas are described on the primary website.'),
+    ('publications', 'Bibliographic records', 'Fifty source-linked scholarly publication records by Rui da Silva with DOI and reusable citation exports.', 'Consult full reference records and bibliographic exports.'),
+    ('research-projects', 'Research projects', 'Primary research-project descriptions on WordPress and structured source-linked project records in JSON.', 'Structured project records, not a duplicate research portfolio.'),
+    ('consultancy', 'Consultancy information', 'Rui da Silva professional consultancy description on the main website; public outputs available as bibliographic records.', 'Consultancy profile on the primary website.'),
+    ('academic-leadership', 'Academic leadership', 'Rui da Silva academic service and roles are maintained on his primary WordPress website.', 'Current roles on the primary website.'),
+    ('datasets-and-resources', 'Research resources', 'Guinea-Bissau education bibliography, research protocols and African education mapping reports with original-source links.', 'Find database guides, protocols and research reports.'),
 ]
+
+SIGNPOST_PAGES = {'profile', 'research-expertise', 'research-projects', 'consultancy', 'academic-leadership'}
+RESOURCE_PAGES = {'publications', 'datasets-and-resources'}
 
 STYLE = '''
 :root{color-scheme:light;--ink:#22313b;--muted:#4c5d69;--teal:#145b62;--link:#075b77;--line:#cbd5d9;--paper:#fff;--bg:#f7f9fa}
@@ -57,18 +59,19 @@ def site_graph(url, title, description, person, page_type):
     else:
         item['about'] = person_ref
     return {'@context':'https://schema.org','@graph':[
-        {'@type':'WebSite','@id':SITE+'#website','url':SITE,'name':'Rui da Silva Academic Repository','inLanguage':'en','about':person_ref},
+        {'@type':'WebSite','@id':SITE+'#website','url':SITE,'name':'Rui da Silva Bibliographic and Research Resources','inLanguage':'en','about':person_ref},
         item, person
     ]}
 
 
-def head(title, desc, canonical, person, kind, markdown_path=None):
+def head(title, desc, canonical, person, kind, markdown_path=None, noindex=False):
     alternate = '<link rel="alternate" type="text/markdown" title="Markdown source" href="' + escape(markdown_path) + '">' if markdown_path else ''
     graph = encoded(site_graph(canonical, title, desc, person, kind))
+    robots = '<meta name="robots" content="noindex,follow">' if noindex else ''
     return (f'<!doctype html><html lang="en"><head><meta charset="utf-8">'
             f'<meta name="viewport" content="width=device-width,initial-scale=1">'
             f'<title>{escape(title)}</title><meta name="description" content="{escape(desc)}">'
-            f'<link rel="canonical" href="{escape(canonical)}">'
+            f'<link rel="canonical" href="{escape(canonical)}">{robots}'
             f'<meta property="og:type" content="website"><meta property="og:title" content="{escape(title)}">'
             f'<meta property="og:description" content="{escape(desc)}"><meta property="og:url" content="{escape(canonical)}">'
             f'<meta name="twitter:card" content="summary">{alternate}'
@@ -76,9 +79,12 @@ def head(title, desc, canonical, person, kind, markdown_path=None):
 
 
 def navigation(current):
-    links = [('home','Home','/')]
-    links += [(slug, name, '/academic/' + slug + '.html') for slug,name,_,_ in PAGES]
-    links += [('pt-guinea-bissau','Guiné-Bissau (PT)','/pt/educacao-guine-bissau.html')]
+    links = [('home','Resources','/'),
+             ('publications','Bibliographic records','/academic/publications.html'),
+             ('datasets-and-resources','Research resources','/academic/datasets-and-resources.html'),
+             ('pt-guinea-bissau','Guiné-Bissau (PT)','/pt/educacao-guine-bissau.html'),
+             ('en-guinea-bissau','Guinea-Bissau (EN)','/en/guinea-bissau-education.html'),
+             ('primary','Main website',PRIMARY)]
     return '<nav class="nav" aria-label="Primary navigation">' + ''.join(
         '<a ' + ('aria-current="page" ' if slug == current else '') +
         'href="'+escape(url)+'">'+escape(label)+'</a>' for slug,label,url in links) + '</nav>'
@@ -88,12 +94,12 @@ def header(current):
     return ('<a class="skip" href="#content">Skip to main content</a><header class="top">'
             '<div class="container"><div class="topline">'
             '<a class="brand" href="/">Rui da Silva</a>'
-            '<span class="descriptor">Academic knowledge repository</span></div>'
+            '<span class="descriptor">Bibliography · research resources · data</span></div>'
             + navigation(current) + '</div></header>')
 
 
 def footer():
-    return ('<footer class="footer"><div class="container"><p>Companion to the '
+    return ('<footer class="footer"><div class="container"><p>Complementary research materials; biography and current positions on the '
             '<a href="'+PRIMARY+'">primary personal website</a> · '
             '<a href="/llms.txt">LLM index</a> · '
             '<a href="/llms-full.txt">Full text</a> · '
@@ -120,35 +126,54 @@ def article_page(slug, label, desc, section, person):
     guinealink = ('<p><a lang="pt" href="/pt/educacao-guine-bissau.html">'
                  'Educação na Guiné-Bissau: base de dados e artigos em português</a></p>') if slug in ('publications','research-projects','research-expertise','datasets-and-resources') else ''
     return (head('Rui da Silva | '+label,desc,url,person,
-                 'ProfilePage' if slug=='profile' else 'CollectionPage',
-                 'https://rdasilvax.github.io/academic/'+slug+'.md')
+                 'WebPage' if slug in SIGNPOST_PAGES else 'CollectionPage',
+                 'https://rdasilvax.github.io/academic/'+slug+'.md',
+                 noindex=slug in SIGNPOST_PAGES)
             +header(slug)+'<main id="content" class="container">'
             +'<p class="breadcrumb"><a href="/">Home</a> / '+escape(label)+'</p>'
             +'<article class="content">'+section+guinealink+'</article></main>'+footer())
 
 
 def home_page(person):
-    desc='Rui da Silva: comparative and international education researcher. Publications, projects, research expertise, consultancy and academic resources.'
-    title='Rui da Silva | Academic research and publications'
-    lead=escape(person['description'])
-    tiles=''.join('<section id="'+slug+'" class="tile"><h2>'+escape(label)+'</h2><p>'+escape(short)+'</p><p><a href="/academic/'+slug+'.html">Explore '+escape(label.lower())+'</a></p></section>'
-                  for slug,label,_,short in PAGES)
-    return (head(title,desc,SITE,person,'WebPage')+header('home')+
-      '<main id="content" class="container"><p class="eyebrow">Academic research and publications</p>'
-      '<h1>Rui da Silva</h1><p class="lead">'+lead+'</p>'
-      '<div class="tags"><a href="https://orcid.org/0000-0003-3369-1285">ORCID</a>'
-      '<a href="https://www.cienciavitae.pt/en/D812-4D7C-403A">CiênciaVitae</a>'
-      '<a href="'+PRIMARY+'">Personal website</a></div>'
-      '<h2>Explore the research</h2><p>Browse the subject pages below. Each page also has a Markdown source for citation, search and machine-readable access.</p>'
+    desc=('Browse verified bibliographic records, reusable BibTeX and JSON exports, '
+          'and Portuguese-language resources on education in Guinea-Bissau.')
+    title='Rui da Silva | Bibliographic and research resources'
+    cards = [
+        ('Publication bibliography', '/academic/publications.html',
+         '50 source-linked publications with DOI where available, including books, chapters and reports.'),
+        ('Bibliography export — BibTeX', '/metadata/publications.bib',
+         'Reusable bibliographic references for research writing and reference managers.'),
+        ('Bibliography export — JSON', '/metadata/publications.json',
+         'Structured references, identifiers and recorded source-verification notes.'),
+        ('Research resources', '/academic/datasets-and-resources.html',
+         'Direct links to the Guinea-Bissau bibliography, literature-search protocol and analytical reports.'),
+    ]
+    tiles = ''.join('<section class="tile"><h2><a href="'+escape(href)+'">'+escape(label)+'</a></h2>'
+                    '<p>'+escape(body)+'</p></section>' for label,href,body in cards)
+    return (head(title,desc,SITE,person,'WebPage') + header('home') +
+      '<main id="content" class="container"><p class="eyebrow">Companion to rdasilvax.home.blog</p>'
+      '<h1>Bibliographic records and research resources</h1>'
+      '<p class="lead">A structured companion to '
+      '<a href="https://rdasilvax.home.blog/">Rui da Silva’s main academic website</a>. '
+      'Find citation metadata, source-linked publications and research materials here. '
+      'For a current biography, appointments, research overview, consultancy or contact information, '
+      'use the <a href="https://rdasilvax.home.blog/">main website</a>.</p>'
       '<div class="grid">'+tiles+'</div>'
       '<section class="content" lang="pt" aria-labelledby="guinea-bissau-topic">'
-      '<h2 id="guinea-bissau-topic">Educação na Guiné-Bissau: investigação, base de dados e publicações</h2>'
-      '<p>Recursos em português para quem procura investigação sobre o sistema educativo da Guiné-Bissau: catálogo bibliográfico de 1975 a 2015, artigos científicos, currículo, cooperação e acesso à educação.</p>'
-      '<p><a href="/pt/educacao-guine-bissau.html">Consultar recursos sobre educação na Guiné-Bissau</a> · '
+      '<h2 id="guinea-bissau-topic">Educação na Guiné-Bissau: base de dados e publicações</h2>'
+      '<p>Recursos documentais em português sobre a educação na Guiné-Bissau, com ligações à base de dados bibliográfica '
+      'da RELAAPPE (1975–2015) e a 18 publicações selecionadas com referências verificadas.</p>'
+      '<p><a href="/pt/educacao-guine-bissau.html">Ver a coleção em português</a> · '
       '<a href="/pt/base-dados-educacao-guine-bissau.html">Base de dados</a> · '
-      '<a href="/pt/publicacoes-educacao-guine-bissau.html">Publicações</a></p>'
+      '<a href="/pt/publicacoes-educacao-guine-bissau.html">Publicações</a> · '
+      '<a href="/en/guinea-bissau-education.html">English overview</a></p>'
       '</section>'
-      '<p class="small">For formal references and permissions, use the linked publisher or institutional records. The repository is not a complete curriculum vitae or a host of restricted datasets.</p>'
+      '<section class="content" aria-labelledby="machine-resources"><h2 id="machine-resources">Structured records</h2>'
+      '<p><a href="/metadata/projects.json">Project metadata (JSON)</a> · '
+      '<a href="/metadata/resources.json">Resources catalogue (JSON)</a> · '
+      '<a href="/llms.txt">LLM-friendly index</a></p>'
+      '<p class="small">The GitHub site indexes external resources; it does not redistribute restricted data or publisher PDFs. '
+      'The main WordPress site remains the authoritative personal profile.</p></section>'
       '</main>'+footer())
 
 
@@ -171,15 +196,17 @@ def build(root):
     ET.register_namespace('', 'http://www.sitemaps.org/schemas/sitemap/0.9')
     namespace='{http://www.sitemaps.org/schemas/sitemap/0.9}'
     root_element=ET.Element(namespace+'urlset')
-    entries=[('', '2026-12-06')] # replaced below with latest editorial review date
+    entries=[('', '2026-12-07')] # root was redesigned in v1.13
     for slug,_,_,_ in PAGES:
+        if slug not in RESOURCE_PAGES:
+            continue
         txt=(root/'academic'/f'{slug}.md').read_text(encoding='utf-8')
         found=re.search(r'(?:Last reviewed|Bibliographic checks updated):\s*(\d{4}-\d{2}-\d{2})',txt)
         entries.append(('academic/'+slug+'.html',found.group(1) if found else '2026-12-06'))
     for path in all_page_paths():
-        entries.append((path, '2026-12-06'))
+        entries.append((path, '2026-12-07'))
     # Home changes on each reviewed source update; use most recent source review date.
-    entries[0]=('',max(val for _,val in entries[1:]))
+    entries[0]=('',max('2026-12-07',*(val for _,val in entries[1:])))
     for path,last in entries:
         node=ET.SubElement(root_element,namespace+'url')
         ET.SubElement(node,namespace+'loc').text=SITE+path
@@ -187,7 +214,7 @@ def build(root):
     ET.indent(root_element,space='  ')
     xml=ET.tostring(root_element,encoding='unicode',xml_declaration=False)
     (root/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n'+xml+'\n',encoding='utf-8')
-    print('Generated one HTML hub, seven academic HTML pages and six bilingual topic pages; sitemap lists fourteen canonical URLs.')
+    print('Generated resource hub, two indexable academic pages, five noindex signposts and six bilingual topic pages; nine sitemap URLs.')
 
 if __name__=='__main__':
     import argparse

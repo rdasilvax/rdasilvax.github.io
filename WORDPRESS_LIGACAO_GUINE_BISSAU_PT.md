@@ -1,7 +1,9 @@
-# Texto sugerido para o WordPress — educação na Guiné-Bissau
+# Ligação WordPress → GitHub Pages: recursos complementares
 
-A minha investigação sobre educação na Guiné-Bissau inclui estudos sobre currículo, língua de ensino, formação de professores, cooperação internacional, políticas educativas e acesso à escola. Reuni os principais artigos científicos e livros, em português e inglês, numa página temática com ligações aos DOI e às respetivas fontes: [Educação na Guiné-Bissau — investigação, base de dados e publicações](https://rdasilvax.github.io/pt/educacao-guine-bissau.html).
+Esta ligação foi redesenhada na v1.13. **O GitHub já não deve ser apresentado como uma cópia do perfil académico.** O WordPress mantém a biografia, a investigação, as funções atuais, a consultoria e os contactos.
 
-Está também disponível uma [base de dados bibliográfica de investigação em educação na Guiné-Bissau (1975–2015)](https://www.relaappe.fe.unicamp.br/pt-br/base-de-dados-mapeamento-da-investigacao-em-educacao-na-guine-bissau-de-1975-a-2015), desenvolvida no âmbito do trabalho com Joana Oliveira. A RELAAPPE apresenta atualmente 139 registos pesquisáveis. Podes consultar [artigos e livros de Rui da Silva sobre educação na Guiné-Bissau](https://rdasilvax.github.io/pt/publicacoes-educacao-guine-bissau.html), incluindo o livro de 2023 «40 anos de investigação no setor da educação na Guiné-Bissau».
+O bloco final do WordPress oferece acesso direto à bibliografia estruturada (com exportação BibTeX e JSON), aos protocolos e relatórios de investigação, e aos recursos em português sobre educação na Guiné-Bissau. Desse modo, o visitante só deixa o WordPress quando procura materiais documentais específicos.
 
-Nota: este texto é uma sugestão de atualização da página pessoal, a publicar manualmente. Não foi inserido no WordPress.
+O ficheiro completo `rdasilvax_wordpress_home_v1_13.html` e o excerto `rdasilvax_wordpress_bloco_final_v1_13.html` acompanham a entrega fora do ZIP. **Só o último bloco foi alterado**; a restante página HTML fornecida pelo autor foi preservada.
+
+Depois de publicar a v1.13 no GitHub Pages, substitui o bloco HTML da página inicial do WordPress pelo HTML integral atualizado e confirma os links com o teu navegador.
