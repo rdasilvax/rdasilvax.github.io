@@ -1,6 +1,6 @@
 # Education in Guinea-Bissau: research, database and publications
 
-Last reviewed: 2026-12-06.
+Last reviewed: 2026-12-07.
 
 This page brings together Rui da Silva’s research on education in Guinea-Bissau. It is intended for researchers, students, teachers and practitioners seeking scholarship on the country’s education system, school access, curriculum, language policy and international development cooperation. It links to a searchable bibliography and scholarly publications. It is not a current national education statistics report.
 

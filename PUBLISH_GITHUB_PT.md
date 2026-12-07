@@ -31,3 +31,8 @@ Mantém as propriedades **WordPress** e **GitHub Pages** separadas. Após a publ
 ## WordPress
 
 O HTML completo da página inicial, com **apenas o bloco final sobre o GitHub alterado**, é fornecido separadamente como `rdasilvax_wordpress_home_v1_13.html`. Podes colá-lo no único bloco de HTML personalizado da página inicial. Mantém a restante página inalterada.
+
+
+## Validar a licença CC BY 4.0 no Google Search Console (v1.14)
+
+Após publicar a versão 1.14, abre as páginas `pt/base-dados-educacao-guine-bissau.html` e `en/guinea-bissau-education-database.html`. Confirma que ambas apresentam a licença CC BY 4.0. No Search Console, abre **Dados estruturados de Conjuntos de dados**, consulta o problema **Campo "license" em falta** e seleciona **Validar correção**. O relatório poderá demorar algum tempo a atualizar.

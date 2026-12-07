@@ -1,6 +1,6 @@
 # Datasets and research resources
 
-Last reviewed: 2026-12-06.
+Last reviewed: 2026-12-07.
 
 This page distinguishes a bibliographic research database from research methods and analytical reports. It links to resources hosted by the author and partner institutions; the GitHub repository is a discovery index, not a mirror of those files or a deposit of unpublished research data.
 
@@ -22,7 +22,9 @@ Access and citation links:
 - [Related journal article (2017)](https://doi.org/10.1016/j.ijedudev.2017.09.003)
 - [Related Portuguese-language publication (2023)](https://doi.org/10.21747/9789898156341/qua)
 
-Reuse note: Public access to catalogue records does not establish an open licence for wholesale copying or redistributing files linked from third parties.
+Licence for the authors’ bibliographic compilation: [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Creators: Rui da Silva, Joana Oliveira.
+
+Reuse note: The bibliographic database compiled by Rui da Silva and Joana Oliveira is licensed CC BY 4.0, requiring attribution and notice of changes. This licence does not cover the full texts or other third-party materials linked in the catalogue; consult their respective rights statements.
 
 ## Literature search protocol: Mapping African-led Foundational Literacy and Numeracy publications in English, French and Portuguese
 

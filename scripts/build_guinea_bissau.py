@@ -135,7 +135,7 @@ def mk_doc(kind, lang, data, pubs):
                 '- '+link('Silva e Oliveira (2017), 40 years of educational research in Guinea-Bissau: Mapping the terrain',d['article_en_url'])+'.',
                 '- '+link('Silva e Oliveira (2023), 40 anos de investigação no setor da educação na Guiné-Bissau',d['book_pt_url'])+'.', '',
                 '## Como utilizar e citar', '',
-                'Começa por pesquisar os registos da RELAAPPE e consulta a referência bibliográfica e a origem de cada documento. Para citar o mapeamento, utiliza o artigo ou o livro acima; para citar uma obra incluída na base, consulta a respetiva fonte original. O acesso público ao catálogo não implica que todos os textos nele referenciados tenham licenças abertas. Este repositório não reproduz nem redistribui o ficheiro integral.', '',
+                'A base de dados bibliográfica compilada por Rui da Silva e Joana Oliveira é disponibilizada sob a licença '+link('Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)',d['license'])+'. A reutilização requer a atribuição dos autores, uma referência à licença e a indicação de alterações efetuadas. Esta licença abrange a compilação bibliográfica dos autores, não os textos completos de terceiros nem os materiais externos ligados pelos registos. Para citar o mapeamento, utiliza o artigo ou o livro acima; para citar uma obra individual, consulta a fonte original. Este repositório não reproduz nem redistribui o ficheiro integral.', '',
                 '## Outras publicações', '',
                 link('Ver artigos e livros sobre educação na Guiné-Bissau',publ)+'.'
             ]
@@ -151,7 +151,7 @@ def mk_doc(kind, lang, data, pubs):
                 '- '+link('Silva and Oliveira (2017), 40 years of educational research in Guinea-Bissau: Mapping the terrain',d['article_en_url'])+'.',
                 '- '+link('Silva and Oliveira (2023), 40 anos de investigação no setor da educação na Guiné-Bissau',d['book_pt_url'])+'.', '',
                 '## Access, citation and reuse', '',
-                'Search the original RELAAPPE records and consult source documents and their rights statements. Cite the 2017 article or 2023 book for the mapping study; cite original works separately. Public catalogue access does not establish an open licence for copying third-party documents. The GitHub repository does not mirror the underlying files.', '',
+                'The bibliographic database compiled by Rui da Silva and Joana Oliveira is licensed under '+link('Creative Commons Attribution 4.0 International (CC BY 4.0)',d['license'])+'. Reusers must credit the creators, link to the licence and indicate any changes. This licence applies to the authors’ bibliographic compilation, not third-party full texts or materials linked in its entries; consult the original source for those rights. Cite the 2017 article or 2023 book for the mapping study and cite individual works separately. This GitHub repository does not mirror the underlying file.', '',
                 '## Related scholarly publications', '',
                 link('Explore the selected Guinea-Bissau education publications',publ)+'.'
             ]
@@ -214,7 +214,7 @@ def schema_data(kind,lang,data,byid,person):
                    'description':'Catálogo bibliográfico público com 139 registos atualmente apresentados pela RELAAPPE; cobertura de publicações de 1975 a 2015.',
                    'url':rel,'inLanguage':'pt','temporalCoverage':'1975/2015',
                    'creator':[{'@id':person['@id']},{'@type':'Person','name':'Joana Oliveira'}],
-                   'isAccessibleForFree':True}
+                   'isAccessibleForFree':True, 'license':data['database']['license']}
         page['mainEntity']={'@id':data_node['@id']}
         nodes.append(data_node)
     if kind=='publications':

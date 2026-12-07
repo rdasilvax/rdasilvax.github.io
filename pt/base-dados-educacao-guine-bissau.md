@@ -1,6 +1,6 @@
 # Base de dados de investigação em educação na Guiné-Bissau (1975–2015)
 
-Última revisão: 2026-12-06.
+Última revisão: 2026-12-07.
 
 Base bibliográfica sobre a investigação publicada no setor da educação da Guiné-Bissau, com cobertura de 1975 a 2015. A base de dados encontra-se na RELAAPPE, onde é possível consultar registos, pesquisar por termos e utilizar o filtro de ano. É especialmente útil para trabalhos sobre o sistema educativo guineense, políticas educativas, currículo, língua de ensino, professores e cooperação internacional.
 
@@ -20,7 +20,7 @@ Na consulta de 6 de dezembro de 2026, a página da RELAAPPE apresentava 139 regi
 
 ## Como utilizar e citar
 
-Começa por pesquisar os registos da RELAAPPE e consulta a referência bibliográfica e a origem de cada documento. Para citar o mapeamento, utiliza o artigo ou o livro acima; para citar uma obra incluída na base, consulta a respetiva fonte original. O acesso público ao catálogo não implica que todos os textos nele referenciados tenham licenças abertas. Este repositório não reproduz nem redistribui o ficheiro integral.
+A base de dados bibliográfica compilada por Rui da Silva e Joana Oliveira é disponibilizada sob a licença [Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). A reutilização requer a atribuição dos autores, uma referência à licença e a indicação de alterações efetuadas. Esta licença abrange a compilação bibliográfica dos autores, não os textos completos de terceiros nem os materiais externos ligados pelos registos. Para citar o mapeamento, utiliza o artigo ou o livro acima; para citar uma obra individual, consulta a fonte original. Este repositório não reproduz nem redistribui o ficheiro integral.
 
 ## Outras publicações
 

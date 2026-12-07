@@ -45,3 +45,8 @@ Do **not** request indexing for the five navigation pages. Indexing is meaningfu
 ## Supporting evidence
 
 `validation/` preserves bibliographic, research, consultancy, leadership, resource and multilingual review notes from previous releases. `validation/technical-audit.md` will record validation of this release once the build completes.
+
+
+### Guinea-Bissau education bibliography licence (v1.14)
+
+The bibliography compiled by Rui da Silva and Joana Oliveira is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The licence does not cover third-party full texts linked from catalogue records. The licence is visible on both database pages and set in their `Dataset` structured metadata.

@@ -1,6 +1,6 @@
 # Articles and publications about education in Guinea-Bissau
 
-Last reviewed: 2026-12-06.
+Last reviewed: 2026-12-07.
 
 Selected journal articles, book chapters and books by Rui da Silva on education in Guinea-Bissau. Original publication titles are preserved for accurate citation, indexing and retrieval. Years follow verified bibliographic entries; the first online release may differ from the year assigned to an issue.
 

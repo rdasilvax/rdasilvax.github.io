@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_reviewed": "2026-12-06",
+  "last_reviewed": "2026-12-07",
   "introduction": "This page distinguishes a bibliographic research database from research methods and analytical reports. It links to resources hosted by the author and partner institutions; the GitHub repository is a discovery index, not a mirror of those files or a deposit of unpublished research data.",
   "resources": [
     {
@@ -37,7 +37,7 @@
           "url": "https://doi.org/10.21747/9789898156341/qua"
         }
       ],
-      "access_notes": "Public access to catalogue records does not establish an open licence for wholesale copying or redistributing files linked from third parties.",
+      "access_notes": "The bibliographic database compiled by Rui da Silva and Joana Oliveira is licensed CC BY 4.0, requiring attribution and notice of changes. This licence does not cover the full texts or other third-party materials linked in the catalogue; consult their respective rights statements.",
       "evidence": [
         {
           "label": "RELAAPPE public database, including the displayed record count",
@@ -51,6 +51,11 @@
           "label": "RELAAPPE Portuguese-language public catalogue",
           "url": "https://www.relaappe.fe.unicamp.br/pt-br/base-de-dados-mapeamento-da-investigacao-em-educacao-na-guine-bissau-de-1975-a-2015"
         }
+      ],
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "creators": [
+        "Rui da Silva",
+        "Joana Oliveira"
       ]
     },
     {

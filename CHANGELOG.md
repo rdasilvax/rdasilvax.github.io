@@ -1,3 +1,10 @@
+## 1.14 — 7 December 2026 — Licence for the Guinea-Bissau bibliographic database
+
+- Added CC BY 4.0 licence to the dataset JSON-LD on the Portuguese and English pages, sourced from `metadata/guinea-bissau.json`.
+- Added a visible, linked licence and author attribution on both language pages and the resources catalogue.
+- Restricted the licence claim to the authors’ bibliographic compilation; it does not licence third-party full texts.
+- Updated generation scripts to retain the declaration in future rebuilds.
+
 # Changelog
 
 ## 1.13 — 2026-12-07

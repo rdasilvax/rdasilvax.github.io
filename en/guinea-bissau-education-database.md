@@ -1,6 +1,6 @@
 # Education research database for Guinea-Bissau (1975–2015)
 
-Last reviewed: 2026-12-06.
+Last reviewed: 2026-12-07.
 
 Public bibliographic research database covering publications on education in Guinea-Bissau from 1975 to 2015. The RELAAPPE site provides searchable records and a year filter. The catalogue is especially relevant to research on the education system, curriculum, language of instruction, teachers, education policy and international cooperation.
 
@@ -20,7 +20,7 @@ As checked on 6 December 2026, RELAAPPE displays 139 searchable entries. The ori
 
 ## Access, citation and reuse
 
-Search the original RELAAPPE records and consult source documents and their rights statements. Cite the 2017 article or 2023 book for the mapping study; cite original works separately. Public catalogue access does not establish an open licence for copying third-party documents. The GitHub repository does not mirror the underlying files.
+The bibliographic database compiled by Rui da Silva and Joana Oliveira is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Reusers must credit the creators, link to the licence and indicate any changes. This licence applies to the authors’ bibliographic compilation, not third-party full texts or materials linked in its entries; consult the original source for those rights. Cite the 2017 article or 2023 book for the mapping study and cite individual works separately. This GitHub repository does not mirror the underlying file.
 
 ## Related scholarly publications
 

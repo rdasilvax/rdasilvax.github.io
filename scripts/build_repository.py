@@ -195,6 +195,8 @@ def render_resources(document):
             lines.append('- '+md_link(entry['label'],entry['url']))
         if not item.get('evidence'):
             raise ValueError('Resource must have evidence')
+        if item.get('license'):
+            lines.extend(['', 'Licence for the authors’ bibliographic compilation: '+md_link('Creative Commons Attribution 4.0 International (CC BY 4.0)', item['license'])+'. Creators: '+', '.join(item.get('creators',[]))+'.'])
         lines.extend(['','Reuse note: '+plain(item.get('access_notes'),'access notes'),''])
     lines += ['## Data access and reuse', '', 'Resources are linked at their existing institutional or author-hosted locations. A free-to-read PDF or searchable bibliography is not necessarily released under an open data licence. This repository does not redistribute research instruments, student-level data or third-party full texts, and does not claim that unlisted datasets are publicly available.', '']
     return '\n'.join(lines)

@@ -1,6 +1,6 @@
 # Artigos e publicações sobre educação na Guiné-Bissau
 
-Última revisão: 2026-12-06.
+Última revisão: 2026-12-07.
 
 Seleção de artigos científicos, capítulos e livros de Rui da Silva relacionados com educação na Guiné-Bissau. Os títulos originais são preservados para facilitar a identificação em repositórios, bases bibliográficas e motores de busca. As datas seguem os registos bibliográficos verificados; algumas publicações têm datas de publicação online diferentes das datas da edição.
 

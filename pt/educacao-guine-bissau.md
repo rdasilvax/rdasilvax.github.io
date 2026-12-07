@@ -1,6 +1,6 @@
 # Educação na Guiné-Bissau: investigação, base de dados e artigos
 
-Última revisão: 2026-12-06.
+Última revisão: 2026-12-07.
 
 Esta página reúne investigação de Rui da Silva sobre a educação na Guiné-Bissau. Destina-se a estudantes, docentes, investigadores e profissionais interessados no sistema educativo guineense, no ensino básico, na política educativa, no currículo, na língua portuguesa e na cooperação internacional para o desenvolvimento. Apresenta uma base de dados bibliográfica e ligações a artigos científicos, capítulos e livros. Não é um relatório estatístico atualizado sobre o país.
 

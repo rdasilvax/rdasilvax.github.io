@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_reviewed": "2026-12-06",
+  "last_reviewed": "2026-12-07",
   "subject": {
     "pt": "Educação na Guiné-Bissau: investigação, base de dados e publicações",
     "en": "Education in Guinea-Bissau: research, database and publications"
@@ -12,7 +12,10 @@
       "title_en": "Mapping education research in Guinea-Bissau",
       "intro_pt": "Estudos que reúnem e analisam a literatura publicada sobre o sistema educativo da Guiné-Bissau, incluindo trabalhos académicos e literatura cinzenta.",
       "intro_en": "Research mapping the published literature on Guinea-Bissau's education system, including academic publications and grey literature.",
-      "publication_ids": ["rdasilva-023", "rdasilva-034"]
+      "publication_ids": [
+        "rdasilva-023",
+        "rdasilva-034"
+      ]
     },
     {
       "id": "access",
@@ -20,7 +23,12 @@
       "title_en": "Access to education, out-of-school children and education policy",
       "intro_pt": "Trabalhos sobre exclusão escolar, atores externos e direitos educativos, com análises sobre a Guiné-Bissau.",
       "intro_en": "Studies on exclusion from schooling, external actors and education rights, including analyses of Guinea-Bissau.",
-      "publication_ids": ["rdasilva-004", "rdasilva-018", "rdasilva-021", "rdasilva-024"]
+      "publication_ids": [
+        "rdasilva-004",
+        "rdasilva-018",
+        "rdasilva-021",
+        "rdasilva-024"
+      ]
     },
     {
       "id": "curriculum",
@@ -28,7 +36,13 @@
       "title_en": "Curriculum, language, globalisation and memory",
       "intro_pt": "Publicações sobre políticas curriculares, língua portuguesa, globalização e memória educativa na Guiné-Bissau, incluindo o legado de Amílcar Cabral.",
       "intro_en": "Research on curriculum policy, Portuguese language, globalisation and educational memory in Guinea-Bissau, including Amílcar Cabral's legacy.",
-      "publication_ids": ["rdasilva-026", "rdasilva-027", "rdasilva-029", "rdasilva-016", "rdasilva-040"]
+      "publication_ids": [
+        "rdasilva-026",
+        "rdasilva-027",
+        "rdasilva-029",
+        "rdasilva-016",
+        "rdasilva-040"
+      ]
     },
     {
       "id": "aid",
@@ -36,7 +50,15 @@
       "title_en": "Development cooperation and teacher education",
       "intro_pt": "Análises dos efeitos da cooperação internacional em escolas, da formação de professores e dos programas de apoio ao sistema educativo guineense, incluindo o PASEG.",
       "intro_en": "Analyses of development cooperation in schools, teacher professional learning and support programmes for Guinea-Bissau's education system, including PASEG.",
-      "publication_ids": ["rdasilva-015", "rdasilva-019", "rdasilva-020", "rdasilva-025", "rdasilva-028", "rdasilva-042", "rdasilva-043"]
+      "publication_ids": [
+        "rdasilva-015",
+        "rdasilva-019",
+        "rdasilva-020",
+        "rdasilva-025",
+        "rdasilva-028",
+        "rdasilva-042",
+        "rdasilva-043"
+      ]
     }
   ],
   "database": {
@@ -47,6 +69,12 @@
     "relaappe_en_url": "https://www.relaappe.fe.unicamp.br/en/database-map-the-education-research-terrain-in-guinea-bissau-from-1975-to-2015",
     "wordpress_url": "https://rdasilvax.home.blog/database-map-the-education-research-terrain-in-guinea-bissau-from-1975-to-2015/",
     "book_pt_url": "https://doi.org/10.21747/9789898156341/qua",
-    "article_en_url": "https://doi.org/10.1016/j.ijedudev.2017.09.003"
+    "article_en_url": "https://doi.org/10.1016/j.ijedudev.2017.09.003",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "license_name": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+    "creators": [
+      "Rui da Silva",
+      "Joana Oliveira"
+    ]
   }
 }

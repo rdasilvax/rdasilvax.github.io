@@ -159,7 +159,7 @@ Rui da Silva's current editorial, academic leadership, research affiliation and 
 
 # Datasets and research resources
 
-Last reviewed: 2026-12-06.
+Last reviewed: 2026-12-07.
 
 This page distinguishes a bibliographic research database from research methods and analytical reports. It links to resources hosted by the author and partner institutions; the GitHub repository is a discovery index, not a mirror of those files or a deposit of unpublished research data.
 
@@ -181,7 +181,9 @@ Access and citation links:
 - [Related journal article (2017)](https://doi.org/10.1016/j.ijedudev.2017.09.003)
 - [Related Portuguese-language publication (2023)](https://doi.org/10.21747/9789898156341/qua)
 
-Reuse note: Public access to catalogue records does not establish an open licence for wholesale copying or redistributing files linked from third parties.
+Licence for the authors’ bibliographic compilation: [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Creators: Rui da Silva, Joana Oliveira.
+
+Reuse note: The bibliographic database compiled by Rui da Silva and Joana Oliveira is licensed CC BY 4.0, requiring attribution and notice of changes. This licence does not cover the full texts or other third-party materials linked in the catalogue; consult their respective rights statements.
 
 ## Literature search protocol: Mapping African-led Foundational Literacy and Numeracy publications in English, French and Portuguese
 
@@ -226,7 +228,7 @@ Resources are linked at their existing institutional or author-hosted locations.
 
 # Educação na Guiné-Bissau: investigação, base de dados e artigos
 
-Última revisão: 2026-12-06.
+Última revisão: 2026-12-07.
 
 Esta página reúne investigação de Rui da Silva sobre a educação na Guiné-Bissau. Destina-se a estudantes, docentes, investigadores e profissionais interessados no sistema educativo guineense, no ensino básico, na política educativa, no currículo, na língua portuguesa e na cooperação internacional para o desenvolvimento. Apresenta uma base de dados bibliográfica e ligações a artigos científicos, capítulos e livros. Não é um relatório estatístico atualizado sobre o país.
 
@@ -259,7 +261,7 @@ Rui da Silva é investigador em educação comparada e internacional, membro col
 
 # Base de dados de investigação em educação na Guiné-Bissau (1975–2015)
 
-Última revisão: 2026-12-06.
+Última revisão: 2026-12-07.
 
 Base bibliográfica sobre a investigação publicada no setor da educação da Guiné-Bissau, com cobertura de 1975 a 2015. A base de dados encontra-se na RELAAPPE, onde é possível consultar registos, pesquisar por termos e utilizar o filtro de ano. É especialmente útil para trabalhos sobre o sistema educativo guineense, políticas educativas, currículo, língua de ensino, professores e cooperação internacional.
 
@@ -279,7 +281,7 @@ Na consulta de 6 de dezembro de 2026, a página da RELAAPPE apresentava 139 regi
 
 ## Como utilizar e citar
 
-Começa por pesquisar os registos da RELAAPPE e consulta a referência bibliográfica e a origem de cada documento. Para citar o mapeamento, utiliza o artigo ou o livro acima; para citar uma obra incluída na base, consulta a respetiva fonte original. O acesso público ao catálogo não implica que todos os textos nele referenciados tenham licenças abertas. Este repositório não reproduz nem redistribui o ficheiro integral.
+A base de dados bibliográfica compilada por Rui da Silva e Joana Oliveira é disponibilizada sob a licença [Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). A reutilização requer a atribuição dos autores, uma referência à licença e a indicação de alterações efetuadas. Esta licença abrange a compilação bibliográfica dos autores, não os textos completos de terceiros nem os materiais externos ligados pelos registos. Para citar o mapeamento, utiliza o artigo ou o livro acima; para citar uma obra individual, consulta a fonte original. Este repositório não reproduz nem redistribui o ficheiro integral.
 
 ## Outras publicações
 
@@ -289,7 +291,7 @@ Começa por pesquisar os registos da RELAAPPE e consulta a referência bibliogr�
 
 # Artigos e publicações sobre educação na Guiné-Bissau
 
-Última revisão: 2026-12-06.
+Última revisão: 2026-12-07.
 
 Seleção de artigos científicos, capítulos e livros de Rui da Silva relacionados com educação na Guiné-Bissau. Os títulos originais são preservados para facilitar a identificação em repositórios, bases bibliográficas e motores de busca. As datas seguem os registos bibliográficos verificados; algumas publicações têm datas de publicação online diferentes das datas da edição.
 
@@ -343,7 +345,7 @@ A [lista académica geral](https://rdasilvax.github.io/academic/publications.htm
 
 # Education in Guinea-Bissau: research, database and publications
 
-Last reviewed: 2026-12-06.
+Last reviewed: 2026-12-07.
 
 This page brings together Rui da Silva’s research on education in Guinea-Bissau. It is intended for researchers, students, teachers and practitioners seeking scholarship on the country’s education system, school access, curriculum, language policy and international development cooperation. It links to a searchable bibliography and scholarly publications. It is not a current national education statistics report.
 
@@ -376,7 +378,7 @@ Rui da Silva is a researcher in comparative and international education and a co
 
 # Education research database for Guinea-Bissau (1975–2015)
 
-Last reviewed: 2026-12-06.
+Last reviewed: 2026-12-07.
 
 Public bibliographic research database covering publications on education in Guinea-Bissau from 1975 to 2015. The RELAAPPE site provides searchable records and a year filter. The catalogue is especially relevant to research on the education system, curriculum, language of instruction, teachers, education policy and international cooperation.
 
@@ -396,7 +398,7 @@ As checked on 6 December 2026, RELAAPPE displays 139 searchable entries. The ori
 
 ## Access, citation and reuse
 
-Search the original RELAAPPE records and consult source documents and their rights statements. Cite the 2017 article or 2023 book for the mapping study; cite original works separately. Public catalogue access does not establish an open licence for copying third-party documents. The GitHub repository does not mirror the underlying files.
+The bibliographic database compiled by Rui da Silva and Joana Oliveira is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Reusers must credit the creators, link to the licence and indicate any changes. This licence applies to the authors’ bibliographic compilation, not third-party full texts or materials linked in its entries; consult the original source for those rights. Cite the 2017 article or 2023 book for the mapping study and cite individual works separately. This GitHub repository does not mirror the underlying file.
 
 ## Related scholarly publications
 
@@ -406,7 +408,7 @@ Search the original RELAAPPE records and consult source documents and their righ
 
 # Articles and publications about education in Guinea-Bissau
 
-Last reviewed: 2026-12-06.
+Last reviewed: 2026-12-07.
 
 Selected journal articles, book chapters and books by Rui da Silva on education in Guinea-Bissau. Original publication titles are preserved for accurate citation, indexing and retrieval. Years follow verified bibliographic entries; the first online release may differ from the year assigned to an issue.
 
